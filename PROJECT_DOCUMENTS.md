@@ -10,19 +10,19 @@ Use this checklist to track sample documents collected in [`samples/`](./samples
 ## 1. Initiation & Discovery
 *Define the problem, justify the investment, and authorize the project.*
 
-- [ ] **Project Charter** — Formal authorization, high-level objectives, scope boundaries, sponsors, and key stakeholders.
-- [ ] **Stakeholder Register & RACI Matrix** — Who is involved, their influence/interest, and who is Responsible, Accountable, Consulted, and Informed.
+- [x] **Project Charter** — Formal authorization, high-level objectives, scope boundaries, sponsors, and key stakeholders.
+- [x] **Stakeholder Register & RACI Matrix** — Who is involved, their influence/interest, and who is Responsible, Accountable, Consulted, and Informed.
 
 ---
 
 ## 2. Planning & Requirements
 *Lock down what will be built, how, when, and by whom.*
 
-- [ ] **Project Management Plan (PMP)** — Master plan covering timeline, milestones, governance, and delivery methodology.
-- [ ] **Business Requirements Document (BRD)** — High-level business needs and success criteria.
+- [x] **Project Management Plan (PMP)** — Master plan covering timeline, milestones, governance, and delivery methodology.
+- [x] **Business Requirements Document (BRD)** — High-level business needs and success criteria.
 - [x] **Product Requirements Document (PRD) / Functional Specification** — Detailed features, user stories, acceptance criteria, and edge cases.
-- [ ] **Work Breakdown Structure (WBS) & Schedule / Gantt Chart** — Task decomposition, dependencies, critical path, and target dates.
-- [ ] **Procurement / Vendor Management Plan** — Third-party tools, licenses, or contractor agreements.
+- [x] **Work Breakdown Structure (WBS) & Schedule / Gantt Chart** — Task decomposition, dependencies, critical path, and target dates.
+- [x] **Procurement / Vendor Management Plan** — Third-party tools, licenses, or contractor agreements.
 
 ---
 
@@ -31,11 +31,11 @@ Use this checklist to track sample documents collected in [`samples/`](./samples
 
 - [x] **System / Technical Architecture Document (SAD / HLD)** — High-level components, integrations, data flow, and infrastructure.
 - [x] **Low-Level Design (LLD) / Technical Specification** — Detailed module design, algorithms, and class/service boundaries.
-- [ ] **API Specification** — OpenAPI/Swagger, GraphQL schemas, request/response contracts, and auth flows.
-- [ ] **Database Schema / Data Model (ERD)** — Tables, relationships, indexing, and migration strategy.
-- [ ] **UI/UX Wireframes, Mockups & Design System** — User flows, prototypes, and component guidelines.
-- [ ] **Security & Compliance Design (Threat Model / DPIA)** — AuthZ/AuthN, data privacy, encryption, and regulatory requirements.
-- [ ] **Non-Functional Requirements (NFR) Spec** — Performance, scalability, availability, and latency targets.
+- [x] **API Specification** — OpenAPI/Swagger, GraphQL schemas, request/response contracts, and auth flows.
+- [x] **Database Schema / Data Model (ERD)** — Tables, relationships, indexing, and migration strategy.
+- [x] **UI/UX Wireframes, Mockups & Design System** — User flows, prototypes, and component guidelines.
+- [x] **Security & Compliance Design (Threat Model / DPIA)** — AuthZ/AuthN, data privacy, encryption, and regulatory requirements.
+- [x] **Non-Functional Requirements (NFR) Spec** — Performance, scalability, availability, and latency targets.
 
 ---
 
