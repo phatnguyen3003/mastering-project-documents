@@ -20,7 +20,7 @@ Use this checklist to track sample documents collected in [`samples/`](./samples
 
 - [ ] **Project Management Plan (PMP)** — Master plan covering timeline, milestones, governance, and delivery methodology.
 - [ ] **Business Requirements Document (BRD)** — High-level business needs and success criteria.
-- [ ] **Product Requirements Document (PRD) / Functional Specification** — Detailed features, user stories, acceptance criteria, and edge cases.
+- [x] **Product Requirements Document (PRD) / Functional Specification** — Detailed features, user stories, acceptance criteria, and edge cases.
 - [ ] **Work Breakdown Structure (WBS) & Schedule / Gantt Chart** — Task decomposition, dependencies, critical path, and target dates.
 - [ ] **Procurement / Vendor Management Plan** — Third-party tools, licenses, or contractor agreements.
 
@@ -29,8 +29,8 @@ Use this checklist to track sample documents collected in [`samples/`](./samples
 ## 3. Design & Architecture
 *Define the technical, visual, and operational blueprint before building.*
 
-- [ ] **System / Technical Architecture Document (SAD / HLD)** — High-level components, integrations, data flow, and infrastructure.
-- [ ] **Low-Level Design (LLD) / Technical Specification** — Detailed module design, algorithms, and class/service boundaries.
+- [x] **System / Technical Architecture Document (SAD / HLD)** — High-level components, integrations, data flow, and infrastructure.
+- [x] **Low-Level Design (LLD) / Technical Specification** — Detailed module design, algorithms, and class/service boundaries.
 - [ ] **API Specification** — OpenAPI/Swagger, GraphQL schemas, request/response contracts, and auth flows.
 - [ ] **Database Schema / Data Model (ERD)** — Tables, relationships, indexing, and migration strategy.
 - [ ] **UI/UX Wireframes, Mockups & Design System** — User flows, prototypes, and component guidelines.
@@ -42,7 +42,7 @@ Use this checklist to track sample documents collected in [`samples/`](./samples
 ## 4. Execution & Development
 *Build the deliverable, maintain code quality, and manage technical debt.*
 
-- [ ] **Developer Onboarding & Environment Setup Guide** — Local setup, repo structure, coding standards, and contributing guidelines.
+- [x] **Developer Onboarding & Environment Setup Guide** — Local setup, repo structure, coding standards, and contributing guidelines.
 - [ ] **Code Review & Pull Request Templates** — Checklists for quality, security, and test coverage.
 - [ ] **Technical Debt & Refactoring Log** — Tracked compromises and planned cleanup items.
 
