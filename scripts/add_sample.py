@@ -194,12 +194,44 @@ def choose_doc_folder(doc_arg: str | None) -> Path:
         print("Invalid selection. Try again.")
 
 
-def append_entry(manifest_path: Path, entry: dict[str, Any]) -> None:
-    """Append entry to sources.json, deduplicating id if needed."""
+def load_manifest(manifest_path: Path) -> list[dict[str, Any]]:
+    """Load and validate a sources.json manifest file."""
     with manifest_path.open("r", encoding="utf-8-sig") as fh:
         data = json.load(fh)
     if not isinstance(data, list):
         raise ValueError(f"{manifest_path}: root JSON value must be a list")
+    return data
+
+
+def find_duplicate(
+    manifest_path: Path,
+    url: str,
+    sha256: str = "",
+) -> tuple[str, dict[str, Any]] | None:
+    """Return (reason, existing_entry) if url or sha256 already exists in manifest."""
+    target_url = normalize_url(url).rstrip("/")
+    target_sha = sha256.strip().lower()
+    for item in load_manifest(manifest_path):
+        existing_url = normalize_url(str(item.get("url", "")).strip()).rstrip("/")
+        if target_url and existing_url == target_url:
+            return "url", item
+        existing_sha = str(item.get("sha256", "")).strip().lower()
+        if target_sha and existing_sha and existing_sha == target_sha:
+            return "sha256", item
+    return None
+
+
+def append_entry(manifest_path: Path, entry: dict[str, Any]) -> None:
+    """Append entry to sources.json, rejecting duplicate sources and deduplicating id."""
+    dup = find_duplicate(manifest_path, entry.get("url", ""), entry.get("sha256", ""))
+    if dup:
+        reason, existing = dup
+        raise ValueError(
+            f"Duplicate {reason}: already exists as '{existing.get('id')}' "
+            f"({existing.get('title')})"
+        )
+
+    data = load_manifest(manifest_path)
 
     existing_ids = {str(item.get("id", "")) for item in data}
     base_id = entry["id"]
@@ -236,14 +268,37 @@ def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
     try:
         target_dir = choose_doc_folder(args.doc)
+        manifest_path = target_dir / "sources.json"
         url = args.url or input("\nPaste sample document URL: ").strip()
         if not url:
             print("URL is required.", file=sys.stderr)
             return 1
         url = normalize_url(url)
 
+        dup = find_duplicate(manifest_path, url)
+        if dup:
+            reason, existing = dup
+            print(
+                f"[DUPLICATE] Matching {reason} already exists in "
+                f"{manifest_path.relative_to(REPO_ROOT)}: "
+                f"id='{existing.get('id')}' ({existing.get('title')})",
+                file=sys.stderr,
+            )
+            return 1
+
         print("\nInspecting URL...")
         meta = inspect_url(url)
+
+        dup = find_duplicate(manifest_path, meta["url"], meta["sha256"])
+        if dup:
+            reason, existing = dup
+            print(
+                f"[DUPLICATE] Matching {reason} already exists in "
+                f"{manifest_path.relative_to(REPO_ROOT)}: "
+                f"id='{existing.get('id')}' ({existing.get('title')})",
+                file=sys.stderr,
+            )
+            return 1
 
         if args.yes:
             entry = {
@@ -271,7 +326,6 @@ def main(argv: list[str] | None = None) -> int:
             if meta["sha256"]:
                 entry["sha256"] = meta["sha256"]
 
-        manifest_path = target_dir / "sources.json"
         append_entry(manifest_path, entry)
         print(f"\nAdded '{entry['id']}' to {manifest_path.relative_to(REPO_ROOT)}")
         return 0
