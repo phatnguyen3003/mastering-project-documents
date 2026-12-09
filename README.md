@@ -2,6 +2,13 @@
 
 A structured reference frame and curated collection of sample project documents covering every stage of **General Software & Product Delivery**—from initial discovery through operations, closure, and cross-cutting governance.
 
+> [!IMPORTANT]
+> **Contributors — Read This Before Doing Anything:**
+> 1. **Do NOT commit or upload sample files** (`.pdf`, `.docx`, `.md`, etc.) to GitHub. This repo only stores **link manifests** (`sources.json`) in each folder.
+> 2. **Use `python scripts/add_sample.py`** to add a new sample—just paste the public URL and it auto-extracts metadata, converts GitHub `blob` links to `raw` URLs, and computes `sha256`.
+> 3. **Always credit the owner** in `source`. For non-open-licensed public docs, use `"license": "All Rights Reserved (link only)"` and link only to the official public URL.
+> 4. **Run `python scripts/fetch_samples.py --verify`** before committing to ensure all `sources.json` files are valid and URLs are reachable.
+
 ## Purpose
 
 Starting a new project often means reinventing templates or forgetting critical documentation at key milestones. This repository serves as:
@@ -16,7 +23,12 @@ mastering-project-documents/
 ├── PROJECT_DOCUMENTS.md   # Master checklist of 32 selected documents across 8 states
 ├── README.md              # Project overview and usage guide
 ├── LICENSE                # MIT License
-└── samples/               # Collected sample documents organized by project state
+├── .gitignore             # Excludes locally downloaded samples and Python cache
+├── scripts/
+│   ├── _url_utils.py      # Shared URL normalization helpers
+│   ├── add_sample.py      # Interactive script to auto-extract URL metadata into sources.json
+│   └── fetch_samples.py   # Zero-dependency Python script to download/verify samples
+└── samples/               # 8 phase folders -> 32 document folders, each with sources.json
 ```
 
 ## Covered Project States
@@ -37,11 +49,50 @@ See [PROJECT_DOCUMENTS.md](./PROJECT_DOCUMENTS.md) for the full checklist and de
 - **Stage 1 — Sample Collection (Current):** Contributors collect and add representative sample documents into [`samples/`](./samples/) for every document listed in [PROJECT_DOCUMENTS.md](./PROJECT_DOCUMENTS.md).
 - **Stage 2 — Next Phase (Upcoming):** Once enough samples have been gathered for each required document type, the project will move to its next phase.
 
+## How to Download Samples Locally
+
+To keep the repository lightweight and avoid redistributing third-party binaries, sample files are listed as links in each folder's `sources.json` and downloaded locally into gitignored `downloaded/` folders using Python 3 (no external packages required):
+
+```bash
+# Download all listed samples
+python scripts/fetch_samples.py
+
+# Download a single phase or document type
+python scripts/fetch_samples.py --phase 01-initiation-and-discovery
+python scripts/fetch_samples.py --doc project-charter
+
+# Verify all manifest JSON files and check URL reachability without downloading
+python scripts/fetch_samples.py --verify
+```
+
 ## How to Contribute Samples
 
 1. Check [PROJECT_DOCUMENTS.md](./PROJECT_DOCUMENTS.md) to see which document types still need samples.
-2. Add your sample document(s) under [`samples/`](./samples/).
-3. Update the checklist in [PROJECT_DOCUMENTS.md](./PROJECT_DOCUMENTS.md) as coverage grows for each document type.
+2. Run the interactive helper and paste the sample URL (it auto-extracts `id`, `title`, `format`, `source`, `license`, and `sha256`):
+   ```bash
+   python scripts/add_sample.py
+   # Or specify the document folder and URL directly:
+   python scripts/add_sample.py --doc project-charter --url https://example.org/sample.pdf
+   ```
+   Or manually add an entry to `sources.json` in `samples/<phase>/<document>/`:
+   ```json
+   [
+     {
+       "id": "unique-slug",
+       "title": "Human-readable document title",
+       "url": "https://example.org/path/to/sample.pdf",
+       "format": "pdf",
+       "source": "Owner / Organization / Project Name",
+       "license": "MIT | CC-BY-4.0 | All Rights Reserved (link only)",
+       "notes": "Brief description of why this sample is useful",
+       "sha256": "optional-checksum-for-verification"
+     }
+   ]
+   ```
+3. Run `python scripts/fetch_samples.py --verify` to confirm valid JSON and a reachable URL.
+4. Update the checklist in [PROJECT_DOCUMENTS.md](./PROJECT_DOCUMENTS.md) as coverage grows for each document type.
+
+> **Copyright & Attribution:** Always credit the owner in `source`. If a public document does not have a permissive license, mark `"license": "All Rights Reserved (link only)"` and only link to its official public URL—never commit the file itself. Externally linked documents remain the property and copyright of their respective owners.
 
 ## License
 

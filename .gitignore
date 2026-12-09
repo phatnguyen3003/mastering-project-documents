@@ -1,0 +1,7 @@
+# Downloaded sample documents (kept local only)
+samples/*/*/downloaded/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
