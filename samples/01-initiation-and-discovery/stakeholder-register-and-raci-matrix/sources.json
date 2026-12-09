@@ -1,1 +1,22 @@
-﻿[]
+[
+  {
+    "id": "01-stakeholder-register",
+    "title": "Stakeholder Register and Map",
+    "url": "https://raw.githubusercontent.com/Vinayak-Koranga-Analyst/ba-toolkit/main/templates/01-stakeholder-register.md",
+    "format": "md",
+    "source": "GitHub: Vinayak-Koranga-Analyst/ba-toolkit",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "67e511300f6c1b437d4b19066ebbe32fc0da1e08840aab497c710f755245488b"
+  },
+  {
+    "id": "02-raci-matrix",
+    "title": "RACI Matrix",
+    "url": "https://raw.githubusercontent.com/Vinayak-Koranga-Analyst/ba-toolkit/main/templates/02-raci-matrix.md",
+    "format": "md",
+    "source": "GitHub: Vinayak-Koranga-Analyst/ba-toolkit",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "04465e267819eec124648f9e132659f0c5749ccc290596c04dc64dc6471f7099"
+  }
+]

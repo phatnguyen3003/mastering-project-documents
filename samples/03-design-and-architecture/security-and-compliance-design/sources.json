@@ -1,1 +1,22 @@
-﻿[]
+[
+  {
+    "id": "stride-assessment",
+    "title": "Threat Model: [Feature Name]",
+    "url": "https://raw.githubusercontent.com/obsTR/threat-modeling-templates-product-security/main/templates/STRIDE_assessment.md",
+    "format": "md",
+    "source": "GitHub: obsTR/threat-modeling-templates-product-security",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "9c74cb0a02e1a553ca9e9ba3214408c01cf0d682b349cba3b7f9dff21dabbedc"
+  },
+  {
+    "id": "public-rest-api-stride",
+    "title": "STRIDE Example: Public REST API for Partner Integrations",
+    "url": "https://raw.githubusercontent.com/obsTR/threat-modeling-templates-product-security/main/examples/public_rest_api_stride.md",
+    "format": "md",
+    "source": "GitHub: obsTR/threat-modeling-templates-product-security",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "c4b401a44711c5ade2ceaecf0f08f1913f3b7d3b15c6c59f3f09bc6c97608503"
+  }
+]

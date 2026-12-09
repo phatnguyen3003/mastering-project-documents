@@ -1,1 +1,22 @@
-﻿[]
+[
+  {
+    "id": "design",
+    "title": "─── Examples (illustrative) — auto-derived; resolve any TO_FILL markers below ───",
+    "url": "https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/vercel/DESIGN.md",
+    "format": "md",
+    "source": "GitHub: VoltAgent/awesome-design-md",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "d0951b93c2b4ce9840c715c9f9b3e58a386c6c58ae5cc0f804dec3b116b95bd8"
+  },
+  {
+    "id": "design-2",
+    "title": "Design",
+    "url": "https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/stripe/DESIGN.md",
+    "format": "md",
+    "source": "GitHub: VoltAgent/awesome-design-md",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "5c8806b7dd3e0c2554ccba9d1e2a7c78e7c6e50e44fcf6ff5daea6026f8a9ed9"
+  }
+]

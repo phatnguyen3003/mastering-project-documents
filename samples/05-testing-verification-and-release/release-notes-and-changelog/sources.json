@@ -1,1 +1,12 @@
-﻿[]
+[
+  {
+    "id": "changelog",
+    "title": "Changelog",
+    "url": "https://raw.githubusercontent.com/olivierlacan/keep-a-changelog/main/CHANGELOG.md",
+    "format": "md",
+    "source": "GitHub: olivierlacan/keep-a-changelog",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "663c710db14ea1168045f260b2bd4f9f8944f19fe6ece78bc52e1a46ef3243d9"
+  }
+]

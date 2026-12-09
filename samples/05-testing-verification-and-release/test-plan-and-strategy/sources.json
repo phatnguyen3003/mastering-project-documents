@@ -1,1 +1,12 @@
-﻿[]
+[
+  {
+    "id": "readme",
+    "title": "Testing",
+    "url": "https://raw.githubusercontent.com/microsoft/code-with-engineering-playbook/main/docs/automated-testing/README.md",
+    "format": "md",
+    "source": "GitHub: microsoft/code-with-engineering-playbook",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "296b4570e8fe41e3ae60193b26b102e016f35027f1e738ec4cb7c548df355559"
+  }
+]

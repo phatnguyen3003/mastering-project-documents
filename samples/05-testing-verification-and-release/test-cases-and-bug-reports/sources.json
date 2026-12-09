@@ -1,1 +1,12 @@
-﻿[]
+[
+  {
+    "id": "06-rtm",
+    "title": "Requirements Traceability Matrix (RTM)",
+    "url": "https://raw.githubusercontent.com/Vinayak-Koranga-Analyst/ba-toolkit/main/templates/06-rtm.md",
+    "format": "md",
+    "source": "GitHub: Vinayak-Koranga-Analyst/ba-toolkit",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "d7946daf79de998a38f8bc49c94647328b48412181038abf96ef0b5d22d2ab36"
+  }
+]

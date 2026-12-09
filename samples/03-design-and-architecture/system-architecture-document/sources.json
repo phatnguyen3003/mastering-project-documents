@@ -1,1 +1,12 @@
-﻿[]
+[
+  {
+    "id": "sad-template",
+    "title": "Solution Architecture Document (SAD) Template",
+    "url": "https://raw.githubusercontent.com/liemqv/sad-adr-best-practices/main/SAD-Template.md",
+    "format": "md",
+    "source": "GitHub: liemqv/sad-adr-best-practices",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "0f289abf78f2994b891bf291355521e1d8ec5db433abfe4d6f3c29fe3a242f76"
+  }
+]
