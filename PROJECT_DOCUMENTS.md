@@ -43,19 +43,19 @@ Use this checklist to track sample documents collected in [`samples/`](./samples
 *Build the deliverable, maintain code quality, and manage technical debt.*
 
 - [x] **Developer Onboarding & Environment Setup Guide** — Local setup, repo structure, coding standards, and contributing guidelines.
-- [ ] **Code Review & Pull Request Templates** — Checklists for quality, security, and test coverage.
-- [ ] **Technical Debt & Refactoring Log** — Tracked compromises and planned cleanup items.
+- [x] **Code Review & Pull Request Templates** — Checklists for quality, security, and test coverage.
+- [x] **Technical Debt & Refactoring Log** — Tracked compromises and planned cleanup items.
 
 ---
 
 ## 5. Testing, Verification & Release
 *Prove the product works, is safe to ship, and handle release/rollback.*
 
-- [ ] **Test Plan & Test Strategy** — Scope of unit, integration, E2E, performance, and security testing.
-- [ ] **Test Cases / QA Scripts & Bug Reports** — Step-by-step verification cases and defect tracking.
-- [ ] **User Acceptance Testing (UAT) Plan & Sign-Off** — Business/client validation checklist and formal approval to release.
-- [ ] **Rollback / Contingency Plan** — Exact steps to revert safely if a release fails.
-- [ ] **Release Notes / Changelog** — User-facing and internal summary of changes, fixes, and breaking updates.
+- [x] **Test Plan & Test Strategy** — Scope of unit, integration, E2E, performance, and security testing.
+- [x] **Test Cases / QA Scripts & Bug Reports** — Step-by-step verification cases and defect tracking.
+- [x] **User Acceptance Testing (UAT) Plan & Sign-Off** — Business/client validation checklist and formal approval to release.
+- [x] **Rollback / Contingency Plan** — Exact steps to revert safely if a release fails.
+- [x] **Release Notes / Changelog** — User-facing and internal summary of changes, fixes, and breaking updates.
 
 ---
 
