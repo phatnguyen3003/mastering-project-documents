@@ -1,1 +1,12 @@
-﻿[]
+[
+  {
+    "id": "07-uat-plan-and-script",
+    "title": "UAT Plan and Test Script",
+    "url": "https://raw.githubusercontent.com/Vinayak-Koranga-Analyst/ba-toolkit/main/templates/07-uat-plan-and-script.md",
+    "format": "md",
+    "source": "GitHub: Vinayak-Koranga-Analyst/ba-toolkit",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "131d1d87dc871cb918746f934d3b71355f71dcb358571e5a39832adc533d97c9"
+  }
+]

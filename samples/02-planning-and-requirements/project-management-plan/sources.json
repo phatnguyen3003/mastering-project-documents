@@ -1,1 +1,12 @@
-﻿[]
+[
+  {
+    "id": "root-project-management-plan",
+    "title": "Subsidiary management plans",
+    "url": "https://raw.githubusercontent.com/jerzydziewierz/PMBOK-doc-templates/master/PMBOK%20templates/Project%20Management%20Plans/root%20Project%20management%20plan.md",
+    "format": "md",
+    "source": "GitHub: jerzydziewierz/PMBOK-doc-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "f1a5ac3cd88355103f410763004aa933efae379a6ac2d929bac984c7617c4f16"
+  }
+]

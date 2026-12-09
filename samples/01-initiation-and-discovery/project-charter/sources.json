@@ -28,5 +28,15 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "259edaeddbe8993c8a217dc3f3105c7583fc6dbcf2f4f14dbe85a06a3d533a88"
+  },
+  {
+    "id": "index",
+    "title": "Project Charter: [Name here]",
+    "url": "https://raw.githubusercontent.com/profcase/project-charter-template/main/index.md",
+    "format": "md",
+    "source": "GitHub: profcase/project-charter-template",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "2d863e086e1e2e4dee29ac546c79a3f4d58b5baf20d78b28bc5310f93bf502a8"
   }
 ]
