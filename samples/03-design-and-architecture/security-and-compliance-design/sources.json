@@ -1,1 +1,32 @@
-﻿[]
+[
+  {
+    "id": "compliance-integration-framework",
+    "title": "Governance Compliance Integration Framework",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/governance/compliance-integration-framework.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "714afa5e126b144d86c4e5fe910738a165c085ea9e0097edf90bcf8f822365c7"
+  },
+  {
+    "id": "data-classification-and-access-policy",
+    "title": "Data classification and access policy: {Dataset, domain, or warehouse}",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/data-engineering/governance/data-classification-and-access-policy.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "b5caf2939751a8ca34520c38873b80afe34088c7b7a3dbf3d45617c6d7f59081"
+  },
+  {
+    "id": "security-considerations",
+    "title": "Security Considerations",
+    "url": "https://raw.githubusercontent.com/OAI/OpenAPI-Specification/main/SECURITY_CONSIDERATIONS.md",
+    "format": "md",
+    "source": "GitHub: OAI/OpenAPI-Specification",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "2458872ea8d67cd7397c2d5d7cbc513e877ac61bcaac86bb68aa8e8b107716a6"
+  }
+]

@@ -1,1 +1,32 @@
-﻿[]
+[
+  {
+    "id": "test-case-specification",
+    "title": "Test cases: {Feature or area}",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/foundations/test-case-specification.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "dc96933986be69f153ed5a1369683ff9fdb30c77fdec422e8db90db24564c008"
+  },
+  {
+    "id": "bug-report",
+    "title": "Bug: {What a user would say went wrong}",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/foundations/bug-report.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "ea22e9eac3e60a349b069dffda5361b70e764297a7796b8f2fa23c1965087d4f"
+  },
+  {
+    "id": "bug-template",
+    "title": "JIRA Bug Template",
+    "url": "https://raw.githubusercontent.com/manavpthaker/pm-toolkit/main/templates/jira/bug-template.md",
+    "format": "md",
+    "source": "GitHub: manavpthaker/pm-toolkit",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "cfdd1202ee9a73fcb792673533d9b618f4486402573adc486bcbc8ef996e878f"
+  }
+]

@@ -1,1 +1,32 @@
-﻿[]
+[
+  {
+    "id": "data-model",
+    "title": "Data model: {System or domain}",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/foundations/data-model.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "a8797a3aa16c4a588afb6d803a3f270f540b1f0df8d50410873cbb70a2a6de03"
+  },
+  {
+    "id": "data-lineage-record",
+    "title": "Data lineage record: {Dataset name}",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/data-engineering/governance/data-lineage-record.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "05e5aa7556d1fc44cc3f28f6dc0ed95aac380692e3f464d83ecda8c8434d88e8"
+  },
+  {
+    "id": "data-dictionary-v0-1-0",
+    "title": "Build report: `data-dictionary` v0.1.0",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/bundle-builds/reports/data-dictionary_v0.1.0.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "714ee43d6e31d95463f080272e69fd671b42f3baf796835a2a81241f78c430eb"
+  }
+]

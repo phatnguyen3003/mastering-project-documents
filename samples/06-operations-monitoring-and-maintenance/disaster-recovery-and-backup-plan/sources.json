@@ -1,1 +1,32 @@
-﻿[]
+[
+  {
+    "id": "disaster-recovery-plan",
+    "title": "Disaster recovery plan: {System or service}",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/platform-engineering/resilience/disaster-recovery-plan.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "69d9e7f997bd188a9b8c3e75e347451cc5d45d6379571da3c4211c126ea00315"
+  },
+  {
+    "id": "disaster-recovery-template",
+    "title": "Disaster Recovery Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/templates/disaster_recovery_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "7afc2f9f6dd6846d80d4470eb3c94ac0bd9a347162162dffa697f53ca3132370"
+  },
+  {
+    "id": "business-continuity-plan-v0-1-0",
+    "title": "Build report: `business-continuity-plan` v0.1.0",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/bundle-builds/reports/business-continuity-plan_v0.1.0.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "c21e3877655bdd5fd56cda063f858fe5302c699a2f44a837d8aa24acbb82872d"
+  }
+]

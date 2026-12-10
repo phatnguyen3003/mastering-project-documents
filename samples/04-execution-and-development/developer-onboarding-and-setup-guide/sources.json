@@ -1,1 +1,32 @@
-﻿[]
+[
+  {
+    "id": "developmentguide",
+    "title": "Development Guide",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/PM%20Tools%20Templates%20-%20Q3%202025%20Delivery%20Cycle/Agile/Documentation/DevelopmentGuide.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "d239abd0f4cec096b411352509d513a46b5d6ac6b2890d2d029332fdc5d8ec06"
+  },
+  {
+    "id": "coding-standards",
+    "title": "Coding Standards",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/foundations/coding-standards.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "205ab695702289e8bbb1d017bc023ec3f55d2716554f732b96d38f03ac3c5ddf"
+  },
+  {
+    "id": "contributing-guide",
+    "title": "Contributing",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/foundations/contributing-guide.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "1b9899e2a1b7d592dff3bacbc24f78b884ca1d8bba4715894c2c96d2f47c5bf9"
+  }
+]

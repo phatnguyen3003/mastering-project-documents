@@ -1,1 +1,32 @@
-﻿[]
+[
+  {
+    "id": "project-schedule-template",
+    "title": "PROJECT SCHEDULE",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/Traditional/Process_Groups/Planning/project_schedule_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "e8e6d83ad07237fa00f22b3c6d32cc8718fa4c4c5890240260f32ac00ea33ad9"
+  },
+  {
+    "id": "product-backlog-template",
+    "title": "PRODUCT BACKLOG",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/Agile/Templates/product_backlog_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "8be22663e8b335e44e03b60db2e269877343d4d3dc0d81cde44ee14a589cc54c"
+  },
+  {
+    "id": "index",
+    "title": "Sample WBS Markdown Project File",
+    "url": "https://raw.githubusercontent.com/Himenon/wbs-template/master/src/index.md",
+    "format": "md",
+    "source": "GitHub: Himenon/wbs-template",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "c8c7abf15ec98d3b03269885e70b7e63d00d3badae3eb8c2822eef18ae1880d6"
+  }
+]

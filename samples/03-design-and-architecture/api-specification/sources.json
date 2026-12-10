@@ -1,1 +1,32 @@
-﻿[]
+[
+  {
+    "id": "api-specs",
+    "title": "API Specification: Template Selector",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/PM%20Tools%20Templates%20-%20Q3%202025%20Delivery%20Cycle/Agile/Documentation/TemplateSelector/Technical/api-specs.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "0370ae4303c241787d982883df9db7051224c454defe885b80b11c345db14966"
+  },
+  {
+    "id": "petstore",
+    "title": "Petstore",
+    "url": "https://raw.githubusercontent.com/OAI/OpenAPI-Specification/main/_archive_/schemas/v3.0/pass/petstore.yaml",
+    "format": "yaml",
+    "source": "GitHub: OAI/OpenAPI-Specification",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "598136cb904e17e8eeead51ae33dd8d401fdff455d2d74f3869c4aa5f2742266"
+  },
+  {
+    "id": "api-with-examples",
+    "title": "Api With Examples",
+    "url": "https://raw.githubusercontent.com/OAI/OpenAPI-Specification/main/_archive_/schemas/v3.0/pass/api-with-examples.yaml",
+    "format": "yaml",
+    "source": "GitHub: OAI/OpenAPI-Specification",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "f7dc3d69f69ca11ae3e7e6ee702aff13fee3faca565033058d9fd073a15d9d45"
+  }
+]

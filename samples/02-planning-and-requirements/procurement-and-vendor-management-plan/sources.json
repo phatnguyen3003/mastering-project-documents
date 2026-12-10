@@ -1,1 +1,32 @@
-﻿[]
+[
+  {
+    "id": "vpm-use-case-cui-nuclear-it-vendor-performance-management",
+    "title": "VPM Use Case: CUI-Aware IT Vendor Performance Management in Nuclear-Related Environments",
+    "url": "https://raw.githubusercontent.com/RL526/vendor-performance-management-templates/main/VPM-Use-Case-CUI-Nuclear-IT-Vendor-Performance-Management.md",
+    "format": "md",
+    "source": "GitHub: RL526/vendor-performance-management-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "0f114b0f633a82fea8c9bb368c7ff84d93cc24e4ce74710d994148dbb52de912"
+  },
+  {
+    "id": "vpm-use-case-cloud-infrastructure-sla-breach",
+    "title": "VPM Use Case: Cloud Infrastructure Vendor SLA Breach & Performance Recovery",
+    "url": "https://raw.githubusercontent.com/RL526/vendor-performance-management-templates/main/VPM-Use-Case-Cloud-Infrastructure-SLA-Breach.md",
+    "format": "md",
+    "source": "GitHub: RL526/vendor-performance-management-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "857eb841c1981c547f13274a77e77fdacbbb121ecdf8b291f43a4317662de5f3"
+  },
+  {
+    "id": "data-contract",
+    "title": "Data contract: {Dataset name}",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/data-engineering/foundations/data-contract.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "6697ea64b8aa563567fdf3bba4884552fd6cb086c996b3534e740363db4b41d7"
+  }
+]

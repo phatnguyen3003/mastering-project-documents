@@ -1,1 +1,32 @@
-﻿[]
+[
+  {
+    "id": "project-management-plan-template",
+    "title": "PROJECT MANAGEMENT PLAN",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/Traditional/Process_Groups/Planning/project_management_plan_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "9690ce79ac30c4f9a876744e723a2bc73a087f804932e1ee1f14992887b1afd1"
+  },
+  {
+    "id": "hybrid-project-management-plan-template",
+    "title": "Hybrid Project Management Plan",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/site/dist/downloads/hybrid-project-management-plan-template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "cf73db0a0ece70364648a69a55a1c589af37c80b7ddafea614c7449b0ed1bca3"
+  },
+  {
+    "id": "configuration-management-plan",
+    "title": "Configuration management plan: {System or programme}",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/foundations/configuration-management-plan.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "32aed9d4401bb7c18f6f83876bac7400007bc4310e6656b94a835c25e3ef870f"
+  }
+]

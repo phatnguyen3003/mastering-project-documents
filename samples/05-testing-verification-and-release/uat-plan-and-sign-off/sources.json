@@ -1,1 +1,32 @@
-﻿[]
+[
+  {
+    "id": "uat-plan-template",
+    "title": "User Acceptance Testing (UAT) Plan Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/Traditional/Templates/uat_plan_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "8544b707c90ede12cd6f0661ccb56279148b16fb7c33fcc2904bfcca94357863"
+  },
+  {
+    "id": "uat-strategy-template",
+    "title": "User Acceptance Testing (UAT) Strategy Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/Traditional/Templates/uat_strategy_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "d8c75c7b9dbdfa152f710229454ad1ee77ec16b301af0c790ee1a155701b27ee"
+  },
+  {
+    "id": "uat-feedback-canvas",
+    "title": "UAT Feedback Canvas",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/Agile/Tools/uat_feedback_canvas.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "2a5e11830e5e67fbba44b48ef28530b634725d94bf634834bff3c4b3868a36d1"
+  }
+]

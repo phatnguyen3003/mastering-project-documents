@@ -1,1 +1,132 @@
-﻿[]
+[
+  {
+    "id": "product-requirements-document",
+    "title": "Product Requirements Document",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/requirements/product-requirements-document.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "e16b7d134c195b47473d6f0a5f8fbd108032f62cf8752a41d1d008245c5fed31"
+  },
+  {
+    "id": "prd-example",
+    "title": "Saved Views for Dashboards",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/prd/prd_example.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "393ebb02ae8e50c626d81de7ed8766d72e0f8bf9fc1a7aab1658dac4e76b56a7"
+  },
+  {
+    "id": "prd-template",
+    "title": "Product Requirements Document (PRD)",
+    "url": "https://raw.githubusercontent.com/manavpthaker/pm-toolkit/main/templates/product/prd-template.md",
+    "format": "md",
+    "source": "GitHub: manavpthaker/pm-toolkit",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "e261531cdba65dbb2e22010be72caafd137ac844e67d32b7f88165fa8c8ce7aa"
+  },
+  {
+    "id": "collaboration-prd",
+    "title": "Product Requirements Document: Real-Time Collaboration Platform",
+    "url": "https://raw.githubusercontent.com/SpillwaveSolutions/document-specialist-skill/main/skills/documentation-specialist/references/examples/greenfield/collaboration-prd.md",
+    "format": "md",
+    "source": "GitHub: SpillwaveSolutions/document-specialist-skill",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "483cd872b74c391a9f74b48cbeb42bfb2e309170384d0a1eb55a77ff8a6d6241"
+  },
+  {
+    "id": "requirements-prd",
+    "title": "Product Requirements Document (PRD)",
+    "url": "https://raw.githubusercontent.com/SpillwaveSolutions/document-specialist-skill/main/skills/documentation-specialist/references/templates/markdown/requirements-prd.md",
+    "format": "md",
+    "source": "GitHub: SpillwaveSolutions/document-specialist-skill",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "710a28721d380881d517d35c15d4856004940db7632ac3c9f77cd45e979d1dc5"
+  },
+  {
+    "id": "prd-template-2",
+    "title": "[Initiative Name]",
+    "url": "https://raw.githubusercontent.com/anatasof/NatPRD/main/templates/prd-template.md",
+    "format": "md",
+    "source": "GitHub: anatasof/NatPRD",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "211f1e221f472ede0ef9b05bba7aade9af43e2d2f7e9bc04b22b4b0e79611e05"
+  },
+  {
+    "id": "prd-summary-template",
+    "title": "PRD Summary — [Initiative Name]",
+    "url": "https://raw.githubusercontent.com/anatasof/NatPRD/main/templates/prd-summary-template.md",
+    "format": "md",
+    "source": "GitHub: anatasof/NatPRD",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "a56cdd49d1f5903a5604683a7b4d924665651a1870fa3081cbc107beb3a3edfc"
+  },
+  {
+    "id": "prd",
+    "title": "Product Requirement Document Template",
+    "url": "https://raw.githubusercontent.com/opulo-inc/prd-template/main/prd.md",
+    "format": "md",
+    "source": "GitHub: opulo-inc/prd-template",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "aa975175951e31e686eb60bead218508c7a66be5adf44deb12b35bbf44af5ecd"
+  },
+  {
+    "id": "prd-template-3",
+    "title": "Prd Template",
+    "url": "https://raw.githubusercontent.com/booya1986/PRD_Tamplet/main/PRD-Template.md",
+    "format": "md",
+    "source": "GitHub: booya1986/PRD_Tamplet",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "f506cbfb00be15bc0e45e88e5255d16de717b6b75e6df140a9ea48c6dc5041f5"
+  },
+  {
+    "id": "template-prd",
+    "title": "[Product Name]",
+    "url": "https://raw.githubusercontent.com/todd-valentine/ProductRequirementsDocumentSample/main/template-prd.md",
+    "format": "md",
+    "source": "GitHub: todd-valentine/ProductRequirementsDocumentSample",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "760741fa071fcdc3a4a9feffd5b8423e09509c5553155843e2ce3e1b4eeaf1af"
+  },
+  {
+    "id": "prd-2",
+    "title": "{{Product or initiative name}}",
+    "url": "https://raw.githubusercontent.com/ANcpLua/PRD-Template-Product-Requirements-Document/main/templates/prd.md",
+    "format": "md",
+    "source": "GitHub: ANcpLua/PRD-Template-Product-Requirements-Document",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "43bd2261f4a2c4563a8f24c25db7a2dbb0d5502b3da9eef5dd5eef0c6bcde5b1"
+  },
+  {
+    "id": "living-prd",
+    "title": "Checkout recovery — Living PRD",
+    "url": "https://raw.githubusercontent.com/OrgSignals/ai-dlc-templates/main/examples/checkout-recovery/living-prd.md",
+    "format": "md",
+    "source": "GitHub: OrgSignals/ai-dlc-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "3974ef25292218bc08eefe5b630a6fd02f86a2440266e90c470107b038c64b7a"
+  },
+  {
+    "id": "prd-template-full",
+    "title": "{{title}}",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/prd/prd_template-full.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "b127701b07aee5766f95b5e896cd43b39b88e5f340c8c312b9f5b24c3f048399"
+  }
+]

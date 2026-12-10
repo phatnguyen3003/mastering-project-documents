@@ -1,1 +1,32 @@
-﻿[]
+[
+  {
+    "id": "architecture",
+    "title": "Technical Architecture Document",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/PM%20Tools%20Templates%20-%20Q3%202025%20Delivery%20Cycle/Agile/Documentation/TemplateSelector/Technical/architecture.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "024aafb725db17a4f3d0c8fc893bf7456a0095bad41c498e8a3f2fbb302631c3"
+  },
+  {
+    "id": "04-system-map-template",
+    "title": "System Map Template",
+    "url": "https://raw.githubusercontent.com/parambahia/agents-folder/main/04%20%E2%80%94%20System%20Map%20Template.md",
+    "format": "md",
+    "source": "GitHub: parambahia/agents-folder",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "751309b511f4c3417229c31c1d199dbdbfd0c4697fc30ba865b63052d384432a"
+  },
+  {
+    "id": "enus-template",
+    "title": "📘 Initial Project Documentation",
+    "url": "https://raw.githubusercontent.com/Gabriel-Pink/project-blueprint-template/main/enUS-template.md",
+    "format": "md",
+    "source": "GitHub: Gabriel-Pink/project-blueprint-template",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "996d4f12ac0ea75b4e4d1d597240933108d16c321e95504c74fbccd57f5a1609"
+  }
+]

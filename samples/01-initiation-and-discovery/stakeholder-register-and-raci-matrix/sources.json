@@ -1,1 +1,32 @@
-﻿[]
+[
+  {
+    "id": "raci",
+    "title": "ZorEWS — RACI Matrix",
+    "url": "https://raw.githubusercontent.com/tc-Team-1997/ZorEWS/a998988b5e5da5b36c15d4b60d733652b8e63b47/docs/raci.md",
+    "format": "md",
+    "source": "GitHub: tc-Team-1997/ZorEWS",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "92e31707ec64b76a1e20bd51efd972b2b65074862e19770e90e56cb994d8a224"
+  },
+  {
+    "id": "stakeholder-communication-planning",
+    "title": "Stakeholder Communication Planning - Traditional/Waterfall Projects",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/Traditional/Process_Groups/Planning/stakeholder_communication_planning.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "11ddff94dc0f59a40ea87afc4f6ef2d624c4713e12865a963276f065df3ad416"
+  },
+  {
+    "id": "stakeholder-communication-planning-2",
+    "title": "Stakeholder Communication Planning - Agile Projects",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/Agile/Templates/stakeholder_communication_planning.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "89694b38b8ae51fa2426ea8372e8b17a7e323abe43a54b7c65f71ad71c7e4825"
+  }
+]

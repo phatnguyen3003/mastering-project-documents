@@ -1,1 +1,32 @@
-﻿[]
+[
+  {
+    "id": "code-review-guidelines",
+    "title": "Code review guidelines",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/foundations/code-review-guidelines.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "40505718097c6301d634ac87773d6f1dd58eceacaf74b8b4877f9a1c1c511a46"
+  },
+  {
+    "id": "pull-request-template",
+    "title": "{What this change does, in one line}",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/foundations/pull-request-template.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "75b26388b6b7afdd19d4131a210d3e21aa784fd7764249f8b6f5b776f230e4da"
+  },
+  {
+    "id": "looking-for",
+    "title": "What to look for in a code review",
+    "url": "https://raw.githubusercontent.com/google/eng-practices/master/review/reviewer/looking-for.md",
+    "format": "md",
+    "source": "GitHub: google/eng-practices",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "0a6643fc4ce2bc73e4d7a4ac01df694085adf9bd70cb499c5e8645dfd8c1f839"
+  }
+]

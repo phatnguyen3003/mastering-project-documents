@@ -1,1 +1,32 @@
-﻿[]
+[
+  {
+    "id": "designdoc",
+    "title": "UX Design Document: Template Selector",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/PM%20Tools%20Templates%20-%20Q3%202025%20Delivery%20Cycle/Agile/Documentation/TemplateSelector/UX/DesignDoc.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "6c08a6639dbaa5f3a1b4e7cdeaa806c20eb165f8f0bd94d29d37c4e8cc8516fc"
+  },
+  {
+    "id": "templateselector",
+    "title": "Template Selector Wireframes",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/PM%20Tools%20Templates%20-%20Q3%202025%20Delivery%20Cycle/Agile/Documentation/TemplateSelector/UX/wireframes/TemplateSelector.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "3bbe9adea31e2d9c9924de96808d0be419594f2a1e0867aad98234984018aa64"
+  },
+  {
+    "id": "design-brief-v0-1-0",
+    "title": "Build report: `design-brief` v0.1.0",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/bundle-builds/reports/design-brief_v0.1.0.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "5140391da2722744aa1b90c129a7bc24bc82bbcb4508265000ab86f15fb36959"
+  }
+]

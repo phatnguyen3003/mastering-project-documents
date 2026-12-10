@@ -1,1 +1,32 @@
-﻿[]
+[
+  {
+    "id": "release-notes",
+    "title": "{Product} {version or date}",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/foundations/release-notes.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "1494c6bafd4623d4690b77d20091734410da344b098510318a49aa20c343f641"
+  },
+  {
+    "id": "changelog",
+    "title": "Changelog",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/foundations/changelog.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "418c2aeb77177852dcde9cf5dd14f8f1d195b0dd0f40ee1667e99139ef8ca383"
+  },
+  {
+    "id": "release-notes-v1-2-0",
+    "title": "Full pipeline (NFR generation runs automatically after Phase 2):",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/tools/requirements-structuring-cli/RELEASE_NOTES_v1.2.0.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "ae952a7d3ea138017717963d295a50066aaec6170ebde99caf20529da49e0791"
+  }
+]

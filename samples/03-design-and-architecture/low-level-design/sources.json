@@ -1,1 +1,32 @@
-﻿[]
+[
+  {
+    "id": "technical-design-document-template",
+    "title": "Technical Design Document Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/templates/technical_design_document_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "d3b819ad32db7f5e0f3263fddf5646a64b622114b9efefe75a844e6a09401f81"
+  },
+  {
+    "id": "tdd",
+    "title": "Technical Design Document (TDD)",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/PM%20Tools%20Templates%20-%20Q3%202025%20Delivery%20Cycle/Agile/Documentation/TDD.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "a2f5e43727232a8df556842ee1176a66d4f5b89a96f3c4cf2ba28913bce0c1db"
+  },
+  {
+    "id": "data-pipeline-design-document",
+    "title": "Data pipeline design document: {Pipeline name}",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/data-engineering/foundations/data-pipeline-design-document.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "c41aa3745d513d506ef2cf528b6611cbba4986d4683a05cba628852f5d247ea1"
+  }
+]
