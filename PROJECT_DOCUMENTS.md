@@ -62,25 +62,25 @@ Use this checklist to track sample documents collected in [`samples/`](./samples
 ## 6. Operations, Monitoring & Maintenance
 *Keep the system healthy, support users, and handle incidents.*
 
-- [ ] **Runbooks / Standard Operating Procedures (SOPs)** — Step-by-step guides for routine ops, alerts, and troubleshooting.
-- [ ] **Service Level Agreement (SLA) & SLOs** — Uptime commitments, response times, and error budgets.
-- [ ] **Monitoring & Alerting Guide** — Dashboards, metrics, log queries, and escalation paths.
-- [ ] **Incident Report & Post-Mortem (RCA)** — Timeline, root cause analysis, impact, and preventative action items.
-- [ ] **User Manual / Knowledge Base / FAQ** — End-user documentation and training guides.
-- [ ] **Disaster Recovery (DR) & Backup Plan** — RPO/RTO targets and restoration procedures.
+- [x] **Runbooks / Standard Operating Procedures (SOPs)** — Step-by-step guides for routine ops, alerts, and troubleshooting.
+- [x] **Service Level Agreement (SLA) & SLOs** — Uptime commitments, response times, and error budgets.
+- [x] **Monitoring & Alerting Guide** — Dashboards, metrics, log queries, and escalation paths.
+- [x] **Incident Report & Post-Mortem (RCA)** — Timeline, root cause analysis, impact, and preventative action items.
+- [x] **User Manual / Knowledge Base / FAQ** — End-user documentation and training guides.
+- [x] **Disaster Recovery (DR) & Backup Plan** — RPO/RTO targets and restoration procedures.
 
 ---
 
 ## 7. Closure & Handover
 *Formally finish the project and capture lessons learned.*
 
-- [ ] **Project Closure Report** — Final delivery summary vs. baseline scope, budget, and schedule.
-- [ ] **Lessons Learned / Retrospective Report** — What went well, what didn't, and process improvements for future projects.
+- [x] **Project Closure Report** — Final delivery summary vs. baseline scope, budget, and schedule.
+- [x] **Lessons Learned / Retrospective Report** — What went well, what didn't, and process improvements for future projects.
 
 ---
 
 ## 8. Cross-Cutting Documents (All States)
 *Maintain living governance and traceability from start to finish.*
 
-- [ ] **RAID Log** — Risks, Assumptions, Issues, and Dependencies.
-- [ ] **Change Request (CR) / Change Log** — Formal requests to alter scope, timeline, or budget, plus impact assessment.
+- [x] **RAID Log** — Risks, Assumptions, Issues, and Dependencies.
+- [x] **Change Request (CR) / Change Log** — Formal requests to alter scope, timeline, or budget, plus impact assessment.
