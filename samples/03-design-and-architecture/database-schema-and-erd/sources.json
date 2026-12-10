@@ -28,5 +28,15 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "714ee43d6e31d95463f080272e69fd671b42f3baf796835a2a81241f78c430eb"
+  },
+  {
+    "id": "schema",
+    "title": "Schema",
+    "url": "https://raw.githubusercontent.com/prisma/prisma-examples/latest/orm/express/prisma/schema.prisma",
+    "format": "prisma",
+    "source": "GitHub: prisma/prisma-examples",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "050857806c75c2fffb73ee79c3d89dde2791ab400fcec74cb54442686e81dda6"
   }
 ]

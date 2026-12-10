@@ -28,5 +28,25 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "1b9899e2a1b7d592dff3bacbc24f78b884ca1d8bba4715894c2c96d2f47c5bf9"
+  },
+  {
+    "id": "agents",
+    "title": "AGENTS Guidelines for This Repository",
+    "url": "https://raw.githubusercontent.com/agentsmd/agents.md/main/AGENTS.md",
+    "format": "md",
+    "source": "GitHub: agentsmd/agents.md",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "7f8ae31d13502bb23b1629151405fa40637da8d3b0dd7545eb295c1ec45ab2c9"
+  },
+  {
+    "id": "architecture",
+    "title": "Architecture",
+    "url": "https://raw.githubusercontent.com/rust-lang/rust-analyzer/master/docs/book/src/contributing/architecture.md",
+    "format": "md",
+    "source": "GitHub: rust-lang/rust-analyzer",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "c75df88c432dd70eefac08c12d753520d778a0a7d16e322d09175eeedc53e143"
   }
 ]

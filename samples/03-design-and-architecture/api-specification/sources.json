@@ -28,5 +28,25 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "f7dc3d69f69ca11ae3e7e6ee702aff13fee3faca565033058d9fd073a15d9d45"
+  },
+  {
+    "id": "openapi",
+    "title": "Openapi",
+    "url": "https://raw.githubusercontent.com/realworld-apps/realworld/main/specs/api/openapi.yml",
+    "format": "yml",
+    "source": "GitHub: realworld-apps/realworld",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "c5d1cfc6fad0d4c93d3294248e6521849255e17c084e5673204228154e80939b"
+  },
+  {
+    "id": "openapi-2",
+    "title": "Openapi",
+    "url": "https://raw.githubusercontent.com/swagger-api/swagger-petstore/master/src/main/resources/openapi.yaml",
+    "format": "yaml",
+    "source": "GitHub: swagger-api/swagger-petstore",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "65cfe2e8826c81db0eea34c51d18da3a305ae4840f1a778cd63b89d396efb687"
   }
 ]

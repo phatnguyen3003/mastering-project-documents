@@ -128,5 +128,65 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "b127701b07aee5766f95b5e896cd43b39b88e5f340c8c312b9f5b24c3f048399"
+  },
+  {
+    "id": "prd-template-4",
+    "title": "Product Requirements Document (PRD)",
+    "url": "https://raw.githubusercontent.com/ugur10/prd-template/main/PRD_TEMPLATE.md",
+    "format": "md",
+    "source": "GitHub: ugur10/prd-template",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "dcc2ca60dee7229504eb57e2bed4020c1e742c9d57d3dbcaff62a24ae48918ba"
+  },
+  {
+    "id": "example-prd",
+    "title": "Product Requirements Document: Smart Trading Alerts",
+    "url": "https://raw.githubusercontent.com/ugur10/prd-template/main/EXAMPLE_PRD.md",
+    "format": "md",
+    "source": "GitHub: ugur10/prd-template",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "7b572977120af20414d5cfa0a256d586b19f3dd17f6e2320f6d8b38f7e0cca76"
+  },
+  {
+    "id": "stripe-prd",
+    "title": "PRD: Stripe AI Billing Primitives - Native Credit Ledger and Agentic Payment Rails",
+    "url": "https://raw.githubusercontent.com/004mayank/product-prd/main/stripe-prd.md",
+    "format": "md",
+    "source": "GitHub: 004mayank/product-prd",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "35b2fcb419c5b20686b09416d41fc7b2c7d1fdc847e73471c2eaf8b09db6d100"
+  },
+  {
+    "id": "github-review-routing-prd",
+    "title": "PRD: Review Inbox + Load-Aware Routing in GitHub (Reduce PR Review Latency Without Increasing Reviewer Burnout)",
+    "url": "https://raw.githubusercontent.com/004mayank/product-prd/main/github-review-routing-prd.md",
+    "format": "md",
+    "source": "GitHub: 004mayank/product-prd",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "2496650edca3f380b5a6f5b8ff4eb4c75ff6fc89dfc2953d4a6c6199966fa997"
+  },
+  {
+    "id": "zomato-reduce-checkout-abandonment-prd",
+    "title": "PRD: Reduce Checkout Abandonment in Zomato Ordering Flow",
+    "url": "https://raw.githubusercontent.com/004mayank/product-prd/main/zomato-reduce-checkout-abandonment-prd.md",
+    "format": "md",
+    "source": "GitHub: 004mayank/product-prd",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "612204252dd1d00adfb420b17a489e427d1ca015db64e7b695ec9100cfbd4825"
+  },
+  {
+    "id": "slack-messaging-prd",
+    "title": "PRD: Notification Load Shaping in Slack (Reduce Overload, Improve Response Reliability)",
+    "url": "https://raw.githubusercontent.com/004mayank/product-prd/main/slack-messaging-prd.md",
+    "format": "md",
+    "source": "GitHub: 004mayank/product-prd",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "3d4198896b1fba814c6db2609bcf40a6a3d8e8df3ecb602cafc7bf6220f9e87c"
   }
 ]

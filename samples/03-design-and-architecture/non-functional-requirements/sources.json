@@ -28,5 +28,25 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "75ac018d3d27b53a4a95d57c650372ae0df5d2ef093abdb9a1e54fbc795b6b1e"
+  },
+  {
+    "id": "non-functional-requirements-capture-guide",
+    "title": "Non-Functional Requirements Capture",
+    "url": "https://raw.githubusercontent.com/microsoft/code-with-engineering-playbook/main/docs/design/design-patterns/non-functional-requirements-capture-guide.md",
+    "format": "md",
+    "source": "GitHub: microsoft/code-with-engineering-playbook",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "05438de64bf0324a4f0261420bb6f10202864d6493aa14c8edf0da3261abe520"
+  },
+  {
+    "id": "nfr",
+    "title": "X-Road Non-Functional Requirements",
+    "url": "https://raw.githubusercontent.com/nordic-institute/X-Road-development/master/NFR.md",
+    "format": "md",
+    "source": "GitHub: nordic-institute/X-Road-development",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "81d5d36d14d1968c17e00c7b933f6167c3ab6d0c24c2c6c7c3a2a471aba73a29"
   }
 ]

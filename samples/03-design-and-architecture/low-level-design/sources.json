@@ -28,5 +28,15 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "c41aa3745d513d506ef2cf528b6611cbba4986d4683a05cba628852f5d247ea1"
+  },
+  {
+    "id": "sdd-template",
+    "title": "Software Design Description",
+    "url": "https://raw.githubusercontent.com/jam01/SDD-Template/master/sdd-template.md",
+    "format": "md",
+    "source": "GitHub: jam01/SDD-Template",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "bfe642e43f95effe923aa17203a57f6713cea920f3984a5b5608632d3476762a"
   }
 ]

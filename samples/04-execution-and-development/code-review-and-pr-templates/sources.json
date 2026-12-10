@@ -28,5 +28,15 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "0a6643fc4ce2bc73e4d7a4ac01df694085adf9bd70cb499c5e8645dfd8c1f839"
+  },
+  {
+    "id": "pull-request-template-2",
+    "title": "Pull Request Template",
+    "url": "https://raw.githubusercontent.com/microsoft/code-with-engineering-playbook/main/.github/pull_request_template.md",
+    "format": "md",
+    "source": "GitHub: microsoft/code-with-engineering-playbook",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "b536fa3a83b89ec9aee37027f6a1100f51a244d332345a73ed17e55a9276c500"
   }
 ]

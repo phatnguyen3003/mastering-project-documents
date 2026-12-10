@@ -28,5 +28,35 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "d536099fae7d1baa3da956972acfd9b5243c1fde5df5b582df220b196ba5ef57"
+  },
+  {
+    "id": "brd-template-babok-v3",
+    "title": "Business Requirements Document (BRD)",
+    "url": "https://raw.githubusercontent.com/codefinity/brd-frd-documents/main/BRD-IIBAs-BABOK-Guide-v3/BRD_Template_BABOK_v3.md",
+    "format": "md",
+    "source": "GitHub: codefinity/brd-frd-documents",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "f51370db45a51c5951c827da9fdcd717083ba4d183f6c689a52846b44d486b7e"
+  },
+  {
+    "id": "brd-example-ecommerce-portal-tarang-direct",
+    "title": "Business Requirements Document (BRD)",
+    "url": "https://raw.githubusercontent.com/codefinity/brd-frd-documents/main/BRD-IIBAs-BABOK-Guide-v3/BRD_Example_Ecommerce_Portal_Tarang_Direct.md",
+    "format": "md",
+    "source": "GitHub: codefinity/brd-frd-documents",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "789046ee55ac69c9f3865c25566db8b9205e56435cfdea8b0f04e7d8bb27b23f"
+  },
+  {
+    "id": "03-brd",
+    "title": "Business Requirements Document (BRD)",
+    "url": "https://raw.githubusercontent.com/Vinayak-Koranga-Analyst/ba-toolkit/main/templates/03-brd.md",
+    "format": "md",
+    "source": "GitHub: Vinayak-Koranga-Analyst/ba-toolkit",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "bbec19bda7ed61c1e4949f5cb27356029451afa8867f9fe80431399daff99942"
   }
 ]

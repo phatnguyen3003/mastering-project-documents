@@ -28,5 +28,15 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "c8c7abf15ec98d3b03269885e70b7e63d00d3badae3eb8c2822eef18ae1880d6"
+  },
+  {
+    "id": "dd-project-schedule",
+    "title": "dd Project schedule",
+    "url": "https://raw.githubusercontent.com/jerzydziewierz/PMBOK-doc-templates/master/PMBOK%20templates/Project%20Documents/dd%20Project%20schedule.md",
+    "format": "md",
+    "source": "GitHub: jerzydziewierz/PMBOK-doc-templates",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "34939a736e63b973c6b663e7a1760750e2c9fb933beeb150211fa9e141ad96cc"
   }
 ]
