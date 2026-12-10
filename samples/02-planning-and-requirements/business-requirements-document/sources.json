@@ -58,5 +58,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "bbec19bda7ed61c1e4949f5cb27356029451afa8867f9fe80431399daff99942"
+  },
+  {
+    "id": "business-case-c",
+    "title": "{{template_title}}",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/staging/sanitized-templates/templates/business-case/Business_Case_C.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "44a72da870469f184a172d633383db3128d1646b29f5d8170bb902791fa8e253"
+  },
+  {
+    "id": "decision-record-template-for-business-case",
+    "title": "Decision record template for business case",
+    "url": "https://raw.githubusercontent.com/joelparkerhenderson/architecture-decision-record/main/architecture-decision-record.github.io/src/content/locales/en-001/templates/decision-record-template-for-business-case.md",
+    "format": "md",
+    "source": "GitHub: joelparkerhenderson/architecture-decision-record",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "c77f77be4fb3c44c83909c3ec79a4feaa9a00c76054a7bc04a546b458a026ff7"
+  },
+  {
+    "id": "template-ng-tala-ng-desisyon-para-sa-business-case",
+    "title": "Template ng tala ng desisyon para sa business case",
+    "url": "https://raw.githubusercontent.com/joelparkerhenderson/architecture-decision-record/main/architecture-decision-record.github.io/src/content/locales/tl-001/template/template-ng-tala-ng-desisyon-para-sa-business-case.md",
+    "format": "md",
+    "source": "GitHub: joelparkerhenderson/architecture-decision-record",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "4f932be6a54f96781dc12515d57e429dc32f7cbb45b47c77e5efc0e45f9708bc"
+  },
+  {
+    "id": "advanced-business-case-template",
+    "title": "Advanced Business Case Template — Moved",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/business-stakeholder-suite/financial-governance/enhanced-business-cases/advanced-business-case-template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "eabc0ad425b300e3cfb2d89582a3e5fecbfcead41953104acef7eb3d7d71dc5b"
+  },
+  {
+    "id": "value-analysis-framework",
+    "title": "Value Analysis Framework",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/business-stakeholder-suite/financial-governance/enhanced-business-cases/value-analysis-framework.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "4f76458fd34f37b9005e3b6b0617ab9365418b5acf52183b312d56632726be54"
+  },
+  {
+    "id": "business-case",
+    "title": "Business Case Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/role-based-toolkits/project-manager/essential-templates/business-case.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "5c992ec76d415022397ac6394c96533d3d87437976c0457ebc7f6821fac7b3f8"
+  },
+  {
+    "id": "business-case-c-2",
+    "title": "BusinessCaseC",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/staging/enhanced-templates/business-case-c.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "e72d72dcdf99624f70ee93c7290b80ac853393b0a201d9a7dcfa6b93a95ac23a"
+  },
+  {
+    "id": "business-case-template-2",
+    "title": "{{project_name}} Business Case",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/staging/enhanced-templates/business-case-template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "beb5942ac5f04f99f30f15ff1446cf8f37d064f88ed8ae71a776117da2566638"
   }
 ]

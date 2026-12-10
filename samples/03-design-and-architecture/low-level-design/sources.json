@@ -38,5 +38,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "bfe642e43f95effe923aa17203a57f6713cea920f3984a5b5608632d3476762a"
+  },
+  {
+    "id": "02-technical-specification-checklist",
+    "title": "Technical Specification Checklist",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/staging/enhanced-templates/02-technical-specification-checklist.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "4e144b3bc841948689c7ae6230333c2256dcefbaf8243b48d3ff13f4702f2bdf"
+  },
+  {
+    "id": "technical-design-document-template-2",
+    "title": "Technical Design Document (TDD)",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/domains/measurement/industry-specializations/information-technology/software-development/technical_design_document_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "2baa041a301d3e552e31a4b5ce09cd18debe4fc6b2639eb1ef6cbd24f207dbf4"
+  },
+  {
+    "id": "technical-design-document",
+    "title": "Design: {What you are building}",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/foundations/technical-design-document.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "31002f82f8252dcc741aeff6eaa25d6b368d0d1ee10dafa2d103f7dbe6c7ecae"
+  },
+  {
+    "id": "technical-spec",
+    "title": "Spec: Checkout recovery emails (v1)",
+    "url": "https://raw.githubusercontent.com/OrgSignals/ai-dlc-templates/main/examples/checkout-recovery/technical-spec.md",
+    "format": "md",
+    "source": "GitHub: OrgSignals/ai-dlc-templates",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "89c39c8ea55a75979dd947176a2bde4a9769e8f071a779e4831d93a772413e66"
+  },
+  {
+    "id": "requirements-specification-template",
+    "title": "Requirements Specification Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/templates/requirements_specification_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "1adb805806ad1211a4d898639986e255bf7dbd4585d5a30d7b0a833a94d21ff3"
+  },
+  {
+    "id": "software-requirements-specification-template",
+    "title": "Software Requirements Specification Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/templates/software_requirements_specification_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "fe22373d185a7e5bd0ff1310ff2a97a2eccd887872cdb24af75016c632858793"
+  },
+  {
+    "id": "02-technical-specification-checklist-2",
+    "title": "{{template_title}}",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/staging/sanitized-templates/templates/project-management/02_Technical%20Specification%20Checklist.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "78f2d8f153cebb9092b89cd27bbff4cbeae0cba569483c1fae31cb5d0fc512ff"
+  },
+  {
+    "id": "use-case-specification-v0-1-0",
+    "title": "Build report: `use-case-specification` v0.1.0",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/bundle-builds/reports/use-case-specification_v0.1.0.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "764e0a9add8925acfa3279665412d0ffb705b28aca4cbb6f00a575831238d00b"
   }
 ]

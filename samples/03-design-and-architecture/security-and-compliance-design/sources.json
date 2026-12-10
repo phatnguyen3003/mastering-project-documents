@@ -48,5 +48,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "c4b401a44711c5ade2ceaecf0f08f1913f3b7d3b15c6c59f3f09bc6c97608503"
+  },
+  {
+    "id": "security-compliance",
+    "title": "Executive Dashboard Suite - Security & Compliance Validation",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/business-stakeholder-suite/executive-dashboards/SECURITY_COMPLIANCE.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "212db8ed006d13eb2e4bb48e45cb0ae74ed231b53492065adec0476aefeb99f2"
+  },
+  {
+    "id": "security-compliance-checklist",
+    "title": "Security Compliance Checklist",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/governance/security-compliance-checklist.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "b08358f60f3932b40d8e73e18ba0a67c7c478bbb88a306abf9ede2a4701adba9"
+  },
+  {
+    "id": "security-and-privacy-considerations",
+    "title": "Security and privacy considerations",
+    "url": "https://raw.githubusercontent.com/cncf/toc/main/tags/tag-developer-experience/initiatives/spec-for-declaring-app-integration/2-spec-draft-and-support-artifacts/review-notes/security-and-privacy-considerations.md",
+    "format": "md",
+    "source": "GitHub: cncf/toc",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "49f97da5589138d1de0670de667944515408e43beadb06f7894fdeac7ca01620"
+  },
+  {
+    "id": "ai-powered-advertising-systems-security-cheat-sheet",
+    "title": "AI-Powered Advertising Systems Security Cheat Sheet",
+    "url": "https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/cheatsheets/AI-Powered_Advertising_Systems_Security_Cheat_Sheet.md",
+    "format": "md",
+    "source": "GitHub: OWASP/CheatSheetSeries",
+    "license": "CC-BY-SA-4.0",
+    "notes": "",
+    "sha256": "400e988bf5c7342120b94e6e9820e4847507a638b4a89135a7138889e946e764"
+  },
+  {
+    "id": "ai-agent-security-cheat-sheet",
+    "title": "AI Agent Security Cheat Sheet",
+    "url": "https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/cheatsheets/AI_Agent_Security_Cheat_Sheet.md",
+    "format": "md",
+    "source": "GitHub: OWASP/CheatSheetSeries",
+    "license": "CC-BY-SA-4.0",
+    "notes": "",
+    "sha256": "e641e0a147e9926bc6491cafa98175a22a1af739d44d805856b6691aa591f015"
+  },
+  {
+    "id": "automotive-security-cheat-sheet",
+    "title": "Automotive Security Cheat Sheet",
+    "url": "https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/cheatsheets/Automotive_Security_Cheat_Sheet.md",
+    "format": "md",
+    "source": "GitHub: OWASP/CheatSheetSeries",
+    "license": "CC-BY-SA-4.0",
+    "notes": "",
+    "sha256": "fdd1f04ce615764b3b19079927e297e65b8fa21efd6cfac989cfb0a9d8871bb9"
+  },
+  {
+    "id": "business-logic-security-cheat-sheet",
+    "title": "Business Logic Security Cheat Sheet",
+    "url": "https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/cheatsheets/Business_Logic_Security_Cheat_Sheet.md",
+    "format": "md",
+    "source": "GitHub: OWASP/CheatSheetSeries",
+    "license": "CC-BY-SA-4.0",
+    "notes": "",
+    "sha256": "5285494a6408050e9d1e4f50902c20386ba8cb450951a851eb4c6290d302012e"
+  },
+  {
+    "id": "ci-cd-security-cheat-sheet",
+    "title": "CI/CD Security Cheat Sheet",
+    "url": "https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/cheatsheets/CI_CD_Security_Cheat_Sheet.md",
+    "format": "md",
+    "source": "GitHub: OWASP/CheatSheetSeries",
+    "license": "CC-BY-SA-4.0",
+    "notes": "",
+    "sha256": "8656b97cd27f4f9a6a14b044d06dbcbdb15c61fc0b90a07a949e02b87be52f89"
   }
 ]

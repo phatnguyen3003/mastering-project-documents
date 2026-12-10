@@ -38,5 +38,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "663c710db14ea1168045f260b2bd4f9f8944f19fe6ece78bc52e1a46ef3243d9"
+  },
+  {
+    "id": "release-notes-example",
+    "title": "Acme Analytics 2.4.0",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/release-notes/release-notes_example.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "a2d262f8bef7345119cf42c489093e1c9628ca5cbdae20cbf61c640a22a4a331"
+  },
+  {
+    "id": "release-notes-guide",
+    "title": "Guide: Release Notes (operator card)",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/release-notes/release-notes_guide.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "767d6311111d68327b19a0248f8e36ed4aad85aacb53f2fb9b33c118486741ce"
+  },
+  {
+    "id": "release-notes-meta",
+    "title": "Release Notes Meta",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/release-notes/release-notes_meta.yaml",
+    "format": "yaml",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "fa2f75c35ea4332e89c7c51d3498f0cbc4f5a3a1c13eccba8a537594a3dd9b4f"
+  },
+  {
+    "id": "release-notes-research-log",
+    "title": "Research log: Release Notes bundle",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/release-notes/release-notes_research-log.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "c6afcfe6560fcd8985f65a6e1fc8c1425709fa798847d61cfed30135e0a6ed8d"
+  },
+  {
+    "id": "release-notes-template-full",
+    "title": "{{product}} {{version}}",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/release-notes/release-notes_template-full.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "40e62ac3b4a9afaf8385820f4ebea4ab02bb13de500e6bc1300395a6ca781588"
+  },
+  {
+    "id": "release-notes-template-lean",
+    "title": "{{product}} {{version}}",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/release-notes/release-notes_template-lean.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "8288cf87223ccd5bf4f28577c252992ffb991386693cd463e984b1e277bae63a"
+  },
+  {
+    "id": "announcement-internal-comms-v0-1-0",
+    "title": "Build report: `announcement-internal-comms` v0.1.0",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/bundle-builds/reports/announcement-internal-comms_v0.1.0.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "dda6136ba6ca2139e80dd58ea312a60b75ddc764b4ddc3eee8cd0919c3abeccb"
+  },
+  {
+    "id": "announcement-internal-comms-example",
+    "title": "Dashboard Sharing Opens for the Reporting Squad",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/announcement-internal-comms/announcement-internal-comms_example.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "c1b7e5b7e3fb4620a394c6c6c03ae99be5ef65800f1cd8fa1f08af2cb8a4790f"
   }
 ]

@@ -28,5 +28,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "da664471341327c88bf1b73149be37e492691b15b820f94c9fc330541dd1acf4"
+  },
+  {
+    "id": "change-request",
+    "title": "Change Request Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/role-based-toolkits/project-manager/essential-templates/change-request.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "af1c154ab812c86b432199062eb90933aa5566450448a33f587518e11b300356"
+  },
+  {
+    "id": "change-request-example",
+    "title": "Scheduled Email Delivery for Saved Views",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/change-request/change-request_example.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "2822e5850a031b4c49ebcf8f42aad1adad2ade1c70ae3754e807772fbe076140"
+  },
+  {
+    "id": "change-request-guide",
+    "title": "Guide: Change Request (operator card)",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/change-request/change-request_guide.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "7b982f268264ca01183103041c2d7dc9730b76e28d79b0358495483ad05238ab"
+  },
+  {
+    "id": "change-request-meta",
+    "title": "Change Request Meta",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/change-request/change-request_meta.yaml",
+    "format": "yaml",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "30e8f1fb07b7bcad93db0af6df5271602cca2f8ca1a6f4566c2820e35d8ef996"
+  },
+  {
+    "id": "change-request-research-log",
+    "title": "change-request: research log",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/change-request/change-request_research-log.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "37ddcd166acb3953c99431db98f93243e0c139550b1cb5b5071bf5dc562b398a"
+  },
+  {
+    "id": "change-request-template-full",
+    "title": "{{change_title}}",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/change-request/change-request_template-full.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "0646d0594337e95e604b939d51ffe433e415497f7ca15f4b58f9bc618b6dae03"
+  },
+  {
+    "id": "change-request-template-lean",
+    "title": "{{change_title}}",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/change-request/change-request_template-lean.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "b629e331e642448c778ddf05a5a83aaa006e4d92f7eb2fe13ec751c639808fc4"
+  },
+  {
+    "id": "change-request-template-2",
+    "title": "Change Request Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/templates/change_request_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "61b31c9e76c8bd6bb5d02027437d7495a45ab3f26fd013ad0b7db941b84fbd8e"
   }
 ]

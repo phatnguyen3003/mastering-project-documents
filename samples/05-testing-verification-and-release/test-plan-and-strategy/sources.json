@@ -38,5 +38,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "296b4570e8fe41e3ae60193b26b102e016f35027f1e738ec4cb7c548df355559"
+  },
+  {
+    "id": "test-plan-template-2",
+    "title": "Test Plan Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/domains/measurement/industry-specializations/information-technology/software-development/test_plan_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "7ac410a391d17f6cd908d0d90ded899555ce564e0cac0d41274bc76bb67a8312"
+  },
+  {
+    "id": "software-test-plan",
+    "title": "SOFTWARE TEST PLAN",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/industry_templates/software_development/software_test_plan.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "b10d8b3a2c81619b3c52bc69d283fa8c6af615d4371f09f09fcdcabcb1a592fd"
+  },
+  {
+    "id": "test-plan-from-spec",
+    "title": "Test plan from spec",
+    "url": "https://raw.githubusercontent.com/OrgSignals/ai-dlc-templates/main/templates/test-plan-from-spec.md",
+    "format": "md",
+    "source": "GitHub: OrgSignals/ai-dlc-templates",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "6c4c29b24c117e96e91505b2b6c378432c058af08f2b4d61d96b244890602768"
+  },
+  {
+    "id": "quality-test-plan-template",
+    "title": "Quality Test Plan Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/templates/quality-test-plan-template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "102a34989aee44c11a43ff4b9ed09414317e3dcfa7dd814347478a327785563d"
+  },
+  {
+    "id": "test-plan-v0-1-0",
+    "title": "Build report: `test-plan` v0.1.0",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/bundle-builds/reports/test-plan_v0.1.0.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "9fd2e501d4b27870cea6a559d33106c75d98029af28558e23aba83a9fa69e8b8"
+  },
+  {
+    "id": "test-plan-example",
+    "title": "Saved Views for Dashboards Test Plan",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/test-plan/test-plan_example.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "307029a500b824321fb53c6de06ae1ea3afbeea7a90908e43c85727af6f86691"
+  },
+  {
+    "id": "test-plan-guide",
+    "title": "Guide: Test Plan (operator card)",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/test-plan/test-plan_guide.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "d490fcf6eef4caa526e7a10372ff8e79e5cf726d8fdf66ed0c98a468bf257a58"
+  },
+  {
+    "id": "test-plan-meta",
+    "title": "Test Plan Meta",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/test-plan/test-plan_meta.yaml",
+    "format": "yaml",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "ac8e0a32f708596dc844f0296cb6ad9c8300978dcdb619b681db403fe08d66c7"
   }
 ]

@@ -38,5 +38,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "34939a736e63b973c6b663e7a1760750e2c9fb933beeb150211fa9e141ad96cc"
+  },
+  {
+    "id": "roadmap-product-backlog",
+    "title": "PM Tools Templates - Roadmap Product Backlog",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/backlog/roadmap-product-backlog.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "42ae6ad1454f9ede7f8637619aa89dd6ccd06f5d9836d1f4a50b2bafa2bf3c31"
+  },
+  {
+    "id": "construction-wbs",
+    "title": "CONSTRUCTION PROJECT WORK BREAKDOWN STRUCTURE (WBS)",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/industry_templates/construction/construction_wbs.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "0b9992ae6d7630592c90f9bae483a7bb6b5e1b9971b868c9930b653575c7da0d"
+  },
+  {
+    "id": "project-schedule-template-2",
+    "title": "Project Schedule Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/templates/project_schedule_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "5787f8e35b29ec43866cec9456b6f9be459770fb5173884df5fe85d4d3154388"
+  },
+  {
+    "id": "project-schedule",
+    "title": "Project Schedule Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/role-based-toolkits/project-manager/essential-templates/project-schedule.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "b8034101328b4b2b28d15d80216f2510be98083c2e99fbb88bc9e156b6f632d8"
+  },
+  {
+    "id": "schedule-management-metrics",
+    "title": "Schedule Management Metrics Guide",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/templates/traditional/Traditional/Process_Groups/Planning/schedule_management_metrics.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "dbe2e49d86e1e84853494e0f9780c1a1da7dd9f8c470d6e1c70daab8e0651df8"
+  },
+  {
+    "id": "schedule-risk-analysis",
+    "title": "Schedule Risk Analysis",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/templates/traditional/Traditional/Process_Groups/Planning/schedule_risk_analysis.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "1938b4d64e01b516f38db8c455f0b7d1333ed5915990712e8ebd1918c437672d"
+  },
+  {
+    "id": "project-roadmap-template",
+    "title": "PROJECT ROADMAP",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/Traditional/Templates/project_roadmap_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "4bb2dee17d04e8e13178484aedd978ca93634e9ab7f596cc83080362b89b4087"
+  },
+  {
+    "id": "product-roadmap-example",
+    "title": "Acme Analytics Product Roadmap FY26",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/product-roadmap/product-roadmap_example.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "4d484aeb91e6676eafb72e99170dcd558cc968eb5c792b47e2974d1ab11ffbfd"
   }
 ]

@@ -28,5 +28,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "c21e3877655bdd5fd56cda063f858fe5302c699a2f44a837d8aa24acbb82872d"
+  },
+  {
+    "id": "disaster-recovery-template-2",
+    "title": "IT Infrastructure Disaster Recovery Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/domains/planning/industry-specializations/information-technology/infrastructure/disaster_recovery_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "b596cf6ecd3fd957d61b4efa08d2f89f139601c47dfaebae134f5affceb87858"
+  },
+  {
+    "id": "disaster-recovery",
+    "title": "4.7 Disaster Recovery",
+    "url": "https://raw.githubusercontent.com/cncf/toc/main/tags/tag-infrastructure/initiatives/storage-landscape/v3/topics/disaster-recovery.md",
+    "format": "md",
+    "source": "GitHub: cncf/toc",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "d97802abbeddb42f955050592108ab6867f2158bc6709acb4c62216b6084b45e"
+  },
+  {
+    "id": "business-continuity-disaster-recovery-plan",
+    "title": "Business Continuity and Disaster Recovery Plan",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/industry-specializations/information-technology/security/business_continuity_disaster_recovery_plan.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "1ada73448487f40882a88e565a1ffe0a70ec27e292bf73d082d63d15ccf9be73"
+  },
+  {
+    "id": "business-continuity-plan-example",
+    "title": "Platform Team Business Continuity Plan",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/business-continuity-plan/business-continuity-plan_example.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "d0a8011b3a200ec1f906b954d7f343e9162dd6a30b486de98e9e4fac4080cd0d"
+  },
+  {
+    "id": "business-continuity-plan-guide",
+    "title": "Guide: Business Continuity Plan (operator card)",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/business-continuity-plan/business-continuity-plan_guide.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "594f88df88f266985d5348a4b74a79ef33060b5f351d402aff2bfe8d88bef2a2"
+  },
+  {
+    "id": "business-continuity-plan-meta",
+    "title": "Business Continuity Plan Meta",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/business-continuity-plan/business-continuity-plan_meta.yaml",
+    "format": "yaml",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "f269e9d445069636d006d057a6404cec89b767fa435e8a830b50313b1fdb494e"
+  },
+  {
+    "id": "business-continuity-plan-research-log",
+    "title": "business-continuity-plan: research log",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/business-continuity-plan/business-continuity-plan_research-log.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "cc7d4ff4f9b641d0e7bd07518f9129677af22357802cd33315b0596951632dff"
+  },
+  {
+    "id": "business-continuity-plan-template-full",
+    "title": "{{plan_title}}",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/business-continuity-plan/business-continuity-plan_template-full.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "ba146d3bbda1543aaa38107cd43850b22a4e2193b31114d6591279b1165554c0"
   }
 ]

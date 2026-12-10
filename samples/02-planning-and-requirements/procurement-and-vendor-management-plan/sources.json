@@ -38,5 +38,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "b9218e6066b69670d507256ee9388d9432a4b1036ea13263d4fa858e7eda5bf2"
+  },
+  {
+    "id": "purchase-order-template",
+    "title": "Purchase Order Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/Traditional/Templates/purchase_order_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "548a9a6d82fdbafb397dc3eb4e8559899a4b0dc4085a8e435688fb5ab5180db6"
+  },
+  {
+    "id": "output-contract",
+    "title": "Recovery output contract: recovery-v1",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/ai-insights/OUTPUT-CONTRACT.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "452d5f09fbbba1b019109007840a695f2a80a24eabd1207077bebfb75bbcec43"
+  },
+  {
+    "id": "nfr-input-contract",
+    "title": "NFR Input Contract",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/tools/requirements-structuring-cli/docs/nfr-input-contract.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "2677d1ecef7919da3a45ba93b89282022638aafd62466c961b6175d1ba15faba"
+  },
+  {
+    "id": "0010-meta-declares-size-contract",
+    "title": "The meta declares the size contract; single-size bundles are a legal shape",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/docs/internal/decisions/0010-meta-declares-size-contract.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "4edc860e78675c29b0c46ce6ae8d71cc0300b04bcb7c151b931e524f61be3a87"
+  },
+  {
+    "id": "0020-adopt-delivery-docs-family-contract",
+    "title": "Adopt the delivery-docs family contract, enforced by gate check K; methodology is descriptive, not a membership rule",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/docs/internal/decisions/0020-adopt-delivery-docs-family-contract.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "659ea9a4a68e366a4fc36302abce84337609b44df718ed43555d87bbfa50b6c1"
+  },
+  {
+    "id": "0022-adopt-decision-docs-family-contract",
+    "title": "Adopt the decision-docs family contract (rfc, adr, sdd), enforced by gate check K",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/docs/internal/decisions/0022-adopt-decision-docs-family-contract.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "c78e3917df82e4f3a1544c5457f25a44efed0d2634f3329fb16ebe3398f44bb1"
+  },
+  {
+    "id": "0024-adopt-governance-docs-family-contract",
+    "title": "Adopt the governance-docs family contract (risk-register, raid-log, kpi-dashboard), the first on the classification axis",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/docs/internal/decisions/0024-adopt-governance-docs-family-contract.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "91c3c0e4f120c8650516bc418c3bb3f6ac2ac8f24e25c0c1b10a3ded41695c12"
+  },
+  {
+    "id": "0026-adopt-qa-docs-family-contract",
+    "title": "Adopt the qa-docs family contract (test-plan, test-case, bug-report) at phase develop, resolving the \"QA may be utility\" flag",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/docs/internal/decisions/0026-adopt-qa-docs-family-contract.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "fb1f302cb3b3e79b0c807c5877efcb5cfc10edf07598398cf9888bbb13ae75db"
   }
 ]

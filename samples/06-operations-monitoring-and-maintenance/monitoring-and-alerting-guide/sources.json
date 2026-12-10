@@ -28,5 +28,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "00ee6ab6639e746a0ae63f2a412fcc9fc744124324099c2c023d0ff287ec6fb1"
+  },
+  {
+    "id": "monitoring-alerting-template-2",
+    "title": "Monitoring Alerting Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/templates/monitoring_alerting_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "692d6887a8bf2289864575d4f8cb7b3c0d288d4d3ca7c08dfec0d0d86778ea2a"
+  },
+  {
+    "id": "metrics-dashboard-template-2",
+    "title": "Metrics Dashboard Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/templates/metrics_dashboard_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "228c87a3dda23f76a4c3f9488b77c48c4102bb08de813dd9d291cfbdfb2143eb"
+  },
+  {
+    "id": "safe-metrics-dashboard-template",
+    "title": "Safe Metrics Dashboard Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/templates/safe_metrics_dashboard_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "0a0201d6ac7d2b5ac95773dd1a64e7f75e58446090bdb826afa82f8c0971727b"
+  },
+  {
+    "id": "kpi-dashboard-example",
+    "title": "Acme Analytics - Reporting Platform Modernization KPI Dashboard",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/kpi-dashboard/kpi-dashboard_example.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "4ea6b46040a6cbb26f4d04dc18181ef76550c272caff3715a1c49a12bd8b1a4c"
+  },
+  {
+    "id": "kpi-dashboard-guide",
+    "title": "Guide: KPI Dashboard (operator card)",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/kpi-dashboard/kpi-dashboard_guide.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "1c57d4be66cdf90b0e917dd0ab85d102743e1269086bfaede791ff21ffac99e4"
+  },
+  {
+    "id": "kpi-dashboard-meta",
+    "title": "Kpi Dashboard Meta",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/kpi-dashboard/kpi-dashboard_meta.yaml",
+    "format": "yaml",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "6fed7319f21471670562a9bf161dcfc46216745b2089487dc9de2e169a14b60a"
+  },
+  {
+    "id": "kpi-dashboard-research-log",
+    "title": "Research log: kpi-dashboard",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/kpi-dashboard/kpi-dashboard_research-log.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "602855b14b1a289ea14b29af229d565297b6069afac121f1c75d4e765cac3ed7"
+  },
+  {
+    "id": "kpi-dashboard-template-full",
+    "title": "{{dashboard_name}} KPI Dashboard",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/kpi-dashboard/kpi-dashboard_template-full.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "172f1875028a6259d288f1f5c9a0a366b237ff5571b4988e0f81315b2a575a57"
   }
 ]

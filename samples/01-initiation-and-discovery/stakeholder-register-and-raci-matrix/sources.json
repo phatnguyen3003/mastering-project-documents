@@ -48,5 +48,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "04465e267819eec124648f9e132659f0c5749ccc290596c04dc64dc6471f7099"
+  },
+  {
+    "id": "stakeholder-communication-planning-3",
+    "title": "Stakeholder Communication Planning - Hybrid Projects",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/Hybrid/Templates/stakeholder_communication_planning.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "1c59dbcaa0ea5c729f7d2b7a38f12ad09aad59721d8b1b719aa23645361fd80b"
+  },
+  {
+    "id": "raci-matrix",
+    "title": "RACI Matrix Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/role-based-toolkits/project-manager/stakeholder-engagement/raci-matrix.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "065310600583c93d38d3a67999fa2e1d9613ee1ba725653e46b62601ad4ded4c"
+  },
+  {
+    "id": "agile-stakeholder-map-template",
+    "title": "Agile Stakeholder Map Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/templates/agile-stakeholder-map-template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "41c17953a62a48c6224b8556620e7c9aec090be6e323867b2769ba59c73606c2"
+  },
+  {
+    "id": "enterprise-stakeholder-analysis-template",
+    "title": "Enterprise Stakeholder Analysis Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/templates/enterprise-stakeholder-analysis-template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "7135b7f071e1a253b1fb8c6d9c60cc21cf924727ba79885ba2d5cfe2286ca760"
+  },
+  {
+    "id": "stakeholder-engagement-assessment-template",
+    "title": "Stakeholder Engagement Assessment Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/templates/stakeholder-engagement-assessment-template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "de6b936354b20aab3bf833b2fee2d6c838ab5f8d225b269764f7ea27965449b9"
+  },
+  {
+    "id": "stakeholder-register-template",
+    "title": "Stakeholder Register Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/templates/stakeholder-register-template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "eb2ecdeb5b98bcd0b6a840125d47057cf47a4cd897e5575bd99c5b766f8d34e4"
+  },
+  {
+    "id": "stakeholder-register",
+    "title": "Stakeholder Register Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/role-based-toolkits/project-manager/essential-templates/stakeholder-register.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "8741d171c67cf723cdbdf47698b9ae99c722ddd1c1ecf7e46fc429eafe3f080d"
+  },
+  {
+    "id": "stakeholder-comm-plan",
+    "title": "Stakeholder Comm Plan",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/governance/stakeholder-comm-plan.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "e3eadf8fd10939a452390c11ea3ec8bb22583e8374350bc52ee128eb68cbd6c0"
   }
 ]

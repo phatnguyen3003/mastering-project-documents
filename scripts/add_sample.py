@@ -255,6 +255,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     )
     parser.add_argument("--url", help="Public URL of the sample document")
     parser.add_argument("--doc", help="Target document folder name (e.g. project-charter)")
+    parser.add_argument("--license", help="Override detected license string")
     parser.add_argument(
         "--yes",
         action="store_true",
@@ -288,6 +289,8 @@ def main(argv: list[str] | None = None) -> int:
 
         print("\nInspecting URL...")
         meta = inspect_url(url)
+        if args.license:
+            meta["license"] = args.license
 
         dup = find_duplicate(manifest_path, meta["url"], meta["sha256"])
         if dup:

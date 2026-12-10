@@ -28,5 +28,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "7ef7af8bd7777ad4e4cf565aef8324021736cec19b1f04bfb46950e9e3350d65"
+  },
+  {
+    "id": "hybrid-release-planning-template",
+    "title": "Hybrid Release Planning Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/Hybrid/Templates/hybrid_release_planning_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "cbe9f657199211927d9d2b22d842f45f5bc8853a5d406f5305c812244de295a7"
+  },
+  {
+    "id": "launch-coordination-checklist-example",
+    "title": "Acme Analytics Platform Launch Coordination Checklist",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/launch-coordination-checklist/launch-coordination-checklist_example.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "4b44ca3c655e13c62e3fe64083922e8fd6602628a43ebba4f573ce7ed79a14d9"
+  },
+  {
+    "id": "launch-coordination-checklist-guide",
+    "title": "Guide: Launch Coordination Checklist (operator card)",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/launch-coordination-checklist/launch-coordination-checklist_guide.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "9ac83e04b1902e86c80b0662607570d0b28670431bda2a18675d4a9c2a595cc6"
+  },
+  {
+    "id": "launch-coordination-checklist-meta",
+    "title": "Launch Coordination Checklist Meta",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/launch-coordination-checklist/launch-coordination-checklist_meta.yaml",
+    "format": "yaml",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "65f9cc81d2145d00d313666247d0c249dc6301b3df8109209dc0dd11b59a94fa"
+  },
+  {
+    "id": "launch-coordination-checklist-research-log",
+    "title": "launch-coordination-checklist: research log",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/launch-coordination-checklist/launch-coordination-checklist_research-log.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "faa21487b402c8c4974ce8599be90be5f1e7b90faca3cf7853cc62498efafe73"
+  },
+  {
+    "id": "launch-coordination-checklist-template-full",
+    "title": "{{checklist_title}}",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/launch-coordination-checklist/launch-coordination-checklist_template-full.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "be29090b04ae3526550b10fa182f93c23b86df68c68c7699fae7147b0a04b2b4"
+  },
+  {
+    "id": "launch-coordination-checklist-template-lean",
+    "title": "{{checklist_title}}",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/launch-coordination-checklist/launch-coordination-checklist_template-lean.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "ac7000546a0117a09a6ed8b672beda4eb48591616854f1b24cfd7f2d29e52dbe"
+  },
+  {
+    "id": "0053-launch-coordination-checklist-joins-standing-standards-as-a",
+    "title": "`launch-coordination-checklist` joins `standing-standards` as a `tool`, not `delivery-docs`",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/docs/internal/decisions/0053-launch-coordination-checklist-joins-standing-standards-as-a-tool.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "34e58771772fb0f851d5c684d7fd5ad6984cbc5bf45bf3417336f7afb4f071fd"
   }
 ]

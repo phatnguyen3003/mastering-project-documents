@@ -48,5 +48,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "c75df88c432dd70eefac08c12d753520d778a0a7d16e322d09175eeedc53e143"
+  },
+  {
+    "id": "jira-setup-quickstart",
+    "title": "🚀 JIRA SETUP QUICKSTART",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/JIRA-SETUP-QUICKSTART.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "48a975a6f190021b80f69b3d0588de8aca1ef821661b752647832fc9fbc2a805"
+  },
+  {
+    "id": "onboarding-guide",
+    "title": "Onboarding: {Team or system}",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/foundations/onboarding-guide.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "172ef0de93f58762703358fd2791102c8c0fcf6dda72f123cfd6a67f9882ff85"
+  },
+  {
+    "id": "platform-onboarding-guide",
+    "title": "Platform onboarding guide: {Capability name}",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/platform-engineering/foundations/platform-onboarding-guide.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "d1f1830b79ad5a353575a9c46dd25fbbe0b8d20bc2fbd3d969b8e59372f2e700"
+  },
+  {
+    "id": "setup",
+    "title": "MPP-Jira Integration Setup Guide",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/templates/hybrid/Hybrid/MPP-Jira-Integration/docs/setup.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "cd03d5bc5516b8244bcd2d52ad52c8efa8a79fdab40e73f393bd50b7a68ef43d"
+  },
+  {
+    "id": "onboarding",
+    "title": "Welcome to the TOC!",
+    "url": "https://raw.githubusercontent.com/cncf/toc/main/operations/onboarding.md",
+    "format": "md",
+    "source": "GitHub: cncf/toc",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "79ee7a1daa03d2f14bd3df8ff70c0de7b0743e59a039089d688dc9d7b7958dc4"
+  },
+  {
+    "id": "onboarding-implementation-summary",
+    "title": "Interactive Onboarding Experience - Implementation Summary",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/ONBOARDING_IMPLEMENTATION_SUMMARY.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "7264405fce33323e591440c842103640e62cb1227f2f372a6270a429fb902665"
+  },
+  {
+    "id": "828-onboarding-content-audit",
+    "title": "Task #828: Onboarding Content Audit",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/meta/architecture-research/828-onboarding-content-audit.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "dfe767920da6636b59284d99f623bd5d016e7de6af12c413bbe47da6facc66f6"
+  },
+  {
+    "id": "onboarding-report",
+    "title": "Onboarding Report",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/onboarding-report.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "d09335ba0f2facfc4b6aef8502a057167f86bb0226b5149a8fefb3e470f6ff47"
   }
 ]

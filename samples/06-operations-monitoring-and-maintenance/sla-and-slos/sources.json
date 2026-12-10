@@ -28,5 +28,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "1db6acbaa8f00315be6b49ddef517f6d0e182fc54fec965fb52e1fb103a2425a"
+  },
+  {
+    "id": "error-budget-policy",
+    "title": "Error budget policy: {Service name}",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/platform-engineering/reliability/error-budget-policy.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "c71c3dc676b5b0b9e4308115472a49ae070611612c73e1908f3c83244c316b91"
+  },
+  {
+    "id": "executive-dashboard-slides",
+    "title": "PowerPoint Executive Dashboard Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/business-stakeholder-suite/executive-dashboards/PowerPoint/Executive-Dashboard-Slides.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "00f0061d987edb522e347e5853f4220a933584ed34ac682ee8c0c4dab79b5452"
+  },
+  {
+    "id": "business-plan",
+    "title": "Business plan: {Game or studio}",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/game-development/foundations/business-plan.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "aede08624dc5704e6c4a54bde69cbb2dc4ed5bf7ab55123150cc4883e092d3be"
+  },
+  {
+    "id": "game-design-document",
+    "title": "Game design document: {Game name}",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/game-development/foundations/game-design-document.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "7ad98319b3c375268506bbe6529c893da7faea80dfade5d0dcf5002fa3c8f8c5"
+  },
+  {
+    "id": "architecture-overview",
+    "title": "{System} architecture overview",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/foundations/architecture-overview.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "006c481925205342bfcc8eddd6bfdde7e411569cbc68573ae788b5eb0c6bf8bc"
+  },
+  {
+    "id": "architecture-principles",
+    "title": "{Organisation or platform} architecture principles",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/foundations/architecture-principles.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "d63121f6ecbe081c8a233f81f0a3891999821b19865fab37979731c4e47c60bd"
+  },
+  {
+    "id": "branching-strategy",
+    "title": "Branching Strategy",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/foundations/branching-strategy.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "98f16f24c7a06f9aa4f0bf969aa975fa8e666e7e94dc43f66fb37417779f1bb2"
+  },
+  {
+    "id": "deployment-plan",
+    "title": "Deployment plan: {Release}",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/foundations/deployment-plan.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "65ecba0eaba6904442c5729ee60ea0107e6305927945924e6d004c9a4ac1c6e3"
   }
 ]

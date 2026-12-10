@@ -28,5 +28,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "a71c28a9ee2f0af9161b5862684e34086800cddd52040904aaf263558ac1da32"
+  },
+  {
+    "id": "less-retrospective-template",
+    "title": "Less Retrospective Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/templates/less_retrospective_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "77efe6c7da5931a2d921f0f677745d8bffb7303e0669661c53ff8c194b67a86e"
+  },
+  {
+    "id": "sprint-retrospective-template-2",
+    "title": "Sprint Retrospective Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/templates/sprint-retrospective-template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "8686aebfbf103af6152e3e4ed8e4c5e2b23694e0fd490e0d9973f62cdc57b06b"
+  },
+  {
+    "id": "sprint-retrospective-template-3",
+    "title": "Sprint Retrospective Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/templates/sprint_retrospective_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "ca204a6787dd46fd691d47dcbee296962f9af1d34083c47cc34d960f5a894ec6"
+  },
+  {
+    "id": "sprint-retrospective-example",
+    "title": "Sprint Retrospective: Customer Portal Project - Sprint 1",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/examples/agile/sprint_retrospective_example.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "622ee0ff99896f234673b4bef900f3fdde781726be1ebf03e76c394850be0e6a"
+  },
+  {
+    "id": "project-milestone-retrospective-v0-1-0",
+    "title": "Build report: `project-milestone-retrospective` v0.1.0",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/bundle-builds/reports/project-milestone-retrospective_v0.1.0.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "01a699cd2a1d2d333e210d6c9f2b31ababad7e0eb552001369c65ba891b57c87"
+  },
+  {
+    "id": "sprint-retrospective-notes-v0-1-0",
+    "title": "Build report: `sprint-retrospective-notes` v0.1.0",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/bundle-builds/reports/sprint-retrospective-notes_v0.1.0.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "f01818398b7726b3fd6f4cad348c6a1fe8fc6ab398a146fc2fef5097dd6c8bc6"
+  },
+  {
+    "id": "project-milestone-retrospective-example",
+    "title": "Reporting Platform Modernization: Close-Out Retrospective",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/project-milestone-retrospective/project-milestone-retrospective_example.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "b11c2e7947dc6e31f11caf1fdaec75ef6a03e4c2a6425a4d53e5c665d79b8dfa"
+  },
+  {
+    "id": "project-milestone-retrospective-guide",
+    "title": "Guide: Project Milestone Retrospective (operator card)",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/project-milestone-retrospective/project-milestone-retrospective_guide.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "a78fb7e024a56ada3da4d6cea37069fb43104449f85747ab260f84e48eb62904"
   }
 ]

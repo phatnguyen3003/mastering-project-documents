@@ -28,5 +28,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "ea2b5f4902fd049f83820932609bcf4a55021b1821ea29e9d1fb833d1fcab8a9"
+  },
+  {
+    "id": "vulnerability-disclosure-cheat-sheet",
+    "title": "Vulnerability Disclosure Cheat Sheet",
+    "url": "https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/cheatsheets/Vulnerability_Disclosure_Cheat_Sheet.md",
+    "format": "md",
+    "source": "GitHub: OWASP/CheatSheetSeries",
+    "license": "CC-BY-SA-4.0",
+    "notes": "",
+    "sha256": "7965bdb3df8b89abf1ae2e571369cdbecae40854bef81c7f01746196eb520a56"
+  },
+  {
+    "id": "project-closure-report-template-2",
+    "title": "Project Closure Report Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/templates/project_closure_report_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "37a0a67ef96e3002ea0440e953707cd5bfe986052fb7a2a94524186079f1485b"
+  },
+  {
+    "id": "closure-checklist",
+    "title": "Project Closure Checklist Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/role-based-toolkits/project-manager/essential-templates/closure-checklist.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "59100729110185e38f9feaa3e99ad90317a441b82464bea21151a7df8b6f2bc6"
+  },
+  {
+    "id": "handover-template-2",
+    "title": "Project Handover Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/domains/measurement/role-based-toolkits/project-manager/essential-templates/handover-template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "1d869dab110f1513aa48ae2723559df64cedf61b7a569a3f6ca0993fa18bb36a"
+  },
+  {
+    "id": "agent-handoff",
+    "title": "Agent handoff",
+    "url": "https://raw.githubusercontent.com/OrgSignals/ai-dlc-templates/main/templates/agent-handoff.md",
+    "format": "md",
+    "source": "GitHub: OrgSignals/ai-dlc-templates",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "7c0bec06bc41bb5eb289792b419e7c678a30ca005432b9b6da78faef02f328a4"
+  },
+  {
+    "id": "stage-handoff-record-template",
+    "title": "Stage Handoff Record",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/project-lifecycle/stage-handoff-record-template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "892554de4d4cbf6c8d3eb8e766e981b28e1fa147a545b0087504b72c7491c232"
+  },
+  {
+    "id": "10-agent-provenance-and-cross-model-handoff-template",
+    "title": "Agent Provenance and Cross-Model Handoff",
+    "url": "https://raw.githubusercontent.com/parambahia/agents-folder/main/10%20%E2%80%94%20Agent%20Provenance%20and%20Cross-Model%20Handoff%20Template.md",
+    "format": "md",
+    "source": "GitHub: parambahia/agents-folder",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "23ab2cd36286541aae916401e8c7d6f0c01577b4dc9bbba35fd07ad5b965dec0"
+  },
+  {
+    "id": "0055-retire-the-zero-fills-disclosure",
+    "title": "Retire the zero-fills disclosure, and keep the ban on claiming a bundle is proven",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/docs/internal/decisions/0055-retire-the-zero-fills-disclosure.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "e7d263013ef2857a8b8c4a7f5390ca0a194a005f0b7750867eb1aca7d57d5347"
   }
 ]

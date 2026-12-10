@@ -38,5 +38,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "0f289abf78f2994b891bf291355521e1d8ec5db433abfe4d6f3c29fe3a242f76"
+  },
+  {
+    "id": "decision-record-template-of-the-madr-project",
+    "title": "[short title of solved problem and solution]",
+    "url": "https://raw.githubusercontent.com/joelparkerhenderson/architecture-decision-record/main/architecture-decision-record.github.io/src/content/locales/en-001/templates/decision-record-template-of-the-madr-project.md",
+    "format": "md",
+    "source": "GitHub: joelparkerhenderson/architecture-decision-record",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "5196ea504242b2614dbadf98bb2b215d74c3b043a2e4eed14df8f43bcd2bae13"
+  },
+  {
+    "id": "architecture-decision-record",
+    "title": "ADR-NNNN: {Short title stating the decision}",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/foundations/architecture-decision-record.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "f8c2cae741189eb722261637f6f6136208bdfb8787f2ed6d5c9a26e02bbc5369"
+  },
+  {
+    "id": "architecture-decision-record-2",
+    "title": "ARCHITECTURE DECISION RECORD",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/industry_templates/software_development/architecture_decision_record.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "cb94daddd09f60df16d7c42182bc1c666ffaf13853a62cb40ebe8eba8d6e156c"
+  },
+  {
+    "id": "template-ng-tala-ng-desisyon-ng-proyektong-madr",
+    "title": "[maikling pamagat ng nalutas na problema at solusyon]",
+    "url": "https://raw.githubusercontent.com/joelparkerhenderson/architecture-decision-record/main/architecture-decision-record.github.io/src/content/locales/tl-001/template/template-ng-tala-ng-desisyon-ng-proyektong-madr.md",
+    "format": "md",
+    "source": "GitHub: joelparkerhenderson/architecture-decision-record",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "a659a07b10c598f05646f74ff25e6fb620a45fac51822beb7257be262911842a"
+  },
+  {
+    "id": "0011-madr-v4-at-docs-internal-decisions",
+    "title": "Adopt MADR v4, locate records at docs/internal/decisions/, and correct rather than supersede transcription errors",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/docs/internal/decisions/0011-madr-v4-at-docs-internal-decisions.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "3b530c53d67db802fc47e8d183f38be9e92aa35aebfce110ed79edfcfe1e7769"
+  },
+  {
+    "id": "decision-record-template-by-arc42",
+    "title": "Decision record template by arc42",
+    "url": "https://raw.githubusercontent.com/joelparkerhenderson/architecture-decision-record/main/architecture-decision-record.github.io/src/content/locales/en-001/templates/decision-record-template-by-arc42.md",
+    "format": "md",
+    "source": "GitHub: joelparkerhenderson/architecture-decision-record",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "345959a59599e80a314a7a29444a626e4eb1a358e7601e935c1e27f6e8451a4a"
+  },
+  {
+    "id": "decision-record-template-by-edgex",
+    "title": "Architecture Decision Record (ADR) template <!-- Replace with ADR title -->",
+    "url": "https://raw.githubusercontent.com/joelparkerhenderson/architecture-decision-record/main/architecture-decision-record.github.io/src/content/locales/en-001/templates/decision-record-template-by-edgex.md",
+    "format": "md",
+    "source": "GitHub: joelparkerhenderson/architecture-decision-record",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "809fc9b2c877adb240d63334cefa45cb5137881cb51a7b5a8121cd184e7954cb"
+  },
+  {
+    "id": "decision-record-template-by-gareth-morgan",
+    "title": "[000] Title",
+    "url": "https://raw.githubusercontent.com/joelparkerhenderson/architecture-decision-record/main/architecture-decision-record.github.io/src/content/locales/en-001/templates/decision-record-template-by-gareth-morgan.md",
+    "format": "md",
+    "source": "GitHub: joelparkerhenderson/architecture-decision-record",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "48ef91debfdfc6a73d6014ef369cbce6af3831c82b90d712bc9957e8a8f24909"
   }
 ]

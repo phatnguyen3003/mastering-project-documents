@@ -48,5 +48,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "5c8806b7dd3e0c2554ccba9d1e2a7c78e7c6e50e44fcf6ff5daea6026f8a9ed9"
+  },
+  {
+    "id": "lean-ux-canvas-guide",
+    "title": "Lean UX Canvas: the guide",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/lean-ux-canvas/lean-ux-canvas_guide.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "4fab69cf50bc29acc751ae55855902a763ca8a77705f10f31da06fcf86b86336"
+  },
+  {
+    "id": "ui-wireframes",
+    "title": "UI wireframes (PlantUML Salt)",
+    "url": "https://raw.githubusercontent.com/SpillwaveSolutions/document-specialist-skill/main/skills/documentation-specialist/references/examples/greenfield/ui-wireframes.md",
+    "format": "md",
+    "source": "GitHub: SpillwaveSolutions/document-specialist-skill",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "8801ce934ad0d2be32b1ab76b98052b2a9bc158d5339ec73fc5facab18f02d1a"
+  },
+  {
+    "id": "lean-ux-canvas-v0-1-0",
+    "title": "Build report: `lean-ux-canvas` v0.1.0",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/bundle-builds/reports/lean-ux-canvas_v0.1.0.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "6038d92ed4790a5f405ea9876c2e04603ce617ecf826ed0a2d0391ab8941d03d"
+  },
+  {
+    "id": "design-brief-guide",
+    "title": "Design Brief: the guide",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/design-brief/design-brief_guide.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "59f4a19e2d19a0890735fa24ca4fbca4dec8b571061964e494cacfc952d8a30f"
+  },
+  {
+    "id": "design-principles-guide",
+    "title": "Guide: Design Principles (operator card)",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/design-principles/design-principles_guide.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "3935fb8dff6f58c1d73e4c3692e6e7e5d99e721975430f0bd106f082ddd652a3"
+  },
+  {
+    "id": "design-system-guide",
+    "title": "Design System Guide",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/web-development/foundations/design-system-guide.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "f02bcf61fb424d7e7abca736504e08673d6d76cb3c36d7dc6dbd7b26ee30a091"
+  },
+  {
+    "id": "si-project-estimator-prototype-user-guide-v2",
+    "title": "SI Project Estimator Prototype User Guide V",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/staging/enhanced-templates/si-project-estimator-prototype-user-guide-v2.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "f5a75f9de215f5cbe8eb3553395a4575c923c6803f9fe82a7097bd8a48d7108a"
+  },
+  {
+    "id": "si-project-estimator-prototype-user-guide-v2-2",
+    "title": "{{template_title}}",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/staging/sanitized-templates/templates/guides/SI%20Project%20Estimator%20Prototype%20%20User%20Guide%20V2.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "30f39512e7970bc1eff0c3a080c75ad99b6324828f94d4a389dbf14a80d307fb"
   }
 ]

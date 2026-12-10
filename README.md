@@ -27,7 +27,8 @@ mastering-project-documents/
 ├── scripts/
 │   ├── _url_utils.py      # Shared URL normalization helpers
 │   ├── add_sample.py      # Interactive script to auto-extract URL metadata into sources.json
-│   └── fetch_samples.py   # Zero-dependency Python script to download/verify samples
+│   ├── fetch_samples.py   # Zero-dependency Python script to download/verify samples
+│   └── verify_licenses.py # Verify/fix repository licenses with configurable API delay
 └── samples/               # 8 phase folders -> 32 document folders, each with sources.json
 ```
 
@@ -46,8 +47,8 @@ See [PROJECT_DOCUMENTS.md](./PROJECT_DOCUMENTS.md) for the full checklist and de
 
 ## Current Stage & Roadmap
 
-- **Stage 1 — Sample Collection (Current):** Contributors collect and add representative sample documents into [`samples/`](./samples/) for every document listed in [PROJECT_DOCUMENTS.md](./PROJECT_DOCUMENTS.md).
-- **Stage 2 — Next Phase (Upcoming):** Once enough samples have been gathered for each required document type, the project will move to its next phase.
+- **Stage 1 — Sample Collection (Complete):** All **32 / 32** document types in [PROJECT_DOCUMENTS.md](./PROJECT_DOCUMENTS.md) now have **11+ verified sample links each** (**395 total** in [`samples/`](./samples/)). Additional samples are still welcome.
+- **Stage 2 — Next Phase (Ready to Start):** With baseline sample coverage complete across all 8 project states, the project is ready for its next phase.
 
 ## How to Download Samples Locally
 

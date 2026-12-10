@@ -188,5 +188,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "3d4198896b1fba814c6db2609bcf40a6a3d8e8df3ecb602cafc7bf6220f9e87c"
+  },
+  {
+    "id": "02-requirements-srs-vs-prd",
+    "title": "Requirements: SRS vs. PRD",
+    "url": "https://raw.githubusercontent.com/SpillwaveSolutions/document-specialist-skill/main/skills/documentation-specialist/references/reference/02-requirements-srs-vs-prd.md",
+    "format": "md",
+    "source": "GitHub: SpillwaveSolutions/document-specialist-skill",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "a2db396db373d88ce778427fe60f3a83834b7bd412a481699fd60adc01bf0eff"
+  },
+  {
+    "id": "living-prd-2",
+    "title": "Living PRD",
+    "url": "https://raw.githubusercontent.com/OrgSignals/ai-dlc-templates/main/templates/living-prd.md",
+    "format": "md",
+    "source": "GitHub: OrgSignals/ai-dlc-templates",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "1450dc2c58cd4043cb7acb44e4cb0f4dbdd54ce93f1f51f8753d75ec56a23582"
+  },
+  {
+    "id": "prd-v0-1-0",
+    "title": "Build report: `prd` v0.1.0",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/bundle-builds/reports/prd_v0.1.0.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "374b33b400722932cdfc0d7b2ef918abe35305d70deafb0a26bf37be637eb214"
+  },
+  {
+    "id": "prd-guide",
+    "title": "Guide: PRD (operator card)",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/prd/prd_guide.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "b96f59a9b16334d80303597c138c11b2d1d9181d3803034f8c8be213c2caefeb"
+  },
+  {
+    "id": "prd-meta",
+    "title": "Prd Meta",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/prd/prd_meta.yaml",
+    "format": "yaml",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "35871cd30d6aeb511d35769ef608ad4bf623e1bac6abb377fe42fe3c2cfa3588"
+  },
+  {
+    "id": "prd-research-log",
+    "title": "Research log: PRD bundle",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/prd/prd_research-log.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "0b79a2b911f8804be2120302d48eaaf7dcee4a52c1bdb2cdbb11da114f319dd4"
+  },
+  {
+    "id": "prd-template-lean",
+    "title": "{{title}}",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/prd/prd_template-lean.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "4af8c5c9cf87b6a66831404ed7d4413afba92418a09d3f70bc08a27ea54e3e9a"
+  },
+  {
+    "id": "epic-v0-1-0",
+    "title": "Build report: `epic` v0.1.0",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/bundle-builds/reports/epic_v0.1.0.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "6a5868f192d014564fe1d28b67a47e265fc54ed8cd6187b32544621d910b9689"
   }
 ]

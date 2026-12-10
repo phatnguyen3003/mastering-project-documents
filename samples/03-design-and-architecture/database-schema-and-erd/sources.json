@@ -38,5 +38,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "050857806c75c2fffb73ee79c3d89dde2791ab400fcec74cb54442686e81dda6"
+  },
+  {
+    "id": "database-security-cheat-sheet",
+    "title": "Database Security Cheat Sheet",
+    "url": "https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/cheatsheets/Database_Security_Cheat_Sheet.md",
+    "format": "md",
+    "source": "GitHub: OWASP/CheatSheetSeries",
+    "license": "CC-BY-SA-4.0",
+    "notes": "",
+    "sha256": "973ca090a9f4d4547b56e41dae2b1fc9cf62c2088f34bbd8a9e42928205f1cc2"
+  },
+  {
+    "id": "database-failover-runbook",
+    "title": "Runbook: PostgreSQL Primary Database Failover",
+    "url": "https://raw.githubusercontent.com/SpillwaveSolutions/document-specialist-skill/main/skills/documentation-specialist/references/examples/brownfield/database-failover-runbook.md",
+    "format": "md",
+    "source": "GitHub: SpillwaveSolutions/document-specialist-skill",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "f7745256b0a0402e3a61b6f31f0752fcdcba04925fb066dcaad00e8a55326957"
+  },
+  {
+    "id": "data-dictionary-example",
+    "title": "Acme Analytics Reporting Warehouse Data Dictionary",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/data-dictionary/data-dictionary_example.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "b313eccec53ed88ae92e6ff5a936ce232a3496dbdd45b88147b2595df393a375"
+  },
+  {
+    "id": "data-dictionary-guide",
+    "title": "Guide: Data Dictionary (operator card)",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/data-dictionary/data-dictionary_guide.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "2eda691608c3c77f5bd5d195ea33173fb0691e7cd46cb8beff223d1d4e3d15d5"
+  },
+  {
+    "id": "data-dictionary-meta",
+    "title": "Data Dictionary Meta",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/data-dictionary/data-dictionary_meta.yaml",
+    "format": "yaml",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "fea1905276b83b5d4ca333c4e8fb2465d7c7794d16175e087c4a7c61a18fd538"
+  },
+  {
+    "id": "data-dictionary-research-log",
+    "title": "data-dictionary: research log",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/data-dictionary/data-dictionary_research-log.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "0eb55eeadd25f4aa7ce5b2908b107966921ab1622c6de355acca3f6fa18fd7d9"
+  },
+  {
+    "id": "data-dictionary-template-full",
+    "title": "{{dataset_name}} Data Dictionary",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/data-dictionary/data-dictionary_template-full.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "5039fd581e7fbcb0501ca4b55d2d43473a968c1508661fea66c32bccf11a9cec"
+  },
+  {
+    "id": "data-dictionary-template-lean",
+    "title": "{{dataset_name}} Data Dictionary",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/data-dictionary/data-dictionary_template-lean.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "dc268c94e540c747c0064f974d76ab92bf629a97bd8ff56a5ad09f56e5456af6"
   }
 ]

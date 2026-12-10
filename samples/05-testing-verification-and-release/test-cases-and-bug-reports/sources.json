@@ -38,5 +38,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "d7946daf79de998a38f8bc49c94647328b48412181038abf96ef0b5d22d2ab36"
+  },
+  {
+    "id": "test-case-example",
+    "title": "TC-047: Restricted viewer opening a shared view receives only entitled rows",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/test-case/test-case_example.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "208c0d6deecd37d2c19fdb4aec7df17c2346a36ef69f1b3f3520869f5fdeb94d"
+  },
+  {
+    "id": "test-case-guide",
+    "title": "Guide: Test Case (operator card)",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/test-case/test-case_guide.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "5e960a934ea5c232725154400001a1656b8e3b5dbd516462048cfeca35bcdda5"
+  },
+  {
+    "id": "test-case-meta",
+    "title": "Test Case Meta",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/test-case/test-case_meta.yaml",
+    "format": "yaml",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "a1da821dae2405426642357093fdc47b38ae5321631d8d22707b5cf24ea78b70"
+  },
+  {
+    "id": "test-case-research-log",
+    "title": "Research log: test-case",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/test-case/test-case_research-log.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "99f22b4f3d3bd2069cb9cde740a7964194bd3dfee713e8f5d18f9282d117c935"
+  },
+  {
+    "id": "test-case-template-full",
+    "title": "{{case_id}}: {{case_title}}",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/test-case/test-case_template-full.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "48b39cdfb8b9fa0e619c3f7f50376253794f07d1afae5c133dc264915c26293b"
+  },
+  {
+    "id": "test-case-template-lean",
+    "title": "{{case_id}}: {{case_title}}",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/test-case/test-case_template-lean.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "3ec64d077fe1204a97d3e211bdeade24b7fa007d5efdff02f2e6df989c7e99cb"
+  },
+  {
+    "id": "example-bug-report",
+    "title": "Example Bug Report: Login Button Not Responding",
+    "url": "https://raw.githubusercontent.com/manavpthaker/pm-toolkit/main/examples/example-bug-report.md",
+    "format": "md",
+    "source": "GitHub: manavpthaker/pm-toolkit",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "d3980d81dbf9f997a6e7db145faf037b1edf9afa4d20e4b27651b5c58173bbd6"
+  },
+  {
+    "id": "bug-report-v0-1-0",
+    "title": "Build report: `bug-report` v0.1.0",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/bundle-builds/reports/bug-report_v0.1.0.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "455210e0000d1f2caf0c7f19a3cfbfe02ec9900758394b41e7bd157b638cb135"
   }
 ]

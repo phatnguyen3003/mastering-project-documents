@@ -38,5 +38,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "b536fa3a83b89ec9aee37027f6a1100f51a244d332345a73ed17e55a9276c500"
+  },
+  {
+    "id": "04-code-review-checklist",
+    "title": "Code Review Checklist",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/staging/enhanced-templates/04-code-review-checklist.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "dc75aa73c17bb0fd0fc9d274c14f2db6c3b7955cba69c4c131d592c430cb2ae6"
+  },
+  {
+    "id": "secure-code-review-cheat-sheet",
+    "title": "Secure Code Review Cheat Sheet",
+    "url": "https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/cheatsheets/Secure_Code_Review_Cheat_Sheet.md",
+    "format": "md",
+    "source": "GitHub: OWASP/CheatSheetSeries",
+    "license": "CC-BY-SA-4.0",
+    "notes": "",
+    "sha256": "1b0aba295eccb1817747e56b2ac8433a31b9ab772cc0595ec468fa2e4e566d19"
+  },
+  {
+    "id": "definition-of-done-v0-1-0",
+    "title": "Build report: `definition-of-done` v0.1.0",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/bundle-builds/reports/definition-of-done_v0.1.0.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "197f970e2def94614734dec8ad66ee3178be231d43ba3ddbb4075c8d98aa5539"
+  },
+  {
+    "id": "definition-of-done-example",
+    "title": "Reporting Squad Definition of Done",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/definition-of-done/definition-of-done_example.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "99633e089451d757b10eadb9003493c00429654f2cbeaa09f2174ffcff2ffac7"
+  },
+  {
+    "id": "definition-of-done-guide",
+    "title": "Guide: Definition of Done (operator card)",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/definition-of-done/definition-of-done_guide.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "e62df8ce477107c5ef1e6a8d78c48b1a377016b0ff9b7a2eeebc7ffd36f01b37"
+  },
+  {
+    "id": "definition-of-done-meta",
+    "title": "Definition Of Done Meta",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/definition-of-done/definition-of-done_meta.yaml",
+    "format": "yaml",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "a986530c3aed1c86ea64e7aee3513e50bed48b487bf7a55b286bc0024b1be307"
+  },
+  {
+    "id": "definition-of-done-research-log",
+    "title": "definition-of-done research log",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/definition-of-done/definition-of-done_research-log.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "2c65280751a47d2382f4a3ad68b501377c4a4e950a05083c12b50b98277655f0"
+  },
+  {
+    "id": "definition-of-done-template-full",
+    "title": "{{team_name}} Definition of Done",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/definition-of-done/definition-of-done_template-full.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "51353c154247f09312c225b3a03e14d951a76778ce3b046abc319f89192e66a2"
   }
 ]

@@ -48,5 +48,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "81d5d36d14d1968c17e00c7b933f6167c3ab6d0c24c2c6c7c3a2a471aba73a29"
+  },
+  {
+    "id": "infrastructure-as-code-security-cheat-sheet",
+    "title": "Infrastructure as Code Security Cheatsheet",
+    "url": "https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/cheatsheets/Infrastructure_as_Code_Security_Cheat_Sheet.md",
+    "format": "md",
+    "source": "GitHub: OWASP/CheatSheetSeries",
+    "license": "CC-BY-SA-4.0",
+    "notes": "",
+    "sha256": "2eb14da93fb19cdbcc717d637d6811e1c32c8f05ee07d0e3bb183ead07cc721f"
+  },
+  {
+    "id": "postmortem-template-google-api-infra",
+    "title": "Title",
+    "url": "https://raw.githubusercontent.com/dastergon/postmortem-templates/master/templates/postmortem-template-google-api-infra.md",
+    "format": "md",
+    "source": "GitHub: dastergon/postmortem-templates",
+    "license": "CC0-1.0",
+    "notes": "",
+    "sha256": "dcd8071a4456abe227aaef4d20f55ee276bbbe7f1e4b281630e0a795ebd9cfd1"
+  },
+  {
+    "id": "hybrid-infrastructure-template",
+    "title": "Hybrid Infrastructure Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/templates/hybrid-infrastructure-template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "6c669b103cd5bafaf74ad4b474fe7afc6ad999e5a03b42aab635c4d86df36c7a"
+  },
+  {
+    "id": "infrastructure-as-code-template",
+    "title": "Infrastructure As Code Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/templates/infrastructure_as_code_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "f8af2f4da19e07c70b6640115590bc895a02615a2e1a3618cba81cc45a77eacd"
+  },
+  {
+    "id": "infrastructure-assessment-template-2",
+    "title": "Infrastructure Assessment Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/templates/infrastructure_assessment_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "a497da66e1cc646eede7a97fef5780a1c742c10628ad77b7edbb71dd4454d63b"
+  },
+  {
+    "id": "infrastructure-requirements-template",
+    "title": "infrastructure requirements template — Compatibility Navigation",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/domains/delivery/essential-templates/infrastructure/infrastructure-requirements-template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "314d4d50ba4c53a6ebc4835a009c8fca27bd57fb97b2490f396325ff9999f43a"
+  },
+  {
+    "id": "nfr-golden-example",
+    "title": "NFR evaluation and documentation anchor (#1116)",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/tools/requirements-structuring-cli/docs/nfr-golden-example.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "b30f2c8faa317f7ae3e3baaef36af28de3bab345638b831536247c50e89f0295"
+  },
+  {
+    "id": "password-reset-input-nfr-report",
+    "title": "NFR Report: UC-PASSWORD-RESET",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/tools/requirements-structuring-cli/examples/fixtures/nfr-golden/neutral/password-reset-input-nfr-report.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "a3af05724ee2fd7fe34d1766a2a70748fc846b3910afd8e3b7800bdbfcd50cac"
   }
 ]

@@ -28,5 +28,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "82d24d9e38a92fc40ae6dff5bb24e71a7596f44faeebddee8005fbd01039d16f"
+  },
+  {
+    "id": "0085-manager-user-guide-is-declined",
+    "title": "`manager-user-guide` clears the admission test and does not ship: the maintainer chose not to open a family for it",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/docs/internal/decisions/0085-manager-user-guide-is-declined.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "fb21d54d8592068f0193701527bbf95d891ec792cd4c635efd8b02bd78f9c7b5"
+  },
+  {
+    "id": "taskmanager-user-manual",
+    "title": "TaskMaster Pro User Manual",
+    "url": "https://raw.githubusercontent.com/SpillwaveSolutions/document-specialist-skill/main/skills/documentation-specialist/references/examples/greenfield/taskmanager-user-manual.md",
+    "format": "md",
+    "source": "GitHub: SpillwaveSolutions/document-specialist-skill",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "8e79e761c8a6b791599d230e6d6e0f9306761fab4c164e33f12811541917ef54"
+  },
+  {
+    "id": "user-manual",
+    "title": "[Product Name] User Manual",
+    "url": "https://raw.githubusercontent.com/SpillwaveSolutions/document-specialist-skill/main/skills/documentation-specialist/references/templates/markdown/user-manual.md",
+    "format": "md",
+    "source": "GitHub: SpillwaveSolutions/document-specialist-skill",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "a706265038e94ec5420d49a84dab6b3d0bca31e16a1c1d150b8421e2a5e27e3a"
+  },
+  {
+    "id": "product-vision-template-prfaq-full",
+    "title": "{{product_name}}: {{customer_benefit_headline}}",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/product-vision/product-vision_template-prfaq-full.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "8efbce0a160e191aeb0c2c4f32bee86afd0cb647c226e27f66d73d5745429943"
+  },
+  {
+    "id": "api-design-guide",
+    "title": "API Design Guide",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/web-development/foundations/api-design-guide.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "4ffe9289e42c0417fe9ebd59fe6e2e5ba3c8e751e8e75d4e259889be7d808b58"
+  },
+  {
+    "id": "brand-and-visual-guidelines",
+    "title": "Brand and Visual Guidelines",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/web-development/foundations/brand-and-visual-guidelines.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "bb8136b34bec840fc8d1f201eb8e9917c1e52062803c59996a752e1702e4e7c8"
+  },
+  {
+    "id": "howto-guide",
+    "title": "How to [Accomplish Specific Task]",
+    "url": "https://raw.githubusercontent.com/SpillwaveSolutions/document-specialist-skill/main/skills/documentation-specialist/references/templates/markdown/howto-guide.md",
+    "format": "md",
+    "source": "GitHub: SpillwaveSolutions/document-specialist-skill",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "5591dbe3518ce495d6066fd13a924b6614fbed3b2fc01e1a4bb7a8fe29ea0bee"
+  },
+  {
+    "id": "user-guide",
+    "title": "Documentation Specialist Skill - User Guide",
+    "url": "https://raw.githubusercontent.com/SpillwaveSolutions/document-specialist-skill/main/USER_GUIDE.md",
+    "format": "md",
+    "source": "GitHub: SpillwaveSolutions/document-specialist-skill",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "af960a397ca55c202130dd04e75a2aa62ba1544f2feb96693029cacbd427f14f"
   }
 ]

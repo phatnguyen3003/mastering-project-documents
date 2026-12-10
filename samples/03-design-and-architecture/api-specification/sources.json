@@ -48,5 +48,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "65cfe2e8826c81db0eea34c51d18da3a305ae4840f1a778cd63b89d396efb687"
+  },
+  {
+    "id": "task-api-openapi",
+    "title": "Task Api Openapi",
+    "url": "https://raw.githubusercontent.com/SpillwaveSolutions/document-specialist-skill/main/skills/documentation-specialist/references/examples/greenfield/task-api-openapi.yaml",
+    "format": "yaml",
+    "source": "GitHub: SpillwaveSolutions/document-specialist-skill",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "826eaecd7d650d6d667bb150b7bf20e0ed7f2aafa439b6208ab5f89898e6d91e"
+  },
+  {
+    "id": "api-openapi",
+    "title": "Api Openapi",
+    "url": "https://raw.githubusercontent.com/SpillwaveSolutions/document-specialist-skill/main/skills/documentation-specialist/references/templates/markdown/api-openapi.yaml",
+    "format": "yaml",
+    "source": "GitHub: SpillwaveSolutions/document-specialist-skill",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "a6784070654c77f5fbd3a1247ad625eb0b99d58211c4b6eb84663952cfdf0fee"
+  },
+  {
+    "id": "graphql-cheat-sheet",
+    "title": "GraphQL Cheat Sheet",
+    "url": "https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/cheatsheets/GraphQL_Cheat_Sheet.md",
+    "format": "md",
+    "source": "GitHub: OWASP/CheatSheetSeries",
+    "license": "CC-BY-SA-4.0",
+    "notes": "",
+    "sha256": "ac7ee0db1e44f620b0adb9c2d7eeb465968e423c843a5d6872a00c4dbac96104"
+  },
+  {
+    "id": "rest-api-tutorial",
+    "title": "Tutorial: Build a Task API with Node.js and Express",
+    "url": "https://raw.githubusercontent.com/SpillwaveSolutions/document-specialist-skill/main/skills/documentation-specialist/references/examples/greenfield/rest-api-tutorial.md",
+    "format": "md",
+    "source": "GitHub: SpillwaveSolutions/document-specialist-skill",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "9e0be1a413b7f98cc526a8b03bb8c88e6198a8bfa0a7971ea9e32ee284a3302f"
+  },
+  {
+    "id": "interface-control-document",
+    "title": "Interface: {Provider} to {Consumer}",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/foundations/interface-control-document.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "617727b2c9291a4523935dec3888a1fb077e0646ceb7b01bd8dd9becc0b3139c"
+  },
+  {
+    "id": "05-api-openapi",
+    "title": "API Documentation: OpenAPI Specification",
+    "url": "https://raw.githubusercontent.com/SpillwaveSolutions/document-specialist-skill/main/skills/documentation-specialist/references/reference/05-api-openapi.md",
+    "format": "md",
+    "source": "GitHub: SpillwaveSolutions/document-specialist-skill",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "4939ee430128de76a63b9d19aaebae68d9a94916b400b4c0ab1ad9bb652e2091"
+  },
+  {
+    "id": "openapi-guide",
+    "title": "OpenAPI Generation Guide",
+    "url": "https://raw.githubusercontent.com/SpillwaveSolutions/document-specialist-skill/main/skills/documentation-specialist/references/workflows/greenfield/openapi-guide.md",
+    "format": "md",
+    "source": "GitHub: SpillwaveSolutions/document-specialist-skill",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "3b1e643b07997c4293b76a3c7a70ad86c02b702fb6b6c2dafeb0a15d0117942f"
+  },
+  {
+    "id": "2021-servicemeshinterface-annual",
+    "title": "Service Mesh Interface Annual Review 2021",
+    "url": "https://raw.githubusercontent.com/cncf/toc/main/projects/service-mesh-interface/2021-servicemeshinterface-annual.md",
+    "format": "md",
+    "source": "GitHub: cncf/toc",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "6b11ecfaae9d89d51edf0bbd2cf4341adc8138d5302c0acc2991323c4dbd4897"
   }
 ]

@@ -38,5 +38,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "2d863e086e1e2e4dee29ac546c79a3f4d58b5baf20d78b28bc5310f93bf502a8"
+  },
+  {
+    "id": "hybrid-project-charter-template",
+    "title": "Hybrid Project Charter Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/Hybrid/Templates/hybrid_project_charter_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "8990a1c7e52a2e66f8d76c83e1840373fb0db56660c7bc24115f6ba017fb6db4"
+  },
+  {
+    "id": "projectcharter",
+    "title": "Project Charter",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/PM%20Tools%20Templates%20-%20Q3%202025%20Delivery%20Cycle/Agile/Planning/ProjectCharter.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "70818cc99d8f7d5680e338c33410289da9c0c6c459b73f1a213ca1a4b471b41a"
+  },
+  {
+    "id": "project-charter-template-2",
+    "title": "PROJECT CHARTER",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/Traditional/Process_Groups/Initiating/project_charter_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "eeae11a5a73215018711b16cd461e48165d90dd36668066433b4cc1d0561d098"
+  },
+  {
+    "id": "program-charter-template",
+    "title": "PROGRAM CHARTER TEMPLATE",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/Traditional/Templates/program_charter_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "fd6b5c7f86deada0ce7469dd6ff94fd443d644b22c8796a5e9e6031460014106"
+  },
+  {
+    "id": "agile-team-charter-template",
+    "title": "Agile Team Charter Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/templates/agile-team-charter-template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "c1b581097319a3bd8850c47d9763766376409aa737303e349bcff20375e7a7db"
+  },
+  {
+    "id": "hybrid-project-charter-template-2",
+    "title": "Hybrid Project Charter Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/templates/hybrid-project-charter-template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "455c1892f2d7aee699cd530bcf31cc09dcb4b97bbb887ead195766d4738952cb"
+  },
+  {
+    "id": "project-charter-template-3",
+    "title": "Project Charter Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/templates/project-charter-template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "7802a63b7edb07c72ac9efb9e1be91b48d1a35d504d7dda23b5ab75d5554c370"
+  },
+  {
+    "id": "team-charter-template",
+    "title": "Team Charter Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/templates/team-charter-template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "f8b4f0ce8870ac8dca51d242c8cd166a11a98a0117fa23d95a56dbdb682a75b5"
   }
 ]

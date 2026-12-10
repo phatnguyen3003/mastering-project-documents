@@ -28,5 +28,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "0e6f5d127fe1081e21618d71f72fae8182be0e3f43b71162dabb3954e84a2438"
+  },
+  {
+    "id": "incident-postmortem-v0-1-0",
+    "title": "Build report: `incident-postmortem` v0.1.0",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/bundle-builds/reports/incident-postmortem_v0.1.0.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "8f93a2e6d85b135e875d6ea11cf4059ed82fdb88d1cfe01958542d98e811fbc6"
+  },
+  {
+    "id": "incident-postmortem-example",
+    "title": "Postmortem: Saved-View Aggregate Disclosed Data Across an Entitlement Boundary (DEF-2291)",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/incident-postmortem/incident-postmortem_example.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "c65efd99606d69a98b6fdc8700a79a7094ff768e9914adbad0adef2893e8d199"
+  },
+  {
+    "id": "incident-postmortem-guide",
+    "title": "Guide: Incident Postmortem (operator card)",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/incident-postmortem/incident-postmortem_guide.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "f4310923b2dfd8e507063fa6a0aa77c7e0aa5c5b101e4666d03ec271156cd773"
+  },
+  {
+    "id": "incident-postmortem-meta",
+    "title": "Incident Postmortem Meta",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/incident-postmortem/incident-postmortem_meta.yaml",
+    "format": "yaml",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "5b478b5f11d2655b4fa478d8fa54758826a020c3ae446c7fe9a1f948ad08133e"
+  },
+  {
+    "id": "incident-postmortem-research-log",
+    "title": "incident-postmortem research log",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/incident-postmortem/incident-postmortem_research-log.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "3c8a9b67a1c8314e5d1d959c6746cbba9bdcb54a3908b3f079c640a9f5f86cb3"
+  },
+  {
+    "id": "incident-postmortem-template-full",
+    "title": "{{postmortem_title}}",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/incident-postmortem/incident-postmortem_template-full.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "59f7a13669722a0862b9622f39bbbf27b349d5bf51c15fe4b5089c08b8d23014"
+  },
+  {
+    "id": "incident-postmortem-template-lean",
+    "title": "{{postmortem_title}}",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/incident-postmortem/incident-postmortem_template-lean.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "c18a833ebf477845344449ee52063f4093361b4e006f6ccd0ab5f7d587e19a47"
+  },
+  {
+    "id": "incident-postmortem-001",
+    "title": "Scenario: Overnight Settlement Batch Failure Postmortem",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/evals/scenarios/incident-postmortem-001.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "b59885967fe7e5e466fbb60a6332e6e0797b51128da517d7706ea395b9dd444d"
   }
 ]

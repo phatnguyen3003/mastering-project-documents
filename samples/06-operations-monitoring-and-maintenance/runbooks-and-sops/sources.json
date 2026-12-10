@@ -28,5 +28,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "eaa422e5ffea666faa9d8e6a237097cadfa58ab8f2b0efeb295a51af9d8b1ba6"
+  },
+  {
+    "id": "equipment-maintenance-sop",
+    "title": "Equipment Maintenance SOP Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/industry-specializations/healthcare-pharmaceutical/quality/equipment_maintenance_sop.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "cbf0e8f45bd7a3345b83406bc2ee390262cb63b908eebb95a836e7ba414dbf4c"
+  },
+  {
+    "id": "runbook-2",
+    "title": "Runbook: [Action-Oriented Title]",
+    "url": "https://raw.githubusercontent.com/SpillwaveSolutions/document-specialist-skill/main/skills/documentation-specialist/references/templates/markdown/runbook.md",
+    "format": "md",
+    "source": "GitHub: SpillwaveSolutions/document-specialist-skill",
+    "license": "All Rights Reserved (link only)",
+    "notes": "",
+    "sha256": "a4ee26708fb475d30d179185ae4c5bc73adaa9b09d06f9ad91a1e61989f3d14c"
+  },
+  {
+    "id": "07-runbook-templates",
+    "title": "Runbook Templates",
+    "url": "https://raw.githubusercontent.com/parambahia/agents-folder/main/07%20%E2%80%94%20Runbook%20Templates.md",
+    "format": "md",
+    "source": "GitHub: parambahia/agents-folder",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "57a3066bc4a6a5c6b0e6e257afca958cc2dfb19f8376ac43581191635dd9ceab"
+  },
+  {
+    "id": "runbook-example",
+    "title": "Saved Views Sharing: Entitlement Audit Mismatch",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/runbook/runbook_example.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "90d7b09ca6bee679c2ca2c562329d48777900c3c29e3d9001adef3607118c6c2"
+  },
+  {
+    "id": "runbook-guide",
+    "title": "Guide: Runbook (operator card)",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/runbook/runbook_guide.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "26fac4bbb0fc7de1026338b87bef631d23798e863aebaa72005411f8cdf0b03a"
+  },
+  {
+    "id": "runbook-meta",
+    "title": "Runbook Meta",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/runbook/runbook_meta.yaml",
+    "format": "yaml",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "8524b7cf1bdd7b322395c578a29034733207e9b1e7ca5728d6391e577c82c2b3"
+  },
+  {
+    "id": "runbook-research-log",
+    "title": "runbook research log",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/runbook/runbook_research-log.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "5790537e189a243413042de3deedfe8cedf4b94399e9d1918aa54eee22c45477"
+  },
+  {
+    "id": "runbook-template-full",
+    "title": "{{runbook_title}}",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/runbook/runbook_template-full.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "f77ba867b0a5b409d26d9edc34cc1f186a126195c94d632339d3c5f7ceeef62a"
   }
 ]

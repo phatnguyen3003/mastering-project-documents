@@ -28,5 +28,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "b2c3ea75826592812f98659cf8bf570841a780951dafbc17bc2b9fc134c84eb5"
+  },
+  {
+    "id": "dependency-risk-matrix",
+    "title": "Dependency and Risk Aggregation Matrix",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/role-based-toolkits/program-manager/risk-management/dependency-risk-matrix.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "d413d7d406557a1187486386916921435fcc1521114ae49925c0986564407330"
+  },
+  {
+    "id": "raid-log-template-2",
+    "title": "Raid Log Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/templates/raid_log_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "ff3563d26f02cbee6d28a6aba482bb40b169c279fa1a479875c90dabdb1e1513"
+  },
+  {
+    "id": "raid-log-v0-1-0",
+    "title": "Build report: `raid-log` v0.1.0",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/bundle-builds/reports/raid-log_v0.1.0.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "9e4f8fc5bc0973051b5b7b3fec4dd06da74e4616a69c9efedb953c0aca86bf64"
+  },
+  {
+    "id": "raid-log-example",
+    "title": "Acme Analytics - Reporting Platform Modernization RAID Log",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/raid-log/raid-log_example.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "b3844886ff6c67918cf6a93936b804d508601ac449a72cab352d083fd2b95e3b"
+  },
+  {
+    "id": "raid-log-guide",
+    "title": "Guide: RAID Log (operator card)",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/raid-log/raid-log_guide.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "6dae3acc10dfb698100971d9483132f29989162bff5b24db5ea594e472bc18e0"
+  },
+  {
+    "id": "raid-log-meta",
+    "title": "Raid Log Meta",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/raid-log/raid-log_meta.yaml",
+    "format": "yaml",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "710581ea6533149d24372d17f8f9f6878efe2ebe14f1ba9b15519b96d12f61f7"
+  },
+  {
+    "id": "raid-log-research-log",
+    "title": "Research log: raid-log",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/raid-log/raid-log_research-log.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "a6b58b0434bbbce529ea8c91c12c2987e5327ca122b462b180a75d3b4f4def50"
+  },
+  {
+    "id": "raid-log-template-full",
+    "title": "{{project_name}} RAID Log",
+    "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/templates/raid-log/raid-log_template-full.md",
+    "format": "md",
+    "source": "GitHub: product-on-purpose/product-lifecycle-templates",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "4250c65c24e28af485d4ac02cd97c1a2950c91b6990207c2f8246b04cf59de83"
   }
 ]

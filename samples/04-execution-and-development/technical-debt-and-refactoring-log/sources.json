@@ -28,5 +28,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "6bc55ce9a752bbb26df430a55cd12014beee684ed04e94841989ac86558817c9"
+  },
+  {
+    "id": "deprecation-plan",
+    "title": "Deprecation: {What is being removed}",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/foundations/deprecation-plan.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "bbacd145eb8b17cfb02d6c4f2ba809e441552d1cf303812de0355178b0717389"
+  },
+  {
+    "id": "legacy-application-management-cheat-sheet",
+    "title": "Legacy Application Management Cheat Sheet",
+    "url": "https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/cheatsheets/Legacy_Application_Management_Cheat_Sheet.md",
+    "format": "md",
+    "source": "GitHub: OWASP/CheatSheetSeries",
+    "license": "CC-BY-SA-4.0",
+    "notes": "",
+    "sha256": "f69bd38c624efdc5cd6db973b5a7d5c2c53d71cd660184b605dfcf589495d991"
+  },
+  {
+    "id": "domain-navigation-and-legacy-paths",
+    "title": "Domain navigation and legacy-path support",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/domain-navigation-and-legacy-paths.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "062a1bf0c67d1cd0509e5e4e6608bc7a4008d73abfc33bd403b4372c3351e5c0"
+  },
+  {
+    "id": "ptbr-template",
+    "title": "📘 Documentação Inicial do Projeto",
+    "url": "https://raw.githubusercontent.com/Gabriel-Pink/project-blueprint-template/main/ptBR-template.md",
+    "format": "md",
+    "source": "GitHub: Gabriel-Pink/project-blueprint-template",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "bee01a9ff2e0341413691a101548aa2d9e3f66526bf95b3c12a53c7ed6e32bc9"
+  },
+  {
+    "id": "agent-instructions-file",
+    "title": "Agent instructions file: {Repository or package name}",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/ai-assisted-development/foundations/agent-instructions-file.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "c7b8c8b4bd796eb45275ac821dad8cc88d05bee684cc8cef3162085852f4fb5b"
+  },
+  {
+    "id": "task-plan",
+    "title": "Task plan: {Repository, package, or workstream}",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/ai-assisted-development/foundations/task-plan.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "2336b2c41cd35e431a6fa0adc20cfb55c6646bc68e0a05815e8c13bfb36f1a26"
+  },
+  {
+    "id": "dataset-catalog-entry",
+    "title": "Dataset catalog entry: {Dataset name}",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/data-engineering/foundations/dataset-catalog-entry.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "599731736ca722d2658b54eb6c25ead525ff4e159d0729d30b3cc28cb3ec66d0"
+  },
+  {
+    "id": "art-bible",
+    "title": "Art bible: {Game name}",
+    "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/game-development/foundations/art-bible.md",
+    "format": "md",
+    "source": "GitHub: Milkeles/software-doc-templates",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "63c4e90ce43f0a6d6c20c77d4929fd45bc47d5b6a8af1d2fa18b9938d3ed7180"
   }
 ]

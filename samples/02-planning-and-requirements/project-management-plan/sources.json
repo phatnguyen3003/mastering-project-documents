@@ -38,5 +38,85 @@
     "license": "All Rights Reserved (link only)",
     "notes": "",
     "sha256": "f1a5ac3cd88355103f410763004aa933efae379a6ac2d929bac984c7617c4f16"
+  },
+  {
+    "id": "project-management-plan-template-2",
+    "title": "PROJECT MANAGEMENT PLAN",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/domains/delivery/templates/traditional/Traditional/Process_Groups/Planning/project_management_plan_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "502f5f78b9eb7f22427182f0a735ca5a5dfee64ced8d9f2e5e7df79655cd232f"
+  },
+  {
+    "id": "change-management-plan-template",
+    "title": "Change Management Plan Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/domains/delivery/templates/traditional/Traditional/Templates/change_management_plan_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "b15195c2761800f339186e11af501af99a5a96f6596b6f1ca80055f16fbfa145"
+  },
+  {
+    "id": "program-management-plan-template",
+    "title": "PROGRAM MANAGEMENT PLAN TEMPLATE",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/domains/delivery/templates/traditional/Traditional/Templates/program_management_plan_template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "f450c896a9873711e5dc351fdc60e619062b04733be0de8f6db11ad06b4d68b7"
+  },
+  {
+    "id": "hybrid-project-management-plan-template-2",
+    "title": "Hybrid Project Management Plan",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/domains/delivery/project-lifecycle/02-planning/project-management-plan/hybrid-project-management-plan-template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "8097c40e0e95941ad5467e58bc644624a8151d933ecfee3f34de760e37c19561"
+  },
+  {
+    "id": "traditional-project-management-plan-template",
+    "title": "Traditional Project Management Plan Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/domains/delivery/project-lifecycle/02-planning/project-management-plan/traditional-project-management-plan-template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "82b4f90a49e9a94fa766fcf4104e9aaf6d47aa3a2ec824709cc6a130bc3f1668"
+  },
+  {
+    "id": "project-management-plan-example",
+    "title": "PROJECT MANAGEMENT PLAN",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/examples/traditional/project_management_plan_example.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "4dfdbba5b572e7d44d683df90971df777636fcbb47275a4ba6e08424c1104fe2"
+  },
+  {
+    "id": "resource-management-plan-template",
+    "title": "Resource Management Plan Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/templates/resource-management-plan-template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "5979adec18a46d3264ceeef5a909f49208666a850a84b44e300bd451d4bbf8c6"
+  },
+  {
+    "id": "risk-management-plan-template",
+    "title": "Risk Management Plan Template",
+    "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/templates/risk-management-plan-template.md",
+    "format": "md",
+    "source": "GitHub: mirichard/pm-tools-templates",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "389bacf965ba7ffd3fe16ad3654ac6bafecbe0331bb5926ad8635feabde7ea30"
   }
 ]
