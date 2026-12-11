@@ -74,6 +74,17 @@
 
 ---
 
+<!-- optional:start -->
+## 8. Recommended Diagrams `[Optional]`
+> **Use when:** Visualizing system boundaries, data flows, module structure, or cloud deployment topology.
+
+- **Data Flow & Trust-Boundary Diagram:** [`frames/09-diagrams/data-flow-diagram.md`](../09-diagrams/data-flow-diagram.md)
+- **Deployment & DR Topology:** [`frames/09-diagrams/deployment-and-dr-diagram.md`](../09-diagrams/deployment-and-dr-diagram.md)
+- **Class / Module Diagram:** [`frames/09-diagrams/class-diagram.md`](../09-diagrams/class-diagram.md)
+<!-- optional:end -->
+
+---
+
 ## Quality Checklist
 - [ ] System boundaries, components, and external integrations are clear.
 - [ ] Primary data flows and deployment topology are documented.

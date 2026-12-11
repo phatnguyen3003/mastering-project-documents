@@ -1,0 +1,202 @@
+[
+  {
+    "id": "azure-deployment-environments",
+    "title": "Azure Deployment Environments",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/diagrams.net/assets/img/lib/azure2/other/Azure_Deployment_Environments.svg",
+    "format": "svg",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "df48893bf249770af616507ef47a2dae9f8e566de83c5512184e7147feb7286b"
+  },
+  {
+    "id": "azure-network-function-manager",
+    "title": "Azure Network Function Manager",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/diagrams.net/assets/img/lib/azure2/other/Azure_Network_Function_Manager.svg",
+    "format": "svg",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "f959c408dd5a334dad7ad50f42b5d3ddf8ab450d6b5d676170119d541ca56daa"
+  },
+  {
+    "id": "azure-network-function-manager-functions",
+    "title": "Azure Network Function Manager Functions",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/diagrams.net/assets/img/lib/azure2/other/Azure_Network_Function_Manager_Functions.svg",
+    "format": "svg",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "de3d7d43dfcdf0fbe18b52f0c73a664e12925d904242f63757f7b8ae63488902"
+  },
+  {
+    "id": "azure-network-manager",
+    "title": "Azure Network Manager",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/diagrams.net/assets/img/lib/azure2/other/Azure_Network_Manager.svg",
+    "format": "svg",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "e1bf833482cbdc1b2f7e90faf672e603502ebb8977b79855d4caecaab6616b75"
+  },
+  {
+    "id": "azure-spring-cloud",
+    "title": "Azure Spring Cloud",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/diagrams.net/assets/img/lib/azure2/compute/Azure_Spring_Cloud.svg",
+    "format": "svg",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "0e59edfe9848ddb1f4284f1426946ae6c556adcedfb677e58350f68d6c779eb8"
+  },
+  {
+    "id": "azure-cloud-shell",
+    "title": "Azure Cloud Shell",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/diagrams.net/assets/img/lib/azure2/other/Azure_Cloud_Shell.svg",
+    "format": "svg",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "04b593df8dcfad7d4dafcd030d4d2b965223e01eb9fc25299b82261f92f4555f"
+  },
+  {
+    "id": "azure-cloud-shell-2",
+    "title": "Azure Cloud Shell",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/diagrams.net/assets/img/lib/azure2/preview/Azure_Cloud_Shell.svg",
+    "format": "svg",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "e52a6c728cc24fd5f70d13d2dec5e792e6b873b5ac553fa5fff95a8070179dd6"
+  },
+  {
+    "id": "deployment-diagram",
+    "title": "Deployment Diagram",
+    "url": "https://raw.githubusercontent.com/joelparkerhenderson/plantuml-examples/master/doc/deployment-diagram/deployment-diagram.plantuml",
+    "format": "plantuml",
+    "source": "GitHub: joelparkerhenderson/plantuml-examples",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "bac0d9c7fc938c7b704618794244620543023faa7ff2b0115bad1accac15cb5e"
+  },
+  {
+    "id": "structurizr-deployment-001-key",
+    "title": "Structurizr Deployment 001 Key",
+    "url": "https://raw.githubusercontent.com/milanm/architecture-docs/main/src/docs/structurizr/structurizr-Deployment-001-key.puml",
+    "format": "puml",
+    "source": "GitHub: milanm/architecture-docs",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "3d658b930c7b032a788200a7a909b4384ff67c9705455d8b5959ce1ba48bfc67"
+  },
+  {
+    "id": "structurizr-deployment-001",
+    "title": "System - Deployment - Live",
+    "url": "https://raw.githubusercontent.com/milanm/architecture-docs/main/src/docs/structurizr/structurizr-Deployment-001.puml",
+    "format": "puml",
+    "source": "GitHub: milanm/architecture-docs",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "634bb48e0ede9d877c9db395421443e7c051cdb86bab6a931d9084647d9caae4"
+  },
+  {
+    "id": "b04-nesting-deployment",
+    "title": "B04 Nesting Deployment",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/packages/conformance/src/c4beta/cases/b04-nesting-deployment.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "0a96c8cda5955f837ab246059b3eae3380b8f95d5afa1890de766ccaa81be7f6"
+  },
+  {
+    "id": "network-diagram",
+    "title": "Network Diagram",
+    "url": "https://raw.githubusercontent.com/joelparkerhenderson/plantuml-examples/master/doc/network-diagram/network-diagram.plantuml",
+    "format": "plantuml",
+    "source": "GitHub: joelparkerhenderson/plantuml-examples",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "6e3838e249ec82e35b4caff99cbf163d0b97dc35f7ed49c1efbfc0f334111c53"
+  },
+  {
+    "id": "infrastructure-backup",
+    "title": "Infrastructure Backup",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/diagrams.net/assets/img/lib/azure2/azure_stack/Infrastructure_Backup.svg",
+    "format": "svg",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "e46a3c5594d7e0e4f2364e0a51c147cde981fa4fdc35f4896e1a093a3c80ae3c"
+  },
+  {
+    "id": "azuredeploymentcredentials",
+    "title": "Azuredeploymentcredentials",
+    "url": "https://raw.githubusercontent.com/plantuml/plantuml-stdlib/master/stdlib/azure/Web/AzureDeploymentCredentials.puml",
+    "format": "puml",
+    "source": "GitHub: plantuml/plantuml-stdlib",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "ab1a8c81bb35dc45b580e2b63c227f5ccef64b666486b3ec88205d059aff0088"
+  },
+  {
+    "id": "cloudwancorenetworkedge",
+    "title": "Cloudwancorenetworkedge",
+    "url": "https://raw.githubusercontent.com/plantuml/plantuml-stdlib/master/stdlib/awslib14/NetworkingContentDelivery/CloudWANCoreNetworkEdge.puml",
+    "format": "puml",
+    "source": "GitHub: plantuml/plantuml-stdlib",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "ab07f009f7720af565977ad073d11dd07fd5fbfd9ac89ee2c776b76a46ae5df7"
+  },
+  {
+    "id": "cloudwansegmentnetwork",
+    "title": "Cloudwansegmentnetwork",
+    "url": "https://raw.githubusercontent.com/plantuml/plantuml-stdlib/master/stdlib/awslib14/NetworkingContentDelivery/CloudWANSegmentNetwork.puml",
+    "format": "puml",
+    "source": "GitHub: plantuml/plantuml-stdlib",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "fa1bbad24f53b711dda4a2397f381d99d0c7edb570de2b7ed4701636a2ffe97d"
+  },
+  {
+    "id": "cloudwancorenetworkedge-2",
+    "title": "Cloudwancorenetworkedge",
+    "url": "https://raw.githubusercontent.com/plantuml/plantuml-stdlib/master/stdlib/awslib20/NetworkingContentDelivery/CloudWANCoreNetworkEdge.puml",
+    "format": "puml",
+    "source": "GitHub: plantuml/plantuml-stdlib",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "c8bb711bf6198031260e713dc3c3ce24e9ffb11e1cca43321030fd1876b993b9"
+  },
+  {
+    "id": "cloudwansegmentnetwork-2",
+    "title": "Cloudwansegmentnetwork",
+    "url": "https://raw.githubusercontent.com/plantuml/plantuml-stdlib/master/stdlib/awslib20/NetworkingContentDelivery/CloudWANSegmentNetwork.puml",
+    "format": "puml",
+    "source": "GitHub: plantuml/plantuml-stdlib",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "4ca5a91e58c2dc161223d6339053c1864c19a4c667164360f4ce9b366e85aa8d"
+  },
+  {
+    "id": "azurestackinfrastructurebackup",
+    "title": "Azurestackinfrastructurebackup",
+    "url": "https://raw.githubusercontent.com/plantuml/plantuml-stdlib/master/stdlib/azure/Stack/AzureStackInfrastructureBackup.puml",
+    "format": "puml",
+    "source": "GitHub: plantuml/plantuml-stdlib",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "af3cf2feb3eec529270b8ce42d04ed8cdb67785ed19dda0a5b7e32936b6e97ec"
+  },
+  {
+    "id": "azurekubernetesservice",
+    "title": "Azurekubernetesservice",
+    "url": "https://raw.githubusercontent.com/plantuml/plantuml-stdlib/master/stdlib/azure/Containers/AzureKubernetesService.puml",
+    "format": "puml",
+    "source": "GitHub: plantuml/plantuml-stdlib",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "23b0f1c472a750f445377242c4600443b4d05c2719796a3ebb7858d974db2b07"
+  }
+]

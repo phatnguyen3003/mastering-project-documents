@@ -69,6 +69,15 @@
 
 ---
 
+<!-- optional:start -->
+## 7. Recommended Diagrams `[Optional]`
+> **Use when:** Replacing or complementing ASCII ERDs with a full Mermaid/PlantUML/Visual Paradigm ERD.
+
+- **Entity-Relationship Diagram (ERD):** [`frames/09-diagrams/erd-diagram.md`](../09-diagrams/erd-diagram.md)
+<!-- optional:end -->
+
+---
+
 ## Quality Checklist
 - [ ] All entities, primary/foreign keys, and cardinalities are documented.
 - [ ] Query patterns are backed by explicit indexes.

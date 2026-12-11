@@ -100,6 +100,16 @@
 
 ---
 
+<!-- optional:start -->
+## 11. Recommended Diagrams `[Optional]`
+> **Use when:** Visualizing business actors, scope boundaries, or current-vs-future processes.
+
+- **Use Case Diagram:** [`frames/09-diagrams/use-case-diagram.md`](../09-diagrams/use-case-diagram.md)
+- **Activity Diagram:** [`frames/09-diagrams/activity-diagram.md`](../09-diagrams/activity-diagram.md)
+<!-- optional:end -->
+
+---
+
 ## Quality Checklist
 - [ ] Requirements describe *what* the business needs, not *how* to code it.
 - [ ] Every requirement has an ID, priority (`Must`/`Should`/`Could`), and measurable acceptance criteria.

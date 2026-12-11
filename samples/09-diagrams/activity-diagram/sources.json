@@ -1,0 +1,202 @@
+[
+  {
+    "id": "1-eventmodeling-swimlane",
+    "title": "1 Eventmodeling Swimlane",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/layout-tests/eventmodeling/1-state-change/1-eventmodeling-swimlane.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "7841ceb8f98e3b145536f48e5eb0ecc6b8706db171d9d1ae9a6958ea795c0462"
+  },
+  {
+    "id": "1-eventmodeling-swimlane-2",
+    "title": "1 Eventmodeling Swimlane",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/layout-tests/eventmodeling/2-translation/1-eventmodeling-swimlane.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "a290eb50c6e6a45998e788de0e8f7dc576a5090bd2400596ab90f8627f2c52fe"
+  },
+  {
+    "id": "1-eventmodeling-swimlane-3",
+    "title": "1 Eventmodeling Swimlane",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/layout-tests/eventmodeling/3-multiple-sources/1-eventmodeling-swimlane.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "708829487acc0e79755df70759952703e1774181d5081fc401b3cec0de59cfba"
+  },
+  {
+    "id": "1-eventmodeling-swimlane-4",
+    "title": "1 Eventmodeling Swimlane",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/layout-tests/eventmodeling/4-namespaces/1-eventmodeling-swimlane.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "ad90fc70b311598e654289b65cac19882b8cfd57bd14c64f75eb88f117748a31"
+  },
+  {
+    "id": "1-eventmodeling-swimlane-5",
+    "title": "1 Eventmodeling Swimlane",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/layout-tests/eventmodeling/5-fan-out/1-eventmodeling-swimlane.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "dd4bd7c816ab70bc5d17e840652997be92f83b8748afe48cd1a002b217450338"
+  },
+  {
+    "id": "1-eventmodeling-swimlane-6",
+    "title": "1 Eventmodeling Swimlane",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/layout-tests/eventmodeling/6-dense-relations/1-eventmodeling-swimlane.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "6d27cd0d0cbbb9344f29b24974acd7ac11e22c4ef06d8d5797e44db3c448c7db"
+  },
+  {
+    "id": "1-eventmodeling-swimlane-7",
+    "title": "1 Eventmodeling Swimlane",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/layout-tests/eventmodeling/7-checkout/1-eventmodeling-swimlane.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "e134e07cf24b41e44afe36ff8fa94e74ee52e11c9e20dcdb06b69a8d17103c9f"
+  },
+  {
+    "id": "header-swimlane",
+    "title": "Header Swimlane",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/packages/language-service/goldens/flowchart/completions/header-swimlane.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "a43ab3738d949f849f19a1db7417b4326c19ef25d7f083342a45def2efaa21ab"
+  },
+  {
+    "id": "activity-diagram",
+    "title": "Activity Diagram",
+    "url": "https://raw.githubusercontent.com/mattjhayes/PlantUML-Examples/master/docs/Diagram-Types/source/activity-diagram.md",
+    "format": "md",
+    "source": "GitHub: mattjhayes/PlantUML-Examples",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "9f5b7ff981b3b130b7d94180b8108f7f15f4ab9357f9e49fd18e60ab441f48bb"
+  },
+  {
+    "id": "activity-log",
+    "title": "Activity Log",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/diagrams.net/assets/img/lib/azure2/management_governance/Activity_Log.svg",
+    "format": "svg",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "24de836fdbb5e72a3953883dfed2a70dbee4bb33b79e39109152f8c5f3a3b7bd"
+  },
+  {
+    "id": "agent-workflow",
+    "title": "Agent Workflow",
+    "url": "https://raw.githubusercontent.com/georgelu-creator/diagram-skills/main/examples/generated/agent-workflow.svg",
+    "format": "svg",
+    "source": "GitHub: georgelu-creator/diagram-skills",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "7a847f60931ef9a5a78902543073a673bf543c545cbee93381f2680993175b75"
+  },
+  {
+    "id": "agent-workflow-2",
+    "title": "Agent workflow",
+    "url": "https://raw.githubusercontent.com/georgelu-creator/diagram-skills/main/skills/diagram-skills/references/diagram-types/agent-workflow.md",
+    "format": "md",
+    "source": "GitHub: georgelu-creator/diagram-skills",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "abd3f4520ef8ee3923c548e54685bde9b7d59b45039b8ad264782361d3209658"
+  },
+  {
+    "id": "workflow",
+    "title": "Workflow",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/diagrams.net/assets/img/lib/azure2/general/Workflow.svg",
+    "format": "svg",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "8f35d4f6161c866421f4931f41312fdb040f911df44ec66a6b535949ccef1709"
+  },
+  {
+    "id": "workflow-2",
+    "title": "Workflow",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/diagrams.net/assets/img/lib/mscae/Workflow.svg",
+    "format": "svg",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "cade8a5cf7a7106be6d61b003cdb7dc666636b184445922134eae851a055cf8d"
+  },
+  {
+    "id": "swimlane-release",
+    "title": "Swimlane Release",
+    "url": "https://raw.githubusercontent.com/georgelu-creator/diagram-skills/main/examples/generated/swimlane-release.svg",
+    "format": "svg",
+    "source": "GitHub: georgelu-creator/diagram-skills",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "473171e6669a2ac1ff59a4fb1c2db21a8ec795346dc80afa70849b215fca9f18"
+  },
+  {
+    "id": "learning-and-adaptation",
+    "title": "Learning And Adaptation",
+    "url": "https://raw.githubusercontent.com/MasterBhuvnesh/agentic-design-patterns/main/mermaid-diagrams/learning-and-adaptation.mmd",
+    "format": "mmd",
+    "source": "GitHub: MasterBhuvnesh/agentic-design-patterns",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "63ac4abaf2619559be301cfcdb60f870ea6f66dbe413e0d1f8a16076aec5714c"
+  },
+  {
+    "id": "memory-management",
+    "title": "Memory Management",
+    "url": "https://raw.githubusercontent.com/MasterBhuvnesh/agentic-design-patterns/main/mermaid-diagrams/memory-management.mmd",
+    "format": "mmd",
+    "source": "GitHub: MasterBhuvnesh/agentic-design-patterns",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "c3b01702c46102df244acaa9728dbc19c71b1d30212759f23758d83f1a9f0848"
+  },
+  {
+    "id": "model-context-protocol",
+    "title": "Model Context Protocol",
+    "url": "https://raw.githubusercontent.com/MasterBhuvnesh/agentic-design-patterns/main/mermaid-diagrams/model-context-protocol.mmd",
+    "format": "mmd",
+    "source": "GitHub: MasterBhuvnesh/agentic-design-patterns",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "be64d3bcde5cb9251f721a2018271020e63987284b60e3a5a32e7f1c9ecf9659"
+  },
+  {
+    "id": "multi-agent-collaboration",
+    "title": "Multi Agent Collaboration",
+    "url": "https://raw.githubusercontent.com/MasterBhuvnesh/agentic-design-patterns/main/mermaid-diagrams/multi-agent-collaboration.mmd",
+    "format": "mmd",
+    "source": "GitHub: MasterBhuvnesh/agentic-design-patterns",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "afa23b8b6ca97773d63c8cc9f9ac055a5904898bc762c935d39b103a0342750f"
+  },
+  {
+    "id": "parallelization",
+    "title": "Parallelization",
+    "url": "https://raw.githubusercontent.com/MasterBhuvnesh/agentic-design-patterns/main/mermaid-diagrams/parallelization.mmd",
+    "format": "mmd",
+    "source": "GitHub: MasterBhuvnesh/agentic-design-patterns",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "ade66b069136d72098415a9982ef5e551422aabc3a62da72801bc298f1600e9b"
+  }
+]

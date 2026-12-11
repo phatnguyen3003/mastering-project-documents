@@ -1,0 +1,202 @@
+[
+  {
+    "id": "knsv2-04-flowchart-lr-animation",
+    "title": "Knsv2 04 Flowchart Lr Animation",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/knsv/knsv2-04-flowchart-lr-animation.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "653d130ce9c8f4b4c49fbbee945c4d48179e40683daa23720906f1b47715ec2c"
+  },
+  {
+    "id": "knsv2-05-flowchart-lr-animation",
+    "title": "Knsv2 05 Flowchart Lr Animation",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/knsv/knsv2-05-flowchart-lr-animation.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "92fc80a6d1bf2cf4e4594db713a6f5a192664e1e40da9071bafea08e6c9edb29"
+  },
+  {
+    "id": "knsv2-06-flowchart-dagre-ogdc-tb-subgraphs",
+    "title": "Knsv2 06 Flowchart Dagre Ogdc Tb Subgraphs",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/knsv/knsv2-06-flowchart-dagre-ogdc-tb-subgraphs.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "79cde88ab72614eea80e11ceceea77c57167d00993c007e69284d62f5acfb791"
+  },
+  {
+    "id": "knsv2-07-flowchart-dagre-tb-subgraphs",
+    "title": "Knsv2 07 Flowchart Dagre Tb Subgraphs",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/knsv/knsv2-07-flowchart-dagre-tb-subgraphs.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "c3f6cf5f8c6b64f72c336a8c6f86937dd96a9bfd82a602acda8a3b55fa296318"
+  },
+  {
+    "id": "knsv2-08-flowchart-dagre-tb-subgraphs",
+    "title": "Knsv2 08 Flowchart Dagre Tb Subgraphs",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/knsv/knsv2-08-flowchart-dagre-tb-subgraphs.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "cb0f70789c1e40c6fe4e681655364661633668da625124e44556b5ad4d836362"
+  },
+  {
+    "id": "knsv2-09-flowchart-dagre-tb-subgraphs",
+    "title": "Knsv2 09 Flowchart Dagre Tb Subgraphs",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/knsv/knsv2-09-flowchart-dagre-tb-subgraphs.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "115568aea91173f304a1096dfb2c96427f9be338eccd2053be8e066289d76a34"
+  },
+  {
+    "id": "knsv2-12-flowchart-dagre-tb-subgraphs",
+    "title": "Knsv2 12 Flowchart Dagre Tb Subgraphs",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/knsv/knsv2-12-flowchart-dagre-tb-subgraphs.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "ee8f12a1683b01523d8087023c6bf78d79bede5b781f46c48f203937b0d98f3a"
+  },
+  {
+    "id": "knsv2-13-flowchart-dagre-tb-subgraphs",
+    "title": "Knsv2 13 Flowchart Dagre Tb Subgraphs",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/knsv/knsv2-13-flowchart-dagre-tb-subgraphs.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "da816ce71ec5334397d6d84fc89dd0f4bae623f3b060ed3cb1aaf9b04f0fc4a1"
+  },
+  {
+    "id": "journey",
+    "title": "My working day",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/mermaid/examples/journey.mermaid",
+    "format": "mermaid",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "e978837ae6de4a8b5c7831489dc68a9f8fe20d5d9b7514016207af832f687bdd"
+  },
+  {
+    "id": "user-flow",
+    "title": "User Flow",
+    "url": "https://raw.githubusercontent.com/georgelu-creator/diagram-skills/main/examples/generated/user-flow.svg",
+    "format": "svg",
+    "source": "GitHub: georgelu-creator/diagram-skills",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "9a7721c4dae00e08e2a85e20260841855eb2881451e0f37cda1d32811c999fdb"
+  },
+  {
+    "id": "user-flow-2",
+    "title": "User flow",
+    "url": "https://raw.githubusercontent.com/georgelu-creator/diagram-skills/main/skills/diagram-skills/references/diagram-types/user-flow.md",
+    "format": "md",
+    "source": "GitHub: georgelu-creator/diagram-skills",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "89970c60fe7fbf1ed10243ddd07514ff9aefaad3c27a1a95b5c83c1f63010618"
+  },
+  {
+    "id": "journey-hub",
+    "title": "Journey Hub",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/diagrams.net/assets/img/lib/azure2/general/Journey_Hub.svg",
+    "format": "svg",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "e659d08c97acfccd1a79b87442c3a81b536dbe4f7c692343d43417d9db037fd6"
+  },
+  {
+    "id": "journeyhub",
+    "title": "Journeyhub",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/diagrams.net/assets/img/lib/mscae/JourneyHub.svg",
+    "format": "svg",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "298047ccad094035df7eae3f7e5b58ee37563cab53ae3cbb8533049d5c43c9be"
+  },
+  {
+    "id": "planning",
+    "title": "Planning",
+    "url": "https://raw.githubusercontent.com/MasterBhuvnesh/agentic-design-patterns/main/mermaid-diagrams/planning.mmd",
+    "format": "mmd",
+    "source": "GitHub: MasterBhuvnesh/agentic-design-patterns",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "bcfced89e31cb183764eb7a788d23f4e4d9510934b574a4f3a71600dabf7caa0"
+  },
+  {
+    "id": "prioritization",
+    "title": "Prioritization",
+    "url": "https://raw.githubusercontent.com/MasterBhuvnesh/agentic-design-patterns/main/mermaid-diagrams/prioritization.mmd",
+    "format": "mmd",
+    "source": "GitHub: MasterBhuvnesh/agentic-design-patterns",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "f320b6661369046354b3aace93d62f6ffd79e7b31be5ca731722a49ed9e8e965"
+  },
+  {
+    "id": "prompt-chaining",
+    "title": "Prompt Chaining",
+    "url": "https://raw.githubusercontent.com/MasterBhuvnesh/agentic-design-patterns/main/mermaid-diagrams/prompt-chaining.mmd",
+    "format": "mmd",
+    "source": "GitHub: MasterBhuvnesh/agentic-design-patterns",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "66e120ac82c3924dda058381dcdadc45c015ae181a73afa79a1fa39e0c686ad1"
+  },
+  {
+    "id": "reasoning-techniques",
+    "title": "Reasoning Techniques",
+    "url": "https://raw.githubusercontent.com/MasterBhuvnesh/agentic-design-patterns/main/mermaid-diagrams/reasoning-techniques.mmd",
+    "format": "mmd",
+    "source": "GitHub: MasterBhuvnesh/agentic-design-patterns",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "ec0981914fc3751f9e6b9d88a5fbb078ccc56e6ade4621a7e930f4f89873aea5"
+  },
+  {
+    "id": "reflection",
+    "title": "Reflection",
+    "url": "https://raw.githubusercontent.com/MasterBhuvnesh/agentic-design-patterns/main/mermaid-diagrams/reflection.mmd",
+    "format": "mmd",
+    "source": "GitHub: MasterBhuvnesh/agentic-design-patterns",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "f9b19b6ac0bec6bf9ea73a262a5a198d5a32ef68cc5d97e8b7e5cfd8731bdc6a"
+  },
+  {
+    "id": "resource-aware-optimization",
+    "title": "Resource Aware Optimization",
+    "url": "https://raw.githubusercontent.com/MasterBhuvnesh/agentic-design-patterns/main/mermaid-diagrams/resource-aware-optimization.mmd",
+    "format": "mmd",
+    "source": "GitHub: MasterBhuvnesh/agentic-design-patterns",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "e1be078f3ee41b3b79cefd3fd5b6ead11ba729b40bf6577d3c7e478fd6f8417d"
+  },
+  {
+    "id": "routing",
+    "title": "Routing",
+    "url": "https://raw.githubusercontent.com/MasterBhuvnesh/agentic-design-patterns/main/mermaid-diagrams/routing.mmd",
+    "format": "mmd",
+    "source": "GitHub: MasterBhuvnesh/agentic-design-patterns",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "13d8f21518e6df7df3d8e64662deb358dce5a3255cf6892061f9bad678e4b1d1"
+  }
+]

@@ -1,0 +1,202 @@
+[
+  {
+    "id": "entity-relationship-diagram",
+    "title": "Entity Relationship Diagram",
+    "url": "https://raw.githubusercontent.com/joelparkerhenderson/plantuml-examples/master/doc/entity-relationship-diagram/entity-relationship-diagram.plantuml",
+    "format": "plantuml",
+    "source": "GitHub: joelparkerhenderson/plantuml-examples",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "fcae1608dfc3b5c9beb7314a746f2b96af276bf92c97ae954fa5b16f46f7d498"
+  },
+  {
+    "id": "01-actor-vs-database",
+    "title": "01 Actor Vs Database",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/diagrams/sequence-fixes/01-actor-vs-database.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "7113e7d095e34d3f8e42f22dbd94b16e98c9062b7c026ce7c94d8206d2c2b738"
+  },
+  {
+    "id": "erd",
+    "title": "Sample Mermaid ERD",
+    "url": "https://raw.githubusercontent.com/datnguye/dbterd/main/samples/dbt-constraints/ERD.md",
+    "format": "md",
+    "source": "GitHub: datnguye/dbterd",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "c3a2123e0695e454e9f3d67ee89177aef561ebd82de8a577448e40be2f6bc33b"
+  },
+  {
+    "id": "erd-2",
+    "title": "Erd",
+    "url": "https://raw.githubusercontent.com/datnguye/dbterd/main/samples/dbtresto/ERD.md",
+    "format": "md",
+    "source": "GitHub: datnguye/dbterd",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "1f276072aa74340af4259ae5d0fd0f376c781a35a162acb2baaab68072801886"
+  },
+  {
+    "id": "05-all-db-database-cylinder-cyl-should-render-same-shape",
+    "title": "05 All Db Database Cylinder Cyl Should Render Same Shape",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/packages/bench/fixtures/corpus/shape-alias/05-all-db-database-cylinder-cyl-should-render-same-shape.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "6871dfec47253ed459936de3cad35cc544bdd16e79bdd5d06031faa06b830c60"
+  },
+  {
+    "id": "quantumledgerdatabase",
+    "title": "Quantumledgerdatabase",
+    "url": "https://raw.githubusercontent.com/plantuml/plantuml-stdlib/master/stdlib/awslib10/Blockchain/QuantumLedgerDatabase.puml",
+    "format": "puml",
+    "source": "GitHub: plantuml/plantuml-stdlib",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "3b16616d3414d4feb7ef4e69a1708a74ef12a06a429352ef811b2353364eab35"
+  },
+  {
+    "id": "quantumledgerdatabase2",
+    "title": "Quantumledgerdatabase2",
+    "url": "https://raw.githubusercontent.com/plantuml/plantuml-stdlib/master/stdlib/awslib10/Database/QuantumLedgerDatabase2.puml",
+    "format": "puml",
+    "source": "GitHub: plantuml/plantuml-stdlib",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "93b89a9938c7cfb8dbf0672350c284ce3ce2dbb8d933c780f107796bb56b2386"
+  },
+  {
+    "id": "quantumledgerdatabase-2",
+    "title": "Quantumledgerdatabase",
+    "url": "https://raw.githubusercontent.com/plantuml/plantuml-stdlib/master/stdlib/awslib14/Blockchain/QuantumLedgerDatabase.puml",
+    "format": "puml",
+    "source": "GitHub: plantuml/plantuml-stdlib",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "f285c096338df56c786c3658d62f88cad901572db573dac760b229bf0baf0c34"
+  },
+  {
+    "id": "quantumledgerdatabase2-2",
+    "title": "Quantumledgerdatabase2",
+    "url": "https://raw.githubusercontent.com/plantuml/plantuml-stdlib/master/stdlib/awslib14/Database/QuantumLedgerDatabase2.puml",
+    "format": "puml",
+    "source": "GitHub: plantuml/plantuml-stdlib",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "37ccfc4d123a9920803c46cd71a267042bf5faed6fa30a9cef7eae389498c046"
+  },
+  {
+    "id": "quantumledgerdatabase-3",
+    "title": "Quantumledgerdatabase",
+    "url": "https://raw.githubusercontent.com/plantuml/plantuml-stdlib/master/stdlib/awslib20/Blockchain/QuantumLedgerDatabase.puml",
+    "format": "puml",
+    "source": "GitHub: plantuml/plantuml-stdlib",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "4c7df9efc15ca0e782a092dc6f59c761d81e194bc7da8eb97ae16e80b19e92ed"
+  },
+  {
+    "id": "generate-markdown-mermaid-erd",
+    "title": "Generate Markdown with Mermaid ERD inclusive",
+    "url": "https://raw.githubusercontent.com/datnguye/dbterd/main/docs/nav/guide/targets/generate-markdown-mermaid-erd.md",
+    "format": "md",
+    "source": "GitHub: datnguye/dbterd",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "d990e87c692cbd67536b89b9a97a342039b7708a77fc68b401c758e895677ac6"
+  },
+  {
+    "id": "ignore-in-erd",
+    "title": "Ignore In Erd",
+    "url": "https://raw.githubusercontent.com/datnguye/dbterd/main/docs/nav/metadata/ignore_in_erd.md",
+    "format": "md",
+    "source": "GitHub: datnguye/dbterd",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "2596b753eb69d397bf4ebfb7925eddac201212da187299fc81150cdbe503ba7a"
+  },
+  {
+    "id": "trafficmanagerdisabled",
+    "title": "Trafficmanagerdisabled",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/diagrams.net/assets/img/lib/mscae/TrafficManagerDisabled.svg",
+    "format": "svg",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "423490c7a4026a746238e2e359e9f698731b25e751fe70db3a680fd886ae6998"
+  },
+  {
+    "id": "userdefinedroute",
+    "title": "Userdefinedroute",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/diagrams.net/assets/img/lib/mscae/UserDefinedRoute.svg",
+    "format": "svg",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "9a6b317d99db1328a06e42004657d006f7c57a5873e3d77b04f08af63a846beb"
+  },
+  {
+    "id": "database",
+    "title": "Database",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/diagrams.net/assets/img/lib/active_directory/database.svg",
+    "format": "svg",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "d57747ec063431a0205091232f1b42742df7c19691c57f5cce54ce8f6ef7843e"
+  },
+  {
+    "id": "database-cube",
+    "title": "Database Cube",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/diagrams.net/assets/img/lib/active_directory/database_cube.svg",
+    "format": "svg",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "c4125bed09268a696482ae26f727c65b295c92d7ee35ef1475ebc1684168f897"
+  },
+  {
+    "id": "database-partition-2",
+    "title": "Database Partition 2",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/diagrams.net/assets/img/lib/active_directory/database_partition_2.svg",
+    "format": "svg",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "48120bdd598daf65cd72defc6ea7166f18ccd0eaa36cbe0feafbcc2990ff2a1d"
+  },
+  {
+    "id": "database-partition-3",
+    "title": "Database Partition 3",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/diagrams.net/assets/img/lib/active_directory/database_partition_3.svg",
+    "format": "svg",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "0f5da1f85b020a9dc85aefe48389a1b163b1a7374bcbb90f506f3331bada6b90"
+  },
+  {
+    "id": "database-partition-4",
+    "title": "Database Partition 4",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/diagrams.net/assets/img/lib/active_directory/database_partition_4.svg",
+    "format": "svg",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "6519026c4dfaad02ce0374086b6c17198e7459a49851a6f21e8071f2b6fcd69f"
+  },
+  {
+    "id": "database-partition-5",
+    "title": "Database Partition 5",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/diagrams.net/assets/img/lib/active_directory/database_partition_5.svg",
+    "format": "svg",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "ee730db7ede26c6f64d4cc84c162dcb1ecb8c1b01d74724aabdfd8188dfd55c8"
+  }
+]

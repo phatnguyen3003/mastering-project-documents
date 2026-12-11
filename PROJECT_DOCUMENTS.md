@@ -1,8 +1,8 @@
 # Project Documents Frame
 
 **Target Scope:** General Software & Product Delivery (Business, Engineering, QA, and Operations)  
-**Stage 1 Status:** Closed & Complete — **32 / 32** document types covered (**395** total sample links in [`samples/`](./samples/))  
-**Stage 2 Status:** Complete — **32 / 32** standardized Core + Optional frames synthesized in [`frames/`](./frames/)
+**Stage 1 Status:** Closed & Complete — **42 / 42** types covered (**595** total sample links: 395 documents + 200 diagrams in [`samples/`](./samples/))  
+**Stage 2 Status:** Complete — **42 / 42** standardized Core + Optional frames synthesized in [`frames/`](./frames/)
 
 Use this checklist to browse standardized frames in [`frames/`](./frames/) and reference collections in [`samples/`](./samples/).
 
@@ -85,3 +85,19 @@ Use this checklist to browse standardized frames in [`frames/`](./frames/) and r
 
 - [x] **RAID Log** ([frame](./frames/08-cross-cutting/raid-log.md) · [11 samples](./samples/08-cross-cutting/raid-log/sources.json)) — Risks, Assumptions, Issues, and Dependencies.
 - [x] **Change Request (CR) / Change Log** ([frame](./frames/08-cross-cutting/change-request-and-change-log.md) · [11 samples](./samples/08-cross-cutting/change-request-and-change-log/sources.json)) — Formal requests to alter scope, timeline, or budget, plus impact assessment.
+
+---
+
+## 9. Project Diagrams (`09-diagrams/`)
+*Visual models across Mermaid, PlantUML, and Visual Paradigm linked into the project documents.*
+
+- [x] **Use Case Diagram** ([frame](./frames/09-diagrams/use-case-diagram.md) · [20 samples](./samples/09-diagrams/use-case-diagram/sources.json)) — Actors, system boundaries, and core use cases (BRD / PRD).
+- [x] **Activity Diagram** ([frame](./frames/09-diagrams/activity-diagram.md) · [20 samples](./samples/09-diagrams/activity-diagram/sources.json)) — End-to-end workflows, decisions, and swimlanes (BRD / PRD / LLD).
+- [x] **User Flow / Journey Diagram** ([frame](./frames/09-diagrams/user-flow-diagram.md) · [20 samples](./samples/09-diagrams/user-flow-diagram/sources.json)) — Screen-to-screen navigation and UI states (UX / PRD).
+- [x] **State Machine Diagram** ([frame](./frames/09-diagrams/state-machine-diagram.md) · [20 samples](./samples/09-diagrams/state-machine-diagram/sources.json)) — Entity status transitions and guards (LLD / PRD).
+- [x] **Sequence Diagram** ([frame](./frames/09-diagrams/sequence-diagram.md) · [20 samples](./samples/09-diagrams/sequence-diagram/sources.json)) — Time-ordered API, auth, and async interactions (API / LLD / Security).
+- [x] **Entity-Relationship Diagram (ERD)** ([frame](./frames/09-diagrams/erd-diagram.md) · [20 samples](./samples/09-diagrams/erd-diagram/sources.json)) — Database tables, keys, and cardinalities (DB Schema).
+- [x] **Class / Module Diagram** ([frame](./frames/09-diagrams/class-diagram.md) · [20 samples](./samples/09-diagrams/class-diagram/sources.json)) — Object/module hierarchy and interfaces (LLD / SAD).
+- [x] **Data Flow & Trust-Boundary Diagram** ([frame](./frames/09-diagrams/data-flow-diagram.md) · [20 samples](./samples/09-diagrams/data-flow-diagram/sources.json)) — DFD across trust boundaries for STRIDE threat modeling (Security / SAD).
+- [x] **Deployment & DR Topology Diagram** ([frame](./frames/09-diagrams/deployment-and-dr-diagram.md) · [20 samples](./samples/09-diagrams/deployment-and-dr-diagram/sources.json)) — Cloud regions, routing, replication, and failover (SAD / DR).
+- [x] **WBS / Gantt & Dependency Timeline** ([frame](./frames/09-diagrams/wbs-and-gantt-diagram.md) · [20 samples](./samples/09-diagrams/wbs-and-gantt-diagram/sources.json)) — Phases, critical path, and milestone dates (WBS / PMP).

@@ -73,6 +73,18 @@
 
 ---
 
+<!-- optional:start -->
+## 8. Recommended Diagrams `[Optional]`
+> **Use when:** Clarifying control flow, entity lifecycles, service interactions, or class hierarchies before coding.
+
+- **Sequence Diagram:** [`frames/09-diagrams/sequence-diagram.md`](../09-diagrams/sequence-diagram.md)
+- **Activity Diagram:** [`frames/09-diagrams/activity-diagram.md`](../09-diagrams/activity-diagram.md)
+- **State Machine Diagram:** [`frames/09-diagrams/state-machine-diagram.md`](../09-diagrams/state-machine-diagram.md)
+- **Class / Module Diagram:** [`frames/09-diagrams/class-diagram.md`](../09-diagrams/class-diagram.md)
+<!-- optional:end -->
+
+---
+
 ## Quality Checklist
 - [ ] Module boundaries, interfaces, and data structures are unambiguous.
 - [ ] Error handling, retries, and edge cases are explicitly addressed.

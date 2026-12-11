@@ -37,6 +37,7 @@ CONTENT_TYPE_TO_EXT = {
     "application/json": "json",
     "application/yaml": "yaml",
     "text/csv": "csv",
+    "image/svg+xml": "svg",
 }
 
 
@@ -76,6 +77,19 @@ def extract_markdown_title(raw_bytes: bytes) -> str | None:
         stripped = line.strip()
         if stripped.startswith("# "):
             return stripped[2:].strip()
+    return None
+
+
+def extract_diagram_title(raw_bytes: bytes) -> str | None:
+    """Extract 'title ...' from PlantUML or Mermaid diagram bytes if present."""
+    text = raw_bytes[:16384].decode("utf-8", errors="ignore")
+    for line in text.splitlines():
+        stripped = line.strip()
+        m = re.match(r"^title\s*[:=]?\s*(.+)$", stripped, re.IGNORECASE)
+        if m:
+            candidate = m.group(1).strip().strip('"').strip("'")
+            if candidate:
+                return candidate
     return None
 
 
@@ -131,6 +145,8 @@ def inspect_url(url: str) -> dict[str, str]:
             title = extract_html_title(content) or ""
         elif ext in ("md", "markdown"):
             title = extract_markdown_title(content) or ""
+        elif ext in ("puml", "plantuml", "iuml", "mmd", "mermaid"):
+            title = extract_diagram_title(content) or ""
 
     if not title:
         title = title_from_filename(url_filename) if url_filename else "Untitled Sample"

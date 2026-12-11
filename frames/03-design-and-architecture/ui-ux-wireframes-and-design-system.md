@@ -63,6 +63,15 @@
 
 ---
 
+<!-- optional:start -->
+## 6. Recommended Diagrams `[Optional]`
+> **Use when:** Mapping screen-to-screen navigation and error/empty-state transitions alongside wireframes.
+
+- **User Flow / Journey Diagram:** [`frames/09-diagrams/user-flow-diagram.md`](../09-diagrams/user-flow-diagram.md)
+<!-- optional:end -->
+
+---
+
 ## Quality Checklist
 - [ ] End-to-end user flows and all edge states (empty, loading, error) are designed.
 - [ ] Design tokens (color, typography, spacing) and reusable components are specified.

@@ -1,0 +1,202 @@
+[
+  {
+    "id": "classdiagram",
+    "title": "Class diagrams",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/packages/docs/syntax/classDiagram.md",
+    "format": "md",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "2499eb40e93349304ce1e7fb07e36f2fa8c07bf5ea2fcf39f97e4b1a206783bd"
+  },
+  {
+    "id": "t00002-class",
+    "title": "T00002 Class",
+    "url": "https://raw.githubusercontent.com/bkryza/clang-uml/master/docs/test_cases/t00002_class.svg",
+    "format": "svg",
+    "source": "GitHub: bkryza/clang-uml",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "1feff00ae7ddc8c50df823cddd3d3acd622bff7d840d0140c4bd88c51f1be0c1"
+  },
+  {
+    "id": "t00002-class-mermaid",
+    "title": "T00002 Class Mermaid",
+    "url": "https://raw.githubusercontent.com/bkryza/clang-uml/master/docs/test_cases/t00002_class_mermaid.svg",
+    "format": "svg",
+    "source": "GitHub: bkryza/clang-uml",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "94d32a48a944cbead0fbedffa0ec680def752ebbca58b83ae492ca121c09c47b"
+  },
+  {
+    "id": "t00003-class",
+    "title": "T00003 Class",
+    "url": "https://raw.githubusercontent.com/bkryza/clang-uml/master/docs/test_cases/t00003_class.svg",
+    "format": "svg",
+    "source": "GitHub: bkryza/clang-uml",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "f44176a79e130af65ff04168d6778101522d80fc5a92a6b354a95dc5c2ef7af7"
+  },
+  {
+    "id": "t00003-class-mermaid",
+    "title": "T00003 Class Mermaid",
+    "url": "https://raw.githubusercontent.com/bkryza/clang-uml/master/docs/test_cases/t00003_class_mermaid.svg",
+    "format": "svg",
+    "source": "GitHub: bkryza/clang-uml",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "0242353bbaf1b3c6a3d3cd7672a43db9867ed90e3ceadbc9aaf2cd5156abe2aa"
+  },
+  {
+    "id": "t00004-class",
+    "title": "T00004 Class",
+    "url": "https://raw.githubusercontent.com/bkryza/clang-uml/master/docs/test_cases/t00004_class.svg",
+    "format": "svg",
+    "source": "GitHub: bkryza/clang-uml",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "b4034a75e697939d4b6e2e38d56a92b3ecbabc76b1ecb54759c39ca032b88f83"
+  },
+  {
+    "id": "t00004-class-mermaid",
+    "title": "T00004 Class Mermaid",
+    "url": "https://raw.githubusercontent.com/bkryza/clang-uml/master/docs/test_cases/t00004_class_mermaid.svg",
+    "format": "svg",
+    "source": "GitHub: bkryza/clang-uml",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "79fb0a911a5ad146f5a5443d3d077e76628a01212f42106314274e7c74086686"
+  },
+  {
+    "id": "t00005-class",
+    "title": "T00005 Class",
+    "url": "https://raw.githubusercontent.com/bkryza/clang-uml/master/docs/test_cases/t00005_class.svg",
+    "format": "svg",
+    "source": "GitHub: bkryza/clang-uml",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "3b525f553015291aeb8b873d298c107283f4726e75cc4c89f903278210a4110b"
+  },
+  {
+    "id": "t00005-class-mermaid",
+    "title": "T00005 Class Mermaid",
+    "url": "https://raw.githubusercontent.com/bkryza/clang-uml/master/docs/test_cases/t00005_class_mermaid.svg",
+    "format": "svg",
+    "source": "GitHub: bkryza/clang-uml",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "126faf88fe9ca60c9cf678b483a7d1de65a15bda3b8214cdf67b55fdf4e0c7bb"
+  },
+  {
+    "id": "836-b-class-emphasis-with-code-span",
+    "title": "#836 class label with emphasis and a code span",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/diagrams/class-state-fixes/836-b-class-emphasis-with-code-span.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "f592c04b93782d75e0ee8c9ab4adfb94d88745078e1c1ce103d9816c34f968c1"
+  },
+  {
+    "id": "355-b-pointer-cursor-on-clickable-classes",
+    "title": "#355 pointer cursor on clickable classes",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/diagrams/flowchart-fixes/355-b-pointer-cursor-on-clickable-classes.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "94b1a0e04715b70e9708c83cf619a265f95e197b7d0a576c25c55c32512158eb"
+  },
+  {
+    "id": "knsv2-10-class-elk",
+    "title": "Knsv2 10 Class Elk",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/knsv/knsv2-10-class-elk.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "148dc3c74d0ee154bcde6d2453c7bbaad6a3772238f8a2ddf15063dfe3443ffa"
+  },
+  {
+    "id": "class-diagram-2",
+    "title": "Class Diagram 2",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/layout-tests/class-diagram-2.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "bc9958e0be33914091c2e91cd52f75a94b74a70698d28236bee4e79a2ad1e7d7"
+  },
+  {
+    "id": "class-diagram-3",
+    "title": "Class Diagram 3",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/layout-tests/class-diagram-3.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "70096909cb801e308effd3da29dcf43377d88fdc086f2c7f9de6de59998ebc8d"
+  },
+  {
+    "id": "class-diagram",
+    "title": "Class Diagram",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/layout-tests/class-diagram.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "ec93b0c07ce70ce8bfeebc953d0fb21f58f99dbc512a327f9598e9b5a2ef3575"
+  },
+  {
+    "id": "class-generic-no-html-labels",
+    "title": "Class Generic No Html Labels",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/layout-tests/elk-edge-cases/class-generic-no-html-labels.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "a6000788973f6c64221e9aa7683f6e5087822d4bf41046cab80ae45246585517"
+  },
+  {
+    "id": "class",
+    "title": "Class",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/ci/tests/diagrams/class.puml",
+    "format": "puml",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "2d149aa69dee62746212466144fac901dce33fa09891c8ad578c1927ac434302"
+  },
+  {
+    "id": "format-class-model",
+    "title": "Writing Visual Paradigm `.vpp` files directly: class model and class diagram",
+    "url": "https://raw.githubusercontent.com/Nikodem5/vpp-mcp/main/docs/format-class-model.md",
+    "format": "md",
+    "source": "GitHub: Nikodem5/vpp-mcp",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "2f3154131fb8f920851d8dd56f70022d4b8666e19da719ff8ef0393cdaa7367e"
+  },
+  {
+    "id": "class-diagram-4",
+    "title": "Class Diagram",
+    "url": "https://raw.githubusercontent.com/mattjhayes/PlantUML-Examples/master/docs/Diagram-Types/source/class-diagram.md",
+    "format": "md",
+    "source": "GitHub: mattjhayes/PlantUML-Examples",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "e8eb1cd2ac97a105c2ca6b409e576f914b5555ff0fce0a2cc0c62b29dcd9b2a2"
+  },
+  {
+    "id": "t00006",
+    "title": "t00006 - Class field relationships inferred from templates",
+    "url": "https://raw.githubusercontent.com/bkryza/clang-uml/master/docs/test_cases/t00006.md",
+    "format": "md",
+    "source": "GitHub: bkryza/clang-uml",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "b57cd5a94de2566b327831ea1e91be031087a872b96a2f89acb4e3333c9a1b83"
+  }
+]

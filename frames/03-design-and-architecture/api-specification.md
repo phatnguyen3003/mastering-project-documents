@@ -92,6 +92,15 @@
 
 ---
 
+<!-- optional:start -->
+## 7. Recommended Diagrams `[Optional]`
+> **Use when:** Illustrating multi-step request/response flows, OAuth handshakes, or webhook callbacks.
+
+- **Sequence Diagram:** [`frames/09-diagrams/sequence-diagram.md`](../09-diagrams/sequence-diagram.md)
+<!-- optional:end -->
+
+---
+
 ## Quality Checklist
 - [ ] Every endpoint has request/response schemas and status codes defined.
 - [ ] Authentication, authorization scopes, and error payloads are standardized.

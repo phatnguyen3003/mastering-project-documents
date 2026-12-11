@@ -1,0 +1,202 @@
+[
+  {
+    "id": "statediagram",
+    "title": "State diagrams",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/packages/docs/syntax/stateDiagram.md",
+    "format": "md",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "ec7a967deccb1cdb1c54c30c384194da8f9b9e19584bae4f1d941627f1cbbbbe"
+  },
+  {
+    "id": "state-diagram",
+    "title": "State Diagram",
+    "url": "https://raw.githubusercontent.com/joelparkerhenderson/plantuml-examples/master/doc/state-diagram/state-diagram.plantuml",
+    "format": "plantuml",
+    "source": "GitHub: joelparkerhenderson/plantuml-examples",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "c376e9e518afef1460dc87ac1c07e69d8f378e81dcf3fef2faa18fa97b534e1c"
+  },
+  {
+    "id": "362-state-keyword-with-description",
+    "title": "#362 state X: description",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/diagrams/class-state-fixes/362-state-keyword-with-description.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "7d4db714051e005c199682ecc54165011f4b936f0e39bc494d463138f1094de5"
+  },
+  {
+    "id": "836-a-state-emphasis-with-code-span",
+    "title": "#836 state label with emphasis and a code span",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/diagrams/class-state-fixes/836-a-state-emphasis-with-code-span.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "4d56bc2e6349da574485293fa9b5330f16d50c734041205ebce1d958f971fe18"
+  },
+  {
+    "id": "1-simple-state-diagram",
+    "title": "1 Simple State Diagram",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/diagrams/state-diagram/1-simple-state-diagram.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "06431730c07366e0f15372f7adf498a0104c440c1c16b5cf0ad59f44a0c27379"
+  },
+  {
+    "id": "10-state-with-a-note",
+    "title": "10 State With A Note",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/diagrams/state-diagram/10-state-with-a-note.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "bcfe6d0af277c285ec2c2c1130ffaa644591b745b595671cc79134c74d5cb9da"
+  },
+  {
+    "id": "2-simple-state-diagram-v2",
+    "title": "2 Simple State Diagram V2",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/diagrams/state-diagram/2-simple-state-diagram-v2.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "591cb84ab9dfef437adc03644dfffe749bde5673c17f6ee10b8f753bb08ec45f"
+  },
+  {
+    "id": "3-clickable-state-with-tooltip",
+    "title": "3 Clickable State With Tooltip",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/diagrams/state-diagram/3-clickable-state-with-tooltip.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "ab0a6b9cfbbe39b5322631bb96fb1a4e85183e7652e98ebfb3927491ff536be3"
+  },
+  {
+    "id": "4-simple-two-state-chain",
+    "title": "4 Simple Two State Chain",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/diagrams/state-diagram/4-simple-two-state-chain.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "93cc3b8acaa4c0e49f839230aa550e91f501abbf4f33dbac924d098587771b09"
+  },
+  {
+    "id": "state",
+    "title": "State",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/mermaid/examples/state.mermaid",
+    "format": "mermaid",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "0b4b88cc0060325c5dafe51c2b733d967f4bb4e71e79002fe4f77d0c454fb497"
+  },
+  {
+    "id": "tool-use",
+    "title": "Tool Use",
+    "url": "https://raw.githubusercontent.com/MasterBhuvnesh/agentic-design-patterns/main/mermaid-diagrams/tool-use.mmd",
+    "format": "mmd",
+    "source": "GitHub: MasterBhuvnesh/agentic-design-patterns",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "2b798f1b7c14d7d8e7d8c59914e78d3827c9cff1e78644e59e3947462d0b78fa"
+  },
+  {
+    "id": "c4-model-code-diagram",
+    "title": "C4 Model - Code diagram",
+    "url": "https://raw.githubusercontent.com/joelparkerhenderson/plantuml-examples/master/doc/c4-model/c4-model-code-diagram/c4-model-code-diagram.plantuml",
+    "format": "plantuml",
+    "source": "GitHub: joelparkerhenderson/plantuml-examples",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "7fd8ff84431d538017c2acc60f80e7ea1e73c9b3b18d21097d43ad66773426ea"
+  },
+  {
+    "id": "c4-model-component-diagram",
+    "title": "Component diagram for Internet Banking System - API Application",
+    "url": "https://raw.githubusercontent.com/joelparkerhenderson/plantuml-examples/master/doc/c4-model/c4-model-component-diagram/c4-model-component-diagram.plantuml",
+    "format": "plantuml",
+    "source": "GitHub: joelparkerhenderson/plantuml-examples",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "921484ef9f0dddff270cbac2a928913d2959f255b2a65fc47b244f755f8ad669"
+  },
+  {
+    "id": "c4-model-container-diagram-with-steps",
+    "title": "C4 model container diagram\\nwith steps, spacings, separations",
+    "url": "https://raw.githubusercontent.com/joelparkerhenderson/plantuml-examples/master/doc/c4-model/c4-model-container-diagram-with-steps/c4-model-container-diagram-with-steps.plantuml",
+    "format": "plantuml",
+    "source": "GitHub: joelparkerhenderson/plantuml-examples",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "76c8228748dc23e71a97cd74d65d6c09659e2930c9da15dafc3f8acc6c29168a"
+  },
+  {
+    "id": "c4-model-container-diagram",
+    "title": "C4 Model container diagram example",
+    "url": "https://raw.githubusercontent.com/joelparkerhenderson/plantuml-examples/master/doc/c4-model/c4-model-container-diagram/c4-model-container-diagram.plantuml",
+    "format": "plantuml",
+    "source": "GitHub: joelparkerhenderson/plantuml-examples",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "e43a162152671e4e5fdefdcab4f734a0f2d9eaa20a917c6fd6f8df3194e30c2e"
+  },
+  {
+    "id": "c4-model-context-diagram",
+    "title": "C4 Model Context Diagram",
+    "url": "https://raw.githubusercontent.com/joelparkerhenderson/plantuml-examples/master/doc/c4-model/c4-model-context-diagram/c4-model-context-diagram.plantuml",
+    "format": "plantuml",
+    "source": "GitHub: joelparkerhenderson/plantuml-examples",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "6edf8bebde9dcc8622a939803e822b451144c002170b581e21082f1d3c65aa84"
+  },
+  {
+    "id": "class-diagram",
+    "title": "Class Diagram",
+    "url": "https://raw.githubusercontent.com/joelparkerhenderson/plantuml-examples/master/doc/class-diagram/class-diagram.plantuml",
+    "format": "plantuml",
+    "source": "GitHub: joelparkerhenderson/plantuml-examples",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "4ec9e377dfc9dc9117c995410a5edbdc8be2af0a6d01392b77a04c02cfcefff0"
+  },
+  {
+    "id": "component-diagram",
+    "title": "Component Diagram",
+    "url": "https://raw.githubusercontent.com/joelparkerhenderson/plantuml-examples/master/doc/component-diagram/component-diagram.plantuml",
+    "format": "plantuml",
+    "source": "GitHub: joelparkerhenderson/plantuml-examples",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "79165fa70b0330a9e53852ee3c5881cf8914a02ab2251446b4ef369847e230ea"
+  },
+  {
+    "id": "structurizr-component-001-key",
+    "title": "Structurizr Component 001 Key",
+    "url": "https://raw.githubusercontent.com/milanm/architecture-docs/main/src/docs/structurizr/structurizr-Component-001-key.puml",
+    "format": "puml",
+    "source": "GitHub: milanm/architecture-docs",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "c0b9de77cf4d2b8b356666a2f879b353242a0f5ebe4013edb5ddc5a044939fd7"
+  },
+  {
+    "id": "structurizr-component-001",
+    "title": "System - Web Application - Components",
+    "url": "https://raw.githubusercontent.com/milanm/architecture-docs/main/src/docs/structurizr/structurizr-Component-001.puml",
+    "format": "puml",
+    "source": "GitHub: milanm/architecture-docs",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "4e5da7f1d25dc5711b37f0ea70b8e390786fda3b6eae9f7b103e92ec83c609c9"
+  }
+]

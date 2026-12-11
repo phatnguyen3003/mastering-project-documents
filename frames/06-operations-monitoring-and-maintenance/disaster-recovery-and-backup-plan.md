@@ -61,6 +61,15 @@
 
 ---
 
+<!-- optional:start -->
+## 6. Recommended Diagrams `[Optional]`
+> **Use when:** Visualizing primary vs. DR regions, replication lag, and DNS failover routing.
+
+- **Deployment & DR Topology:** [`frames/09-diagrams/deployment-and-dr-diagram.md`](../09-diagrams/deployment-and-dr-diagram.md)
+<!-- optional:end -->
+
+---
+
 ## Quality Checklist
 - [ ] RPO and RTO targets are realistic and backed by actual backup frequency.
 - [ ] Backups are encrypted, stored in a separate region/account, and **tested via restore drills**.

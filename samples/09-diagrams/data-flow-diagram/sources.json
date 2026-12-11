@@ -1,0 +1,202 @@
+[
+  {
+    "id": "c4-context",
+    "title": "C4 Context",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/server/src/main/resources/c4_context.puml",
+    "format": "puml",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "a7ac585e7648ee221c51ab61fd4c6c6c08a3e2ae209747ededab6f2cc3dcc80c"
+  },
+  {
+    "id": "c4-component",
+    "title": "C4 Component",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/server/src/main/resources/c4_component.puml",
+    "format": "puml",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "8692040a5bce7dbbdd4ba8ef78aeecf620a327541c68e94c9809a9146221cd8f"
+  },
+  {
+    "id": "c4-6-should-render-c4context-diagram-with-componentqueue-ext",
+    "title": "System Context diagram with ComponentQueue_Ext",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/e2e/diagrams/c4/pr-check/c4-6-should-render-c4context-diagram-with-componentqueue-ext.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "bdb1f809ff7309036550b7164956dc8ecd973a0916a8c86e87b6ba6d7f216404"
+  },
+  {
+    "id": "c4-model-context-diagram",
+    "title": "C4 Model Context Diagram",
+    "url": "https://raw.githubusercontent.com/mattjhayes/PlantUML-Examples/master/docs/Diagram-Types/source/c4-model-context-diagram.md",
+    "format": "md",
+    "source": "GitHub: mattjhayes/PlantUML-Examples",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "96136e2d2a02c76fb1f297fc01fdc09bcd4121c731c4e4171de707cc364bfeaf"
+  },
+  {
+    "id": "c4-model-component-diagram",
+    "title": "C4 Model Component Diagram",
+    "url": "https://raw.githubusercontent.com/mattjhayes/PlantUML-Examples/master/docs/Diagram-Types/source/c4-model-component-diagram.md",
+    "format": "md",
+    "source": "GitHub: mattjhayes/PlantUML-Examples",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "e671721f68465f2f07d97f08b84b3714a99ab45dbf04a83cc2ddf3737109ff87"
+  },
+  {
+    "id": "b02-basic-context",
+    "title": "Ledger - System Context",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/packages/conformance/src/c4beta/cases/b02-basic-context.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "b18de99de08ecdde6fdc98214a05bf148d8b36426ceaec35311280e050a1764c"
+  },
+  {
+    "id": "c4-agree",
+    "title": "Container diagram for the Internet Banking System",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/packages/diagram-c4/grammar/c4.agree.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "b6356ec60f2e017df198df3dd3fbd5becc48aaafff08152565bdd8730559c8a7"
+  },
+  {
+    "id": "c4-sample",
+    "title": "System Context",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/packages/diagram-c4/grammar/c4.sample.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "b295d2f4e8a6b41c8ee32bb6101a82e70118e16e43e4ff2fc63c38138467b2c0"
+  },
+  {
+    "id": "c4beta-agree",
+    "title": "Sign in",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/packages/diagram-c4/grammar/c4beta.agree.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "bc8a2c8f37094c30dd202c7d80e16dd05fcb935068e3c90f496f1b422505eff0"
+  },
+  {
+    "id": "c4beta-sample",
+    "title": "Internet Banking",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/packages/diagram-c4/grammar/c4beta.sample.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "d8cabf1e5f7bf06faeacd0e0ed8bf3f211b1a4511de6a5350fd388a4df3e18a9"
+  },
+  {
+    "id": "c4plantuml",
+    "title": "C4Plantuml",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/ci/tests/diagrams/errors/c4plantuml.puml",
+    "format": "puml",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "e6abf3feb105bfe2eb22d5829a168de46e7320fb4ec6fbfad49e522712519197"
+  },
+  {
+    "id": "architecture-agree",
+    "title": "Shop",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/packages/diagram-architecture/grammar/architecture.agree.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "f9fae18e0e3138cb3684648d8ca123f77250651c687a2a349e62eb1a83afa41d"
+  },
+  {
+    "id": "architecture-sample",
+    "title": "Architecture.Sample",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/packages/diagram-architecture/grammar/architecture.sample.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "f7acee7860bc92b17824abcf7e7224700e1541b7db2c58775a6b4761b3f8e059"
+  },
+  {
+    "id": "architecture",
+    "title": "Architecture",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/ci/tests/diagrams/architecture.puml",
+    "format": "puml",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "289f7c8be6fe9e4f020f30199c920ad2d3c21ff331541606a05c128eda41c989"
+  },
+  {
+    "id": "structurizr-systemcontext-001-key",
+    "title": "Structurizr Systemcontext 001 Key",
+    "url": "https://raw.githubusercontent.com/milanm/architecture-docs/main/src/docs/structurizr/structurizr-SystemContext-001-key.puml",
+    "format": "puml",
+    "source": "GitHub: milanm/architecture-docs",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "390ff459e6a62e05da92a8c1ce41b871dca5db542e5427c1202bdb77579c58b8"
+  },
+  {
+    "id": "structurizr-systemcontext-001",
+    "title": "System - System Context",
+    "url": "https://raw.githubusercontent.com/milanm/architecture-docs/main/src/docs/structurizr/structurizr-SystemContext-001.puml",
+    "format": "puml",
+    "source": "GitHub: milanm/architecture-docs",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "9a1905502931960ab4d8f98ebd1376b61ab9dd2df05e12ade544cd251cdf93b9"
+  },
+  {
+    "id": "c4",
+    "title": "C4",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/server/src/main/resources/c4.puml",
+    "format": "puml",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "7051481d92b53c0fa5cf9fedb629f9663741482130dea496fba0e2c8623d08ff"
+  },
+  {
+    "id": "c4-container",
+    "title": "C4 Container",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/server/src/main/resources/c4_container.puml",
+    "format": "puml",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "f561c69fe6d5c57d5b4000a07eb401a3d05bf95d41f027fc2613e778f1e85625"
+  },
+  {
+    "id": "c4-deployment",
+    "title": "C4 Deployment",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/server/src/main/resources/c4_deployment.puml",
+    "format": "puml",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "2cd07909a8567ebb42cafa138c1dec9488bd55f7df075b5c0757b26a0bbad7c9"
+  },
+  {
+    "id": "c4-dynamic",
+    "title": "C4 Dynamic",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/server/src/main/resources/c4_dynamic.puml",
+    "format": "puml",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "921564c7c1b6e219fe77d422d4b8132ca7678fca052baea2197538d0474c0b8d"
+  }
+]

@@ -99,6 +99,18 @@
 
 ---
 
+<!-- optional:start -->
+## 9. Recommended Diagrams `[Optional]`
+> **Use when:** Aligning Product, Design, and Engineering on actors, workflows, UI journeys, or entity lifecycles.
+
+- **Use Case Diagram:** [`frames/09-diagrams/use-case-diagram.md`](../09-diagrams/use-case-diagram.md)
+- **Activity Diagram:** [`frames/09-diagrams/activity-diagram.md`](../09-diagrams/activity-diagram.md)
+- **User Flow Diagram:** [`frames/09-diagrams/user-flow-diagram.md`](../09-diagrams/user-flow-diagram.md)
+- **State Machine Diagram:** [`frames/09-diagrams/state-machine-diagram.md`](../09-diagrams/state-machine-diagram.md)
+<!-- optional:end -->
+
+---
+
 ## Quality Checklist
 - [ ] Problem statement is validated by user research, data, or stakeholder need.
 - [ ] Both **Goals** and **Non-Goals** are crystal clear.

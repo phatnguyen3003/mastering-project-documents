@@ -1,0 +1,202 @@
+[
+  {
+    "id": "sequencediagram",
+    "title": "Sequence diagrams",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/packages/docs/syntax/sequenceDiagram.md",
+    "format": "md",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "6a6b0b0d7e8d161cfe197e7a372dbe0c864e30b91459892e68652aca1fbe8b13"
+  },
+  {
+    "id": "sequence-diagram-extras",
+    "title": "Sequence Diagram Extras",
+    "url": "https://raw.githubusercontent.com/joelparkerhenderson/plantuml-examples/master/doc/sequence-diagram-extras/sequence-diagram-extras.plantuml",
+    "format": "plantuml",
+    "source": "GitHub: joelparkerhenderson/plantuml-examples",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "1494a086688b09def5b0b095ae69b8b2c469dd0f8f6824656292af6aee867412"
+  },
+  {
+    "id": "sequence-diagram-with-participant-shapes",
+    "title": "Sequence Diagram With Participant Shapes",
+    "url": "https://raw.githubusercontent.com/joelparkerhenderson/plantuml-examples/master/doc/sequence-diagram-with-participant-shapes/sequence-diagram-with-participant-shapes.plantuml",
+    "format": "plantuml",
+    "source": "GitHub: joelparkerhenderson/plantuml-examples",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "e4a99ef3c16b695b973e7ebfd8247886f8e6e07e781acbde670ad95b531ff3db"
+  },
+  {
+    "id": "sequence-diagram",
+    "title": "Sequence Diagram",
+    "url": "https://raw.githubusercontent.com/joelparkerhenderson/plantuml-examples/master/doc/sequence-diagram/sequence-diagram.plantuml",
+    "format": "plantuml",
+    "source": "GitHub: joelparkerhenderson/plantuml-examples",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "6d29e469a2a55128d78ec78548a6a313c4d23f8664bec34195e1a4e7fec1ba6c"
+  },
+  {
+    "id": "knsv2-01-sequence",
+    "title": "Knsv2 01 Sequence",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/knsv/knsv2-01-sequence.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "0cb64d4ab8a1f174663bbca42c2405802466a9d55a713c409049a6b2a1b6c5f9"
+  },
+  {
+    "id": "sequence-agree",
+    "title": "Agreement",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/packages/diagram-sequence/grammar/sequence.agree.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "7884783fcb058886dd26b520b7fbebe5cd2cc7719e66b33028dfb4ec4e69cf82"
+  },
+  {
+    "id": "sequence-sample",
+    "title": "Sequence.Sample",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/packages/diagram-sequence/grammar/sequence.sample.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "8be75c6c2d761d821d8bd3bad6878bc2ba6fc4aeb7f3a8fee69efdcace86691a"
+  },
+  {
+    "id": "mermaid-api-sequence",
+    "title": "Mermaid Api Sequence",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/packages/docs/diagrams/mermaid-api-sequence.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "388aa7ef29e064094a8560c8afd1b3750e065e07a895ac1373a804922199556f"
+  },
+  {
+    "id": "mindmap-implementation-sequence",
+    "title": "Mindmap Implementation Sequence",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/packages/docs/diagrams/mindmap-implementation-sequence.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "476418f029837976a5938bc94b2e1b5f156a7aca49de43a47939b023676f65e6"
+  },
+  {
+    "id": "sequence",
+    "title": "Sequence",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/mermaid/examples/sequence.mermaid",
+    "format": "mermaid",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "8a0283b4e38a5069c52d99c3d48bd613e409c3817082ee2687720d22fc765660"
+  },
+  {
+    "id": "sequence-2",
+    "title": "Sequence",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/packages/bench/fixtures/compare/sequence.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "a180ac06065fd00f542313c135e52d5cf049484b0700125053ce2c329dc03821"
+  },
+  {
+    "id": "sequence-50k",
+    "title": "Language service budget, 50k characters",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/packages/bench/fixtures/language/sequence-50k.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "c7affffc4de3982abb3a073eca7a3db7686da7a8900e2992508ffc12f4739994"
+  },
+  {
+    "id": "c4-sequence",
+    "title": "C4 Sequence",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/server/src/main/resources/c4_sequence.puml",
+    "format": "puml",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "37a86f9d35b6bca102f22716167682a332718d73d66a37fbe718198d83bb4b74"
+  },
+  {
+    "id": "format-sequence-diagrams",
+    "title": "Writing UML sequence diagrams into Visual Paradigm `.vpp` files",
+    "url": "https://raw.githubusercontent.com/Nikodem5/vpp-mcp/main/docs/format-sequence-diagrams.md",
+    "format": "md",
+    "source": "GitHub: Nikodem5/vpp-mcp",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "c667a1f1ef4dd3c2d84d8f2a44ac1934ec2778b35352aae26634d219ffda2f57"
+  },
+  {
+    "id": "sequence-diagrams",
+    "title": "Generating sequence diagrams",
+    "url": "https://raw.githubusercontent.com/bkryza/clang-uml/master/docs/sequence_diagrams.md",
+    "format": "md",
+    "source": "GitHub: bkryza/clang-uml",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "062c1ffc319b4103c19e46a03f79c016726db327e7da15804ab95eef9c1aa137"
+  },
+  {
+    "id": "t20001-sequence",
+    "title": "T20001 Sequence",
+    "url": "https://raw.githubusercontent.com/bkryza/clang-uml/master/docs/test_cases/t20001_sequence.svg",
+    "format": "svg",
+    "source": "GitHub: bkryza/clang-uml",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "3e870825241d347f0c2657d9872993b2e7a04847c1ea18bc82f3d843fa44612d"
+  },
+  {
+    "id": "t20001-sequence-mermaid",
+    "title": "T20001 Sequence Mermaid",
+    "url": "https://raw.githubusercontent.com/bkryza/clang-uml/master/docs/test_cases/t20001_sequence_mermaid.svg",
+    "format": "svg",
+    "source": "GitHub: bkryza/clang-uml",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "b5e1d7d6ae3d0d4f8012f0ca9d2b0b877c200a96aa2de0581347d447042c8439"
+  },
+  {
+    "id": "t20002-sequence",
+    "title": "T20002 Sequence",
+    "url": "https://raw.githubusercontent.com/bkryza/clang-uml/master/docs/test_cases/t20002_sequence.svg",
+    "format": "svg",
+    "source": "GitHub: bkryza/clang-uml",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "228a776e93e0a1831e30775876cc29d2cf5ef404b8a39f4e39a79b0ecd75e551"
+  },
+  {
+    "id": "t20002-sequence-mermaid",
+    "title": "T20002 Sequence Mermaid",
+    "url": "https://raw.githubusercontent.com/bkryza/clang-uml/master/docs/test_cases/t20002_sequence_mermaid.svg",
+    "format": "svg",
+    "source": "GitHub: bkryza/clang-uml",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "7f0f771f60042f633d753f1e9e2055ff6624c9c05128f891f1742218b22e4574"
+  },
+  {
+    "id": "t20003-sequence",
+    "title": "T20003 Sequence",
+    "url": "https://raw.githubusercontent.com/bkryza/clang-uml/master/docs/test_cases/t20003_sequence.svg",
+    "format": "svg",
+    "source": "GitHub: bkryza/clang-uml",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "a117d4c69dcc60d79abad660b630f6157ba797bb2a9da9f11fed66753550d176"
+  }
+]

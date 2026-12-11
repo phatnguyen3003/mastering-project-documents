@@ -59,6 +59,16 @@
 
 ---
 
+<!-- optional:start -->
+## 6. Recommended Diagrams `[Optional]`
+> **Use when:** Tracing trust boundaries for STRIDE analysis or authentication/authorization handshakes.
+
+- **Data Flow & Trust-Boundary Diagram:** [`frames/09-diagrams/data-flow-diagram.md`](../09-diagrams/data-flow-diagram.md)
+- **Sequence Diagram (AuthN/AuthZ Flow):** [`frames/09-diagrams/sequence-diagram.md`](../09-diagrams/sequence-diagram.md)
+<!-- optional:end -->
+
+---
+
 ## Quality Checklist
 - [ ] Data classification and trust boundaries are explicitly documented.
 - [ ] AuthN, AuthZ, encryption, and secrets management controls are defined.

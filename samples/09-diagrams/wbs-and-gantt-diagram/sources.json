@@ -1,0 +1,202 @@
+[
+  {
+    "id": "gantt-agree",
+    "title": "A plan",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/packages/diagram-gantt/grammar/gantt.agree.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "f2233378c1ca0d68a7db85e40b81284a22cf5d024ca805f6364010c6f5f09334"
+  },
+  {
+    "id": "gantt-sample",
+    "title": "Gantt.Sample",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/packages/diagram-gantt/grammar/gantt.sample.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "79eba7ed1be62fe11f32ca5c57a516cc54b159777d76661bf82e67ae353839df"
+  },
+  {
+    "id": "gantt",
+    "title": "A Gantt Diagram",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/mermaid/examples/gantt.mermaid",
+    "format": "mermaid",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "cd6d93cc2de68e97db8f847eb9c640eff3f59b011455db91baf9eb0b579a823d"
+  },
+  {
+    "id": "timeline-agree",
+    "title": "History of Social Media",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/packages/diagram-timeline/grammar/timeline.agree.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "96d3685c76c46efe1bfa3723b9eebca0541eada47a1d38215a50f3047b940c14"
+  },
+  {
+    "id": "timeline-sample",
+    "title": "Timeline.Sample",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/packages/diagram-timeline/grammar/timeline.sample.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "a7fe1e0bd4734c91b615faded145103dd5dc4e58a242ebe950b01fe18dece9eb"
+  },
+  {
+    "id": "gantt-chart-with-4-weeks",
+    "title": "Gantt Chart With 4 Weeks",
+    "url": "https://raw.githubusercontent.com/joelparkerhenderson/plantuml-examples/master/doc/gantt-chart/gantt-chart-with-4-weeks.plantuml",
+    "format": "plantuml",
+    "source": "GitHub: joelparkerhenderson/plantuml-examples",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "1f83b3596cb3eb5bd97a687ea48a0723e96a9b22e7b7654e4c5fb1767dbecce4"
+  },
+  {
+    "id": "gantt-chart-with-8-phases-of-product-development",
+    "title": "Gantt Chart With 8 Phases Of Product Development",
+    "url": "https://raw.githubusercontent.com/joelparkerhenderson/plantuml-examples/master/doc/gantt-chart/gantt-chart-with-8-phases-of-product-development.plantuml",
+    "format": "plantuml",
+    "source": "GitHub: joelparkerhenderson/plantuml-examples",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "e5adae74e41fa8e5240934c2810815128168ba7df65bd0740d09854e7b9e8a35"
+  },
+  {
+    "id": "gantt-chart",
+    "title": "Gantt Chart",
+    "url": "https://raw.githubusercontent.com/joelparkerhenderson/plantuml-examples/master/doc/gantt-chart/gantt-chart.plantuml",
+    "format": "plantuml",
+    "source": "GitHub: joelparkerhenderson/plantuml-examples",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "36d41c4ab4100651da45c59341c9426b6e40e888c3918c573237e0d9b8c9af50"
+  },
+  {
+    "id": "gantt-2",
+    "title": "Gantt",
+    "url": "https://raw.githubusercontent.com/mattjhayes/PlantUML-Examples/master/docs/Diagram-Types/source/gantt.md",
+    "format": "md",
+    "source": "GitHub: mattjhayes/PlantUML-Examples",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "5f009b432f31e85e62d04b0977351bd43f768487e4c6768892f52e51c8b61102"
+  },
+  {
+    "id": "gantt-example",
+    "title": "Gantt Example",
+    "url": "https://raw.githubusercontent.com/mattjhayes/PlantUML-Examples/master/docs/Misc/BlogSource/Other-Uses-for-PlantUML/gantt-example.md",
+    "format": "md",
+    "source": "GitHub: mattjhayes/PlantUML-Examples",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "882ae79588ece2415d76737d8c4077083d91285053d5f1c15ec9330b64fd1102"
+  },
+  {
+    "id": "gantt-3",
+    "title": "Gantt diagrams",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/packages/docs/syntax/gantt.md",
+    "format": "md",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "df3dc79c57ca3c1f3200791bbde84477abbfadc071032e8553515006ce050b38"
+  },
+  {
+    "id": "01-v12-gantt",
+    "title": "01 — v12 gantt pointer notes (spec #293)",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/v13/docs/agents/runs/293/01-v12-gantt.md",
+    "format": "md",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "11d81275f9f2847202e577f5242e422d013c0114f3179158ec6b87307f991673"
+  },
+  {
+    "id": "200-gantt-chart",
+    "title": "200 Gantt Chart",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/v13/docs/migration/200-gantt-chart.md",
+    "format": "md",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "825a8172756839935bb14d7997af89640c005112f37930f7b4b3d85712391765"
+  },
+  {
+    "id": "210-gantt-svg-structure",
+    "title": "210 Gantt Svg Structure",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/v13/docs/migration/210-gantt-svg-structure.md",
+    "format": "md",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "5188da343eb0f9e1ff1d9d1a1d3b2c56250f630534b551ee9f11e08e882f14cb"
+  },
+  {
+    "id": "scheduler",
+    "title": "Scheduler",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/diagrams.net/assets/img/lib/azure2/general/Scheduler.svg",
+    "format": "svg",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "f58489fd636361ab080765ffd37cf2fd8616beda916bab11643b5e3e5d63b935"
+  },
+  {
+    "id": "scheduler-job-collections",
+    "title": "Scheduler Job Collections",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/diagrams.net/assets/img/lib/azure2/management_governance/Scheduler_Job_Collections.svg",
+    "format": "svg",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "92aa1eff108f643573e4f990fa470f541c6cc17df890f1b10df9509942aca31a"
+  },
+  {
+    "id": "schedulerjob",
+    "title": "Schedulerjob",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/diagrams.net/assets/img/lib/mscae/SchedulerJob.svg",
+    "format": "svg",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "3d4b139db67ae680098c46e699b25a67d8b80a4cd8b0333428099190d0b8908b"
+  },
+  {
+    "id": "schedulerjobcollection",
+    "title": "Schedulerjobcollection",
+    "url": "https://raw.githubusercontent.com/yuzutech/kroki/main/diagrams.net/assets/img/lib/mscae/SchedulerJobCollection.svg",
+    "format": "svg",
+    "source": "GitHub: yuzutech/kroki",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "2444a6a035872c1b6dd446cc1400d800ac8899474786d71dcbde3be840050089"
+  },
+  {
+    "id": "roadmap",
+    "title": "Roadmap",
+    "url": "https://raw.githubusercontent.com/georgelu-creator/diagram-skills/main/skills/diagram-skills/references/diagram-types/roadmap.md",
+    "format": "md",
+    "source": "GitHub: georgelu-creator/diagram-skills",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "c43b260b7c0d7673452c3d1222eebf3d32b48b1ef58f83c09a29c368936db432"
+  },
+  {
+    "id": "diagrams-through-ascii-art",
+    "title": "Diagrams Through Ascii Art",
+    "url": "https://raw.githubusercontent.com/joelparkerhenderson/plantuml-examples/master/doc/diagrams-through-ascii-art/diagrams-through-ascii-art.plantuml",
+    "format": "plantuml",
+    "source": "GitHub: joelparkerhenderson/plantuml-examples",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "b734b35017407c962edf49379e6b909908e747790b388ac90cd369289f01f980"
+  }
+]

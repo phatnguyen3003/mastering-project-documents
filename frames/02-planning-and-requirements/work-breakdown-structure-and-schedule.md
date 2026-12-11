@@ -77,6 +77,15 @@
 
 ---
 
+<!-- optional:start -->
+## 7. Recommended Diagrams `[Optional]`
+> **Use when:** Visualizing phase timelines, dependencies, and milestone gates.
+
+- **WBS & Gantt Timeline:** [`frames/09-diagrams/wbs-and-gantt-diagram.md`](../09-diagrams/wbs-and-gantt-diagram.md)
+<!-- optional:end -->
+
+---
+
 ## Quality Checklist
 - [ ] 100% of in-scope deliverables are represented in the WBS.
 - [ ] Every work package has a clear owner, effort estimate, and target date.

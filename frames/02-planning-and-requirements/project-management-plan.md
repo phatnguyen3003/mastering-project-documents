@@ -97,6 +97,15 @@
 
 ---
 
+<!-- optional:start -->
+## 9. Recommended Diagrams `[Optional]`
+> **Use when:** Embedding a visual milestone timeline or WBS overview inside the master plan.
+
+- **WBS & Gantt Timeline:** [`frames/09-diagrams/wbs-and-gantt-diagram.md`](../09-diagrams/wbs-and-gantt-diagram.md)
+<!-- optional:end -->
+
+---
+
 ## Quality Checklist
 - [ ] Delivery methodology, phase gates, and exit criteria are defined.
 - [ ] Communication cadence and status reporting owners are agreed.

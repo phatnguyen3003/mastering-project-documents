@@ -30,13 +30,13 @@ mastering-project-documents/
 │   ├── fetch_samples.py     # Zero-dependency Python script to download/verify samples
 │   ├── init_project_docs.py # Scaffold project docs from frames/ in lean or full mode
 │   └── verify_licenses.py   # Verify/fix repository licenses with configurable API delay
-├── frames/                  # 32 standardized Core + [Optional] Markdown document frames
-└── samples/                 # 8 phase folders -> 32 document folders, each with sources.json
+├── frames/                  # 42 standardized Core + [Optional] Markdown frames (32 docs + 10 diagrams)
+└── samples/                 # 9 category folders -> 42 folders, each with sources.json
 ```
 
 ## Covered Project States
 
-See [PROJECT_DOCUMENTS.md](./PROJECT_DOCUMENTS.md) for the full checklist and descriptions of all **32 documents** across these 8 states:
+See [PROJECT_DOCUMENTS.md](./PROJECT_DOCUMENTS.md) for the full checklist and descriptions of all **32 documents** and **10 diagram types** across these 9 categories:
 
 1. **Initiation & Discovery** — Project Charter, Stakeholder Register & RACI Matrix
 2. **Planning & Requirements** — PMP, BRD, PRD / Functional Spec, WBS & Schedule, Procurement / Vendor Plan
@@ -46,11 +46,12 @@ See [PROJECT_DOCUMENTS.md](./PROJECT_DOCUMENTS.md) for the full checklist and de
 6. **Operations, Monitoring & Maintenance** — Runbooks / SOPs, SLA & SLOs, Monitoring & Alerting Guide, Incident Report & Post-Mortem (RCA), User Manual / KB, Disaster Recovery Plan
 7. **Closure & Handover** — Project Closure Report, Lessons Learned / Retrospective Report
 8. **Cross-Cutting (All States)** — RAID Log, Change Request / Change Log
+9. **Project Diagrams (Mermaid, PlantUML & Visual Paradigm)** — Use Case, Activity, User Flow, State Machine, Sequence, ERD, Class, Data Flow, Deployment & DR, WBS / Gantt
 
 ## Current Stage & Roadmap
 
-- **Stage 1 — Sample Collection (Complete):** All **32 / 32** document types in [PROJECT_DOCUMENTS.md](./PROJECT_DOCUMENTS.md) have **11+ verified sample links each** (**395 total** in [`samples/`](./samples/)). Additional samples are still welcome.
-- **Stage 2 — Standardized Frames (Complete):** Synthesized **32 Core + `[Optional]` document frames** under [`frames/`](./frames/) with [`scripts/init_project_docs.py`](./scripts/init_project_docs.py) to scaffold `lean` or `full` docs for any project.
+- **Stage 1 — Sample Collection (Complete):** All **42 / 42** types in [PROJECT_DOCUMENTS.md](./PROJECT_DOCUMENTS.md) have verified sample links (**595 total**: 395 document links + 200 diagram links in [`samples/`](./samples/)).
+- **Stage 2 — Standardized Frames (Complete):** Synthesized **42 Core + `[Optional]` frames** (32 documents + 10 diagrams) under [`frames/`](./frames/) with [`scripts/init_project_docs.py`](./scripts/init_project_docs.py) to scaffold `lean` or `full` docs for any project.
 
 ## How to Scaffold Docs for a New Project
 

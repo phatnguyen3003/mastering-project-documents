@@ -1,0 +1,202 @@
+[
+  {
+    "id": "usecase-diagram",
+    "title": "Usecase Diagram",
+    "url": "https://raw.githubusercontent.com/joelparkerhenderson/plantuml-examples/master/doc/usecase-diagram/usecase-diagram.plantuml",
+    "format": "plantuml",
+    "source": "GitHub: joelparkerhenderson/plantuml-examples",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "08a8c17d02387a006117654b7f8de3900775e17666acdce0ae1bf174bd2d367a"
+  },
+  {
+    "id": "usecase-agree",
+    "title": "Usecase.Agree",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/packages/diagram-usecase/grammar/usecase.agree.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "cbf1df0637eadf3e2db4db503d317069b27631e8bd39e7924019cc6ecbccb333"
+  },
+  {
+    "id": "usecase-sample",
+    "title": "Usecase.Sample",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/packages/diagram-usecase/grammar/usecase.sample.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "a6a4c7e3f1a0e648826e80c55dd8967398bdab5faca412bc752a6a217b25a028"
+  },
+  {
+    "id": "01-basic-use-cases",
+    "title": "01 Basic Use Cases",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/diagrams/use-case/01-basic-use-cases.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "1d7b027a8b806a981010a1f77575ab3d2df589329ae7ae432f9672b643b8be51"
+  },
+  {
+    "id": "usecase",
+    "title": "Use case diagrams (12.0.0+)",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/packages/docs/syntax/usecase.md",
+    "format": "md",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "eeef2451a3f07755f166a2ed46a31fad2a37e8457ac004a9b00bc707c126d063"
+  },
+  {
+    "id": "01-v12-usecase",
+    "title": "01 — v12 usecase, shapes, config, corpus, Chevrotain oracle (pointer notes)",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/v13/docs/agents/runs/517/01-v12-usecase.md",
+    "format": "md",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "72f62a224e99c7bbfa0303b056c898c954600a823946db498629e77ff701d7ed"
+  },
+  {
+    "id": "usecase-2",
+    "title": "Usecase",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/v13/docs/migration/usecase.md",
+    "format": "md",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "6b7b5aa3415a69f715f5d32c58c1157f74add70a4bb2de3215ff7d6129215236"
+  },
+  {
+    "id": "usecase-3",
+    "title": "Use case diagram syntax",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/v13/docs/syntax/usecase.md",
+    "format": "md",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "550ad0c5daa6a43f338e904800c44e384d33db6725360177d5a0405fa0077100"
+  },
+  {
+    "id": "use-case-diagram",
+    "title": "Use Case Diagram",
+    "url": "https://raw.githubusercontent.com/mattjhayes/PlantUML-Examples/master/docs/Diagram-Types/source/use-case-diagram.md",
+    "format": "md",
+    "source": "GitHub: mattjhayes/PlantUML-Examples",
+    "license": "Apache-2.0",
+    "notes": "",
+    "sha256": "1c10f9ec5087298afc8874fd601ba14e15b7897f9b0302e257b106a67ffa474e"
+  },
+  {
+    "id": "02-system-boundaries",
+    "title": "02 System Boundaries",
+    "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/dev-diagrams/diagrams/use-case/02-system-boundaries.mmd",
+    "format": "mmd",
+    "source": "GitHub: mermaid-js/mermaid",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "c2f17249c4009181ae5499ebf1bd07d1920671eb4c9079186b2a817cbd3e8522"
+  },
+  {
+    "id": "evaluation-and-monitoring",
+    "title": "Evaluation And Monitoring",
+    "url": "https://raw.githubusercontent.com/MasterBhuvnesh/agentic-design-patterns/main/mermaid-diagrams/evaluation-and-monitoring.mmd",
+    "format": "mmd",
+    "source": "GitHub: MasterBhuvnesh/agentic-design-patterns",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "081a83160360ef66073924a9b4a91a93001b32e7d6ffb02e656dcbea57533d5f"
+  },
+  {
+    "id": "exception-handling-and-recovery",
+    "title": "Exception Handling And Recovery",
+    "url": "https://raw.githubusercontent.com/MasterBhuvnesh/agentic-design-patterns/main/mermaid-diagrams/exception-handling-and-recovery.mmd",
+    "format": "mmd",
+    "source": "GitHub: MasterBhuvnesh/agentic-design-patterns",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "b18a8c21f84e036da3288e2d3dbd13ea5d6c6039d1c8bdf3a1de2e1d718e4765"
+  },
+  {
+    "id": "exploration-and-discovery",
+    "title": "Exploration And Discovery",
+    "url": "https://raw.githubusercontent.com/MasterBhuvnesh/agentic-design-patterns/main/mermaid-diagrams/exploration-and-discovery.mmd",
+    "format": "mmd",
+    "source": "GitHub: MasterBhuvnesh/agentic-design-patterns",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "65d47c217990b092a8e86d6683d527c731769fc252b91827e8acb3521fe431c8"
+  },
+  {
+    "id": "goal-setting-and-monitoring",
+    "title": "Goal Setting And Monitoring",
+    "url": "https://raw.githubusercontent.com/MasterBhuvnesh/agentic-design-patterns/main/mermaid-diagrams/goal-setting-and-monitoring.mmd",
+    "format": "mmd",
+    "source": "GitHub: MasterBhuvnesh/agentic-design-patterns",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "2827ba9ffa1d2850f366fc9934a4e707e024a055560aecb7cda9b05feb8fd8fd"
+  },
+  {
+    "id": "guardrails-safety-patterns",
+    "title": "Guardrails Safety Patterns",
+    "url": "https://raw.githubusercontent.com/MasterBhuvnesh/agentic-design-patterns/main/mermaid-diagrams/guardrails-safety-patterns.mmd",
+    "format": "mmd",
+    "source": "GitHub: MasterBhuvnesh/agentic-design-patterns",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "1d808237e6e665fa7205a471063d980343470f339633c18544043a533a3e6005"
+  },
+  {
+    "id": "human-in-the-loop",
+    "title": "Human In The Loop",
+    "url": "https://raw.githubusercontent.com/MasterBhuvnesh/agentic-design-patterns/main/mermaid-diagrams/human-in-the-loop.mmd",
+    "format": "mmd",
+    "source": "GitHub: MasterBhuvnesh/agentic-design-patterns",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "2694692d73f8042db0970604ba8ec083ef7d10aa4bb327e0452ec1cd1d644764"
+  },
+  {
+    "id": "inter-agent-communication-a2a",
+    "title": "Inter Agent Communication A2A",
+    "url": "https://raw.githubusercontent.com/MasterBhuvnesh/agentic-design-patterns/main/mermaid-diagrams/inter-agent-communication-a2a.mmd",
+    "format": "mmd",
+    "source": "GitHub: MasterBhuvnesh/agentic-design-patterns",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "80f888f2bd3c0e542b08b6a84e58c3b4e6e2df31ff23cc6a3a43b8458fcd881c"
+  },
+  {
+    "id": "knowledge-retrieval-rag",
+    "title": "Knowledge Retrieval Rag",
+    "url": "https://raw.githubusercontent.com/MasterBhuvnesh/agentic-design-patterns/main/mermaid-diagrams/knowledge-retrieval-rag.mmd",
+    "format": "mmd",
+    "source": "GitHub: MasterBhuvnesh/agentic-design-patterns",
+    "license": "MIT",
+    "notes": "",
+    "sha256": "5e475f0850a2279dcfc042bbe7137fe25879367bf560571f3a1f47f4a0fe0ff3"
+  },
+  {
+    "id": "activity-diagram",
+    "title": "Activity Diagram",
+    "url": "https://raw.githubusercontent.com/joelparkerhenderson/plantuml-examples/master/doc/activity-diagram/activity-diagram.plantuml",
+    "format": "plantuml",
+    "source": "GitHub: joelparkerhenderson/plantuml-examples",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "6982dbcb46ebda745e3093daa399dda423af252aab62356f9412b6d79bb3aa26"
+  },
+  {
+    "id": "area-diagram",
+    "title": "Area Diagram",
+    "url": "https://raw.githubusercontent.com/joelparkerhenderson/plantuml-examples/master/doc/area-diagram/area-diagram.plantuml",
+    "format": "plantuml",
+    "source": "GitHub: joelparkerhenderson/plantuml-examples",
+    "license": "See repository LICENSE (link only)",
+    "notes": "",
+    "sha256": "e7813bfa87693f33e140f7a736bf78134d3e4154824cb89e344b70eff5f1eb73"
+  }
+]
