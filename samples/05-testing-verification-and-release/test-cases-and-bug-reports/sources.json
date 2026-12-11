@@ -5,7 +5,7 @@
     "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/foundations/test-case-specification.md",
     "format": "md",
     "source": "GitHub: Milkeles/software-doc-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "dc96933986be69f153ed5a1369683ff9fdb30c77fdec422e8db90db24564c008"
   },
@@ -15,7 +15,7 @@
     "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/foundations/bug-report.md",
     "format": "md",
     "source": "GitHub: Milkeles/software-doc-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "ea22e9eac3e60a349b069dffda5361b70e764297a7796b8f2fa23c1965087d4f"
   },
@@ -25,7 +25,7 @@
     "url": "https://raw.githubusercontent.com/manavpthaker/pm-toolkit/main/templates/jira/bug-template.md",
     "format": "md",
     "source": "GitHub: manavpthaker/pm-toolkit",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "cfdd1202ee9a73fcb792673533d9b618f4486402573adc486bcbc8ef996e878f"
   },
@@ -35,7 +35,7 @@
     "url": "https://raw.githubusercontent.com/Vinayak-Koranga-Analyst/ba-toolkit/main/templates/06-rtm.md",
     "format": "md",
     "source": "GitHub: Vinayak-Koranga-Analyst/ba-toolkit",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "d7946daf79de998a38f8bc49c94647328b48412181038abf96ef0b5d22d2ab36"
   },

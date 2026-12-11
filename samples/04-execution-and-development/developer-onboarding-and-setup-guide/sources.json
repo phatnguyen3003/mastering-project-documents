@@ -5,7 +5,7 @@
     "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/PM%20Tools%20Templates%20-%20Q3%202025%20Delivery%20Cycle/Agile/Documentation/DevelopmentGuide.md",
     "format": "md",
     "source": "GitHub: mirichard/pm-tools-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "See repository LICENSE (link only)",
     "notes": "",
     "sha256": "d239abd0f4cec096b411352509d513a46b5d6ac6b2890d2d029332fdc5d8ec06"
   },
@@ -15,7 +15,7 @@
     "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/foundations/coding-standards.md",
     "format": "md",
     "source": "GitHub: Milkeles/software-doc-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "205ab695702289e8bbb1d017bc023ec3f55d2716554f732b96d38f03ac3c5ddf"
   },
@@ -25,7 +25,7 @@
     "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/foundations/contributing-guide.md",
     "format": "md",
     "source": "GitHub: Milkeles/software-doc-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "1b9899e2a1b7d592dff3bacbc24f78b884ca1d8bba4715894c2c96d2f47c5bf9"
   },
@@ -35,7 +35,7 @@
     "url": "https://raw.githubusercontent.com/agentsmd/agents.md/main/AGENTS.md",
     "format": "md",
     "source": "GitHub: agentsmd/agents.md",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "7f8ae31d13502bb23b1629151405fa40637da8d3b0dd7545eb295c1ec45ab2c9"
   },
@@ -45,7 +45,7 @@
     "url": "https://raw.githubusercontent.com/rust-lang/rust-analyzer/master/docs/book/src/contributing/architecture.md",
     "format": "md",
     "source": "GitHub: rust-lang/rust-analyzer",
-    "license": "All Rights Reserved (link only)",
+    "license": "Apache-2.0",
     "notes": "",
     "sha256": "c75df88c432dd70eefac08c12d753520d778a0a7d16e322d09175eeedc53e143"
   },

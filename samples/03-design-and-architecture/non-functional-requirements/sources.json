@@ -5,7 +5,7 @@
     "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/data-engineering/governance/data-quality-specification.md",
     "format": "md",
     "source": "GitHub: Milkeles/software-doc-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "f0f80040b497e4fcf113088105011a475793e89f5e3249c93068194ef9260606"
   },
@@ -15,7 +15,7 @@
     "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/business-stakeholder-suite/executive-dashboards/data-validation/data-quality-framework.md",
     "format": "md",
     "source": "GitHub: mirichard/pm-tools-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "See repository LICENSE (link only)",
     "notes": "",
     "sha256": "98a7b13a2a10680cd4a844510a9ed4b7600f6de8a167f138a458ccb570da6a72"
   },
@@ -25,7 +25,7 @@
     "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/site/dist/downloads/infrastructure_assessment_template.md",
     "format": "md",
     "source": "GitHub: mirichard/pm-tools-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "See repository LICENSE (link only)",
     "notes": "",
     "sha256": "75ac018d3d27b53a4a95d57c650372ae0df5d2ef093abdb9a1e54fbc795b6b1e"
   },
@@ -35,7 +35,7 @@
     "url": "https://raw.githubusercontent.com/microsoft/code-with-engineering-playbook/main/docs/design/design-patterns/non-functional-requirements-capture-guide.md",
     "format": "md",
     "source": "GitHub: microsoft/code-with-engineering-playbook",
-    "license": "All Rights Reserved (link only)",
+    "license": "CC-BY-4.0",
     "notes": "",
     "sha256": "05438de64bf0324a4f0261420bb6f10202864d6493aa14c8edf0da3261abe520"
   },

@@ -5,7 +5,7 @@
     "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/foundations/release-notes.md",
     "format": "md",
     "source": "GitHub: Milkeles/software-doc-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "1494c6bafd4623d4690b77d20091734410da344b098510318a49aa20c343f641"
   },
@@ -15,7 +15,7 @@
     "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/foundations/changelog.md",
     "format": "md",
     "source": "GitHub: Milkeles/software-doc-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "418c2aeb77177852dcde9cf5dd14f8f1d195b0dd0f40ee1667e99139ef8ca383"
   },
@@ -25,7 +25,7 @@
     "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/tools/requirements-structuring-cli/RELEASE_NOTES_v1.2.0.md",
     "format": "md",
     "source": "GitHub: mirichard/pm-tools-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "See repository LICENSE (link only)",
     "notes": "",
     "sha256": "ae952a7d3ea138017717963d295a50066aaec6170ebde99caf20529da49e0791"
   },
@@ -35,7 +35,7 @@
     "url": "https://raw.githubusercontent.com/olivierlacan/keep-a-changelog/main/CHANGELOG.md",
     "format": "md",
     "source": "GitHub: olivierlacan/keep-a-changelog",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "663c710db14ea1168045f260b2bd4f9f8944f19fe6ece78bc52e1a46ef3243d9"
   },

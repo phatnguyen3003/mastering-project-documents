@@ -5,7 +5,7 @@
     "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/PM%20Tools%20Templates%20-%20Q3%202025%20Delivery%20Cycle/Agile/Documentation/TemplateSelector/UX/DesignDoc.md",
     "format": "md",
     "source": "GitHub: mirichard/pm-tools-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "See repository LICENSE (link only)",
     "notes": "",
     "sha256": "6c08a6639dbaa5f3a1b4e7cdeaa806c20eb165f8f0bd94d29d37c4e8cc8516fc"
   },
@@ -15,7 +15,7 @@
     "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/PM%20Tools%20Templates%20-%20Q3%202025%20Delivery%20Cycle/Agile/Documentation/TemplateSelector/UX/wireframes/TemplateSelector.md",
     "format": "md",
     "source": "GitHub: mirichard/pm-tools-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "See repository LICENSE (link only)",
     "notes": "",
     "sha256": "3bbe9adea31e2d9c9924de96808d0be419594f2a1e0867aad98234984018aa64"
   },
@@ -25,7 +25,7 @@
     "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/bundle-builds/reports/design-brief_v0.1.0.md",
     "format": "md",
     "source": "GitHub: product-on-purpose/product-lifecycle-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "Apache-2.0",
     "notes": "",
     "sha256": "5140391da2722744aa1b90c129a7bc24bc82bbcb4508265000ab86f15fb36959"
   },
@@ -35,7 +35,7 @@
     "url": "https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/vercel/DESIGN.md",
     "format": "md",
     "source": "GitHub: VoltAgent/awesome-design-md",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "d0951b93c2b4ce9840c715c9f9b3e58a386c6c58ae5cc0f804dec3b116b95bd8"
   },
@@ -45,7 +45,7 @@
     "url": "https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/stripe/DESIGN.md",
     "format": "md",
     "source": "GitHub: VoltAgent/awesome-design-md",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "5c8806b7dd3e0c2554ccba9d1e2a7c78e7c6e50e44fcf6ff5daea6026f8a9ed9"
   },

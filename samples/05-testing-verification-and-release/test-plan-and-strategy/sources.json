@@ -5,7 +5,7 @@
     "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/templates/test_plan_template.md",
     "format": "md",
     "source": "GitHub: mirichard/pm-tools-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "See repository LICENSE (link only)",
     "notes": "",
     "sha256": "dedbdb76f50ce3fa284676d239c37eb4686a8e13d3809e136c66ac1693a6891d"
   },
@@ -15,7 +15,7 @@
     "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/PM%20Tools%20Templates%20-%20Q3%202025%20Delivery%20Cycle/Agile/Documentation/TestPlan.md",
     "format": "md",
     "source": "GitHub: mirichard/pm-tools-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "See repository LICENSE (link only)",
     "notes": "",
     "sha256": "3239687396eb63eb5bb949cecc6862ac67565112566a075dfc9f5a030dbe3ab3"
   },
@@ -25,7 +25,7 @@
     "url": "https://raw.githubusercontent.com/parambahia/agents-folder/main/05%20%E2%80%94%20Testing%20Framework%20Template.md",
     "format": "md",
     "source": "GitHub: parambahia/agents-folder",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "b3dfed933ddd22aa94db757ad0612ff2a13921dd4565689b1659186f52aba22a"
   },
@@ -35,7 +35,7 @@
     "url": "https://raw.githubusercontent.com/microsoft/code-with-engineering-playbook/main/docs/automated-testing/README.md",
     "format": "md",
     "source": "GitHub: microsoft/code-with-engineering-playbook",
-    "license": "All Rights Reserved (link only)",
+    "license": "CC-BY-4.0",
     "notes": "",
     "sha256": "296b4570e8fe41e3ae60193b26b102e016f35027f1e738ec4cb7c548df355559"
   },

@@ -5,7 +5,7 @@
     "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/governance/rollback-plan-template.md",
     "format": "md",
     "source": "GitHub: mirichard/pm-tools-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "See repository LICENSE (link only)",
     "notes": "",
     "sha256": "553cf0e844f35c246bd59dc2205a05d250e1115fbf52aace6e7f347208ce68cb"
   },
@@ -15,7 +15,7 @@
     "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/staging/enhanced-templates/03-release-planning-template.md",
     "format": "md",
     "source": "GitHub: mirichard/pm-tools-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "See repository LICENSE (link only)",
     "notes": "",
     "sha256": "f108184ac53ffab7ad188cf2ad8640bf86ef1ec64bc41c9d523cc120f12dfe3d"
   },
@@ -25,7 +25,7 @@
     "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/bundle-builds/reports/launch-coordination-checklist_v0.1.0.md",
     "format": "md",
     "source": "GitHub: product-on-purpose/product-lifecycle-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "Apache-2.0",
     "notes": "",
     "sha256": "7ef7af8bd7777ad4e4cf565aef8324021736cec19b1f04bfb46950e9e3350d65"
   },

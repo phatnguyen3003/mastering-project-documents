@@ -5,7 +5,7 @@
     "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/foundations/incident-postmortem.md",
     "format": "md",
     "source": "GitHub: Milkeles/software-doc-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "c8f08874fde31d7bcb80f423ea366d964b2f9323738317b3c498d07fab400c2c"
   },
@@ -15,7 +15,7 @@
     "url": "https://raw.githubusercontent.com/adhorn/operational-excellence/main/IncidentReviewTemplate.md",
     "format": "md",
     "source": "GitHub: adhorn/operational-excellence",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "a50c7bf775a506cadb69013c9f58ef07b9f351d6f376da2b097b2d54a027c788"
   },

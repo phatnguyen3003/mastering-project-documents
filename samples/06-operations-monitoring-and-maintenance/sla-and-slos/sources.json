@@ -5,7 +5,7 @@
     "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/platform-engineering/reliability/slo-document.md",
     "format": "md",
     "source": "GitHub: Milkeles/software-doc-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "b9911cb339df542967bf1680e4c644945c6a228f1a0c5103f05e03230891eb55"
   },
@@ -15,7 +15,7 @@
     "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/data-engineering/operations/freshness-and-sla-log.md",
     "format": "md",
     "source": "GitHub: Milkeles/software-doc-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "2d9d9c7f8002bae1d7e5ec87688717d169c99c2599f36a9f79d3195afd3dd692"
   },
@@ -25,7 +25,7 @@
     "url": "https://raw.githubusercontent.com/parambahia/agents-folder/main/11%20%E2%80%94%20Ops%20%26%20Liveness%20Template.md",
     "format": "md",
     "source": "GitHub: parambahia/agents-folder",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "1db6acbaa8f00315be6b49ddef517f6d0e182fc54fec965fb52e1fb103a2425a"
   },

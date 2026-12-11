@@ -5,7 +5,7 @@
     "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/templates/technical_design_document_template.md",
     "format": "md",
     "source": "GitHub: mirichard/pm-tools-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "See repository LICENSE (link only)",
     "notes": "",
     "sha256": "d3b819ad32db7f5e0f3263fddf5646a64b622114b9efefe75a844e6a09401f81"
   },
@@ -15,7 +15,7 @@
     "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/PM%20Tools%20Templates%20-%20Q3%202025%20Delivery%20Cycle/Agile/Documentation/TDD.md",
     "format": "md",
     "source": "GitHub: mirichard/pm-tools-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "See repository LICENSE (link only)",
     "notes": "",
     "sha256": "a2f5e43727232a8df556842ee1176a66d4f5b89a96f3c4cf2ba28913bce0c1db"
   },
@@ -25,7 +25,7 @@
     "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/data-engineering/foundations/data-pipeline-design-document.md",
     "format": "md",
     "source": "GitHub: Milkeles/software-doc-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "c41aa3745d513d506ef2cf528b6611cbba4986d4683a05cba628852f5d247ea1"
   },
@@ -35,7 +35,7 @@
     "url": "https://raw.githubusercontent.com/jam01/SDD-Template/master/sdd-template.md",
     "format": "md",
     "source": "GitHub: jam01/SDD-Template",
-    "license": "All Rights Reserved (link only)",
+    "license": "See repository LICENSE (link only)",
     "notes": "",
     "sha256": "bfe642e43f95effe923aa17203a57f6713cea920f3984a5b5608632d3476762a"
   },

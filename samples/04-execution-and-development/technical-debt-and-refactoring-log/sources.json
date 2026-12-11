@@ -5,7 +5,7 @@
     "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/industry_templates/software_development/technical_debt_log.md",
     "format": "md",
     "source": "GitHub: mirichard/pm-tools-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "See repository LICENSE (link only)",
     "notes": "",
     "sha256": "b1a2ed32ca02cbd030ea1c18b247534295dd89ba1ae5518e3896f25a45e83c6c"
   },
@@ -15,7 +15,7 @@
     "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/agile-scrum/definition-of-done.md",
     "format": "md",
     "source": "GitHub: Milkeles/software-doc-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "c652763c0a1f370db361f455921c8ada67a731feab40462d4ed28f8dee840417"
   },
@@ -25,7 +25,7 @@
     "url": "https://raw.githubusercontent.com/google/eng-practices/master/review/developer/small-cls.md",
     "format": "md",
     "source": "GitHub: google/eng-practices",
-    "license": "All Rights Reserved (link only)",
+    "license": "See repository LICENSE (link only)",
     "notes": "",
     "sha256": "6bc55ce9a752bbb26df430a55cd12014beee684ed04e94841989ac86558817c9"
   },

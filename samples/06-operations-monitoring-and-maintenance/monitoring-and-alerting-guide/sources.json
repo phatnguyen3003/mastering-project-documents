@@ -5,7 +5,7 @@
     "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/site/dist/downloads/monitoring_alerting_template.md",
     "format": "md",
     "source": "GitHub: mirichard/pm-tools-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "See repository LICENSE (link only)",
     "notes": "",
     "sha256": "2309e321937dab0ba56d715dd23cce076a52e8414fdf9abb498e4d3512bbd407"
   },
@@ -15,7 +15,7 @@
     "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/docs/site/dist/downloads/metrics_dashboard_template.md",
     "format": "md",
     "source": "GitHub: mirichard/pm-tools-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "See repository LICENSE (link only)",
     "notes": "",
     "sha256": "b3a7b17fb3e5f182d595f997b7afb095ccff7339f2a35ed84ae8e213c9479f84"
   },
@@ -25,7 +25,7 @@
     "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/bundle-builds/reports/kpi-dashboard_v0.1.0.md",
     "format": "md",
     "source": "GitHub: product-on-purpose/product-lifecycle-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "Apache-2.0",
     "notes": "",
     "sha256": "00ee6ab6639e746a0ae63f2a412fcc9fc744124324099c2c023d0ff287ec6fb1"
   },

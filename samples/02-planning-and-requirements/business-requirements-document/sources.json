@@ -5,7 +5,7 @@
     "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/PM%20Tools%20Templates%20-%20Q3%202025%20Delivery%20Cycle/Agile/Documentation/BRD.md",
     "format": "md",
     "source": "GitHub: mirichard/pm-tools-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "See repository LICENSE (link only)",
     "notes": "",
     "sha256": "912f57056182dc4910d9fc9cdb339fa6de50492970b8e3492fab5bcf14b1d80f"
   },
@@ -15,7 +15,7 @@
     "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/Traditional/Templates/business_case_template.md",
     "format": "md",
     "source": "GitHub: mirichard/pm-tools-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "See repository LICENSE (link only)",
     "notes": "",
     "sha256": "86bc6b6c1a88d178108217cba50cc6bacf479fc0010c443da04f210eb6e373cf"
   },
@@ -25,7 +25,7 @@
     "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/bundle-builds/reports/business-case_v0.1.0.md",
     "format": "md",
     "source": "GitHub: product-on-purpose/product-lifecycle-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "Apache-2.0",
     "notes": "",
     "sha256": "d536099fae7d1baa3da956972acfd9b5243c1fde5df5b582df220b196ba5ef57"
   },
@@ -35,7 +35,7 @@
     "url": "https://raw.githubusercontent.com/codefinity/brd-frd-documents/main/BRD-IIBAs-BABOK-Guide-v3/BRD_Template_BABOK_v3.md",
     "format": "md",
     "source": "GitHub: codefinity/brd-frd-documents",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "f51370db45a51c5951c827da9fdcd717083ba4d183f6c689a52846b44d486b7e"
   },
@@ -45,7 +45,7 @@
     "url": "https://raw.githubusercontent.com/codefinity/brd-frd-documents/main/BRD-IIBAs-BABOK-Guide-v3/BRD_Example_Ecommerce_Portal_Tarang_Direct.md",
     "format": "md",
     "source": "GitHub: codefinity/brd-frd-documents",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "789046ee55ac69c9f3865c25566db8b9205e56435cfdea8b0f04e7d8bb27b23f"
   },
@@ -55,7 +55,7 @@
     "url": "https://raw.githubusercontent.com/Vinayak-Koranga-Analyst/ba-toolkit/main/templates/03-brd.md",
     "format": "md",
     "source": "GitHub: Vinayak-Koranga-Analyst/ba-toolkit",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "bbec19bda7ed61c1e4949f5cb27356029451afa8867f9fe80431399daff99942"
   },

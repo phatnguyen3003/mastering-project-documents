@@ -5,7 +5,7 @@
     "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/Traditional/Templates/raid_log_template.md",
     "format": "md",
     "source": "GitHub: mirichard/pm-tools-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "See repository LICENSE (link only)",
     "notes": "",
     "sha256": "ff9647f3d70e47da43548d2b14c2ba8a1d47e368c14dcad68bfbdaac1ce7fe9e"
   },
@@ -15,7 +15,7 @@
     "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/main/Traditional/Templates/risk_register_template.md",
     "format": "md",
     "source": "GitHub: mirichard/pm-tools-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "See repository LICENSE (link only)",
     "notes": "",
     "sha256": "8800a424822d92845493341de35eb8ea35306e46e4942ad5b794a0ff1882f508"
   },
@@ -25,7 +25,7 @@
     "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/bundle-builds/reports/issue-log_v0.1.0.md",
     "format": "md",
     "source": "GitHub: product-on-purpose/product-lifecycle-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "Apache-2.0",
     "notes": "",
     "sha256": "b2c3ea75826592812f98659cf8bf570841a780951dafbc17bc2b9fc134c84eb5"
   },

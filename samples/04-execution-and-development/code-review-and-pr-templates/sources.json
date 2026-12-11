@@ -5,7 +5,7 @@
     "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/foundations/code-review-guidelines.md",
     "format": "md",
     "source": "GitHub: Milkeles/software-doc-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "40505718097c6301d634ac87773d6f1dd58eceacaf74b8b4877f9a1c1c511a46"
   },
@@ -15,7 +15,7 @@
     "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/foundations/pull-request-template.md",
     "format": "md",
     "source": "GitHub: Milkeles/software-doc-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "75b26388b6b7afdd19d4131a210d3e21aa784fd7764249f8b6f5b776f230e4da"
   },
@@ -25,7 +25,7 @@
     "url": "https://raw.githubusercontent.com/google/eng-practices/master/review/reviewer/looking-for.md",
     "format": "md",
     "source": "GitHub: google/eng-practices",
-    "license": "All Rights Reserved (link only)",
+    "license": "See repository LICENSE (link only)",
     "notes": "",
     "sha256": "0a6643fc4ce2bc73e4d7a4ac01df694085adf9bd70cb499c5e8645dfd8c1f839"
   },
@@ -35,7 +35,7 @@
     "url": "https://raw.githubusercontent.com/microsoft/code-with-engineering-playbook/main/.github/pull_request_template.md",
     "format": "md",
     "source": "GitHub: microsoft/code-with-engineering-playbook",
-    "license": "All Rights Reserved (link only)",
+    "license": "CC-BY-4.0",
     "notes": "",
     "sha256": "b536fa3a83b89ec9aee37027f6a1100f51a244d332345a73ed17e55a9276c500"
   },

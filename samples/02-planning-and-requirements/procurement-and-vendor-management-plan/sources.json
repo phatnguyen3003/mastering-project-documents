@@ -25,7 +25,7 @@
     "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/data-engineering/foundations/data-contract.md",
     "format": "md",
     "source": "GitHub: Milkeles/software-doc-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "6697ea64b8aa563567fdf3bba4884552fd6cb086c996b3534e740363db4b41d7"
   },
@@ -35,7 +35,7 @@
     "url": "https://raw.githubusercontent.com/jerzydziewierz/PMBOK-doc-templates/master/PMBOK%20templates/Project%20Management%20Plans/qq%20Procurement%20management%20plan.md",
     "format": "md",
     "source": "GitHub: jerzydziewierz/PMBOK-doc-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "See repository LICENSE (link only)",
     "notes": "",
     "sha256": "b9218e6066b69670d507256ee9388d9432a4b1036ea13263d4fa858e7eda5bf2"
   },

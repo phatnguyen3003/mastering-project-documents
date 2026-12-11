@@ -5,7 +5,7 @@
     "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/foundations/runbook.md",
     "format": "md",
     "source": "GitHub: Milkeles/software-doc-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "9d56e523a797b28aa16c0257540b533a2ad044df18946c39d8a715e7a839ca65"
   },
@@ -15,7 +15,7 @@
     "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/bundle-builds/reports/runbook_v0.1.0.md",
     "format": "md",
     "source": "GitHub: product-on-purpose/product-lifecycle-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "Apache-2.0",
     "notes": "",
     "sha256": "260c050e4a1463e9c731cc5dfbb4930aee12e84c3a51ffa9ead1453f7a1f1254"
   },
@@ -25,7 +25,7 @@
     "url": "https://raw.githubusercontent.com/adhorn/operational-excellence/main/ORRtemplate.md",
     "format": "md",
     "source": "GitHub: adhorn/operational-excellence",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "eaa422e5ffea666faa9d8e6a237097cadfa58ab8f2b0efeb295a51af9d8b1ba6"
   },

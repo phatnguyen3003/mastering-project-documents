@@ -5,7 +5,7 @@
     "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/ed7ffd6047c7a1f63546b356b85566217b7d3942/templates/traditional/project-charter-template.md",
     "format": "md",
     "source": "GitHub: mirichard/pm-tools-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "See repository LICENSE (link only)",
     "notes": "",
     "sha256": "d5cb2dcf9c05d2b4e6bea0d73116c8e64d5b105b4221bafed5f6cd518a662b56"
   },
@@ -15,7 +15,7 @@
     "url": "https://raw.githubusercontent.com/mirichard/pm-tools-templates/ed7ffd6047c7a1f63546b356b85566217b7d3942/project-docs/hybrid_project_charter.md",
     "format": "md",
     "source": "GitHub: mirichard/pm-tools-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "See repository LICENSE (link only)",
     "notes": "",
     "sha256": "beb32913b385f0892fb4832bbc807f348eb20de6d17b1e49d5603652d75d4737"
   },
@@ -25,7 +25,7 @@
     "url": "https://raw.githubusercontent.com/ianshank/AlphaGalerkin/0f379d768d515d05fe06c4a063bd7483e84e26a1/openspec/specs/project-charter/spec.md",
     "format": "md",
     "source": "GitHub: ianshank/AlphaGalerkin",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "259edaeddbe8993c8a217dc3f3105c7583fc6dbcf2f4f14dbe85a06a3d533a88"
   },

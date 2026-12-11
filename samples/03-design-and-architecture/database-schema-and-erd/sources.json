@@ -5,7 +5,7 @@
     "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/general-swe/foundations/data-model.md",
     "format": "md",
     "source": "GitHub: Milkeles/software-doc-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "a8797a3aa16c4a588afb6d803a3f270f540b1f0df8d50410873cbb70a2a6de03"
   },
@@ -15,7 +15,7 @@
     "url": "https://raw.githubusercontent.com/Milkeles/software-doc-templates/main/data-engineering/governance/data-lineage-record.md",
     "format": "md",
     "source": "GitHub: Milkeles/software-doc-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "MIT",
     "notes": "",
     "sha256": "05e5aa7556d1fc44cc3f28f6dc0ed95aac380692e3f464d83ecda8c8434d88e8"
   },
@@ -25,7 +25,7 @@
     "url": "https://raw.githubusercontent.com/product-on-purpose/product-lifecycle-templates/main/bundle-builds/reports/data-dictionary_v0.1.0.md",
     "format": "md",
     "source": "GitHub: product-on-purpose/product-lifecycle-templates",
-    "license": "All Rights Reserved (link only)",
+    "license": "Apache-2.0",
     "notes": "",
     "sha256": "714ee43d6e31d95463f080272e69fd671b42f3baf796835a2a81241f78c430eb"
   },
@@ -35,7 +35,7 @@
     "url": "https://raw.githubusercontent.com/prisma/prisma-examples/latest/orm/express/prisma/schema.prisma",
     "format": "prisma",
     "source": "GitHub: prisma/prisma-examples",
-    "license": "All Rights Reserved (link only)",
+    "license": "Apache-2.0",
     "notes": "",
     "sha256": "050857806c75c2fffb73ee79c3d89dde2791ab400fcec74cb54442686e81dda6"
   },

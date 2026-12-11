@@ -25,11 +25,13 @@ mastering-project-documents/
 ├── LICENSE                # MIT License
 ├── .gitignore             # Excludes locally downloaded samples and Python cache
 ├── scripts/
-│   ├── _url_utils.py      # Shared URL normalization helpers
-│   ├── add_sample.py      # Interactive script to auto-extract URL metadata into sources.json
-│   ├── fetch_samples.py   # Zero-dependency Python script to download/verify samples
-│   └── verify_licenses.py # Verify/fix repository licenses with configurable API delay
-└── samples/               # 8 phase folders -> 32 document folders, each with sources.json
+│   ├── _url_utils.py        # Shared URL normalization helpers
+│   ├── add_sample.py        # Interactive script to auto-extract URL metadata into sources.json
+│   ├── fetch_samples.py     # Zero-dependency Python script to download/verify samples
+│   ├── init_project_docs.py # Scaffold project docs from frames/ in lean or full mode
+│   └── verify_licenses.py   # Verify/fix repository licenses with configurable API delay
+├── frames/                  # 32 standardized Core + [Optional] Markdown document frames
+└── samples/                 # 8 phase folders -> 32 document folders, each with sources.json
 ```
 
 ## Covered Project States
@@ -47,8 +49,23 @@ See [PROJECT_DOCUMENTS.md](./PROJECT_DOCUMENTS.md) for the full checklist and de
 
 ## Current Stage & Roadmap
 
-- **Stage 1 — Sample Collection (Complete):** All **32 / 32** document types in [PROJECT_DOCUMENTS.md](./PROJECT_DOCUMENTS.md) now have **11+ verified sample links each** (**395 total** in [`samples/`](./samples/)). Additional samples are still welcome.
-- **Stage 2 — Next Phase (Ready to Start):** With baseline sample coverage complete across all 8 project states, the project is ready for its next phase.
+- **Stage 1 — Sample Collection (Complete):** All **32 / 32** document types in [PROJECT_DOCUMENTS.md](./PROJECT_DOCUMENTS.md) have **11+ verified sample links each** (**395 total** in [`samples/`](./samples/)). Additional samples are still welcome.
+- **Stage 2 — Standardized Frames (Complete):** Synthesized **32 Core + `[Optional]` document frames** under [`frames/`](./frames/) with [`scripts/init_project_docs.py`](./scripts/init_project_docs.py) to scaffold `lean` or `full` docs for any project.
+
+## How to Scaffold Docs for a New Project
+
+Generate a ready-to-fill `docs/` folder from [`frames/`](./frames/) using Python 3:
+
+```bash
+# Full mode (Core + all [Optional] modules)
+python scripts/init_project_docs.py --out ./my-project/docs --mode full --project-name "My App"
+
+# Lean mode (Core sections only, strips [Optional] blocks)
+python scripts/init_project_docs.py --out ./my-project/docs --mode lean --project-name "My App"
+
+# Single phase or document
+python scripts/init_project_docs.py --out ./my-project/docs --doc project-charter --mode lean
+```
 
 ## How to Download Samples Locally
 
