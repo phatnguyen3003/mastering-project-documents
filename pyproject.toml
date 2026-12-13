@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mastering-project-documents"
+version = "2.0.0"
+description = "Interactive CLI to scaffold standardized software project document frames."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+projdocs = "init_project_docs:main"
+
+[tool.setuptools]
+py-modules = ["init_project_docs"]
+
+[tool.setuptools.package-dir]
+"" = "scripts"

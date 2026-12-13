@@ -23,6 +23,7 @@ mastering-project-documents/
 ├── PROJECT_DOCUMENTS.md   # Master checklist of 32 selected documents across 8 states
 ├── README.md              # Project overview and usage guide
 ├── LICENSE                # MIT License
+├── pyproject.toml         # Optional package config exposing the 'projdocs' CLI
 ├── .gitignore             # Excludes locally downloaded samples and Python cache
 ├── scripts/
 │   ├── _url_utils.py        # Shared URL normalization helpers
@@ -55,9 +56,27 @@ See [PROJECT_DOCUMENTS.md](./PROJECT_DOCUMENTS.md) for the full checklist and de
 
 ## How to Scaffold Docs for a New Project
 
-Generate a ready-to-fill `docs/` folder from [`frames/`](./frames/) using Python 3:
+### Run From Any Machine (No Clone Required)
+Run the interactive terminal selector inside **any** project folder using only **Python 3** (no third-party tools required):
 
+- **Windows (PowerShell):**
+  ```powershell
+  python -c "import urllib.request; exec(urllib.request.urlopen('https://raw.githubusercontent.com/phatnguyen3003/mastering-project-documents/main/scripts/init_project_docs.py').read())"
+  ```
+- **macOS / Linux:**
+  ```bash
+  python3 -c "import urllib.request; exec(urllib.request.urlopen('https://raw.githubusercontent.com/phatnguyen3003/mastering-project-documents/main/scripts/init_project_docs.py').read())"
+  ```
+- **Optional (`uvx` / `pipx`):**
+  ```bash
+  uvx --from git+https://github.com/phatnguyen3003/mastering-project-documents.git projdocs
+  ```
+
+### Run Locally (Cloned Repo)
 ```bash
+# Interactive terminal selector
+python scripts/init_project_docs.py
+
 # Full mode (Core + all [Optional] modules)
 python scripts/init_project_docs.py --out ./my-project/docs --mode full --project-name "My App"
 
